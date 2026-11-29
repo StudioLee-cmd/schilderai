@@ -12,6 +12,13 @@ import { FiArrowLeft, FiClock } from 'react-icons/fi';
 
 const SITE_URL = 'https://www.schilderai.nl';
 
+const articleDate = new Intl.DateTimeFormat('nl-NL', {
+    timeZone: 'Europe/Amsterdam',
+    year: 'numeric',
+    month: 'long',
+    day: 'numeric',
+});
+
 export async function generateStaticParams() {
     const posts = getAllPosts();
     return posts.map((post) => ({ slug: post.slug }));
@@ -34,6 +41,8 @@ export async function generateMetadata(
             description: post.excerpt,
             url,
             type: 'article',
+            publishedTime: post.date,
+            modifiedTime: post.updated ?? post.date,
             locale: 'nl_NL',
             siteName: SITE_URL.replace('https://www.', ''),
             images: [{ url: image }],
@@ -66,12 +75,11 @@ const BlogPostPage = async ({ params }: { params: Promise<{ slug: string }> }) =
         description: post.excerpt,
         url: postUrl,
         datePublished: post.date,
-        dateModified: post.date,
+        dateModified: post.updated ?? post.date,
         image: post.image?.startsWith('http') ? post.image : `${SITE_URL}${post.image}`,
         author: {
             '@type': 'Person',
             name: author ? author.name : 'Tim van der Lee',
-            url: author ? `${SITE_URL}/author/${author.slug}` : SITE_URL,
         },
         publisher: {
             '@type': 'Organization',
@@ -117,28 +125,33 @@ const BlogPostPage = async ({ params }: { params: Promise<{ slug: string }> }) =
                 </div>
 
                 <div className="max-w-3xl mx-auto">
-                    <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-6 text-[var(--foreground)] leading-tight">
+                    <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-6 text-[var(--foreground)] leading-tight !hyphens-none [overflow-wrap:anywhere]">
                         {post.title}
                     </h1>
 
-                    <div className="flex items-center gap-6 text-sm text-[var(--foreground-accent)] mb-8 pb-8 border-b border-[var(--card-border)]">
+                    <div className="flex flex-wrap items-center gap-x-6 gap-y-3 text-sm text-[var(--foreground-accent)] mb-8 pb-8 border-b border-[var(--card-border)]">
                         {author && (
-                            <Link href={`/author/${author.slug}`} className="flex items-center gap-2 hover:text-[var(--secondary)] transition-colors">
+                            <div className="flex items-center gap-2 whitespace-nowrap">
                                 <Image
                                     src={author.image}
-                                    alt={author.name}
+                                    alt=""
                                     width={32}
                                     height={32}
                                     className="rounded-full"
                                 />
                                 <span>{author.name}</span>
-                            </Link>
+                            </div>
                         )}
-                        <div className="flex items-center gap-2">
-                            <FiClock size={18} />
-                            <span>{new Date(post.date).toLocaleDateString("nl-NL", { timeZone: "Europe/Amsterdam", year: 'numeric', month: 'long', day: 'numeric' })}</span>
+                        <div className="flex items-center gap-2 whitespace-nowrap">
+                            <FiClock size={18} aria-hidden="true" />
+                            <time dateTime={post.date}>{articleDate.format(new Date(post.date))}</time>
                         </div>
-                        <div className="flex gap-2">
+                        {post.updated && (
+                            <div className="whitespace-nowrap">
+                                Bijgewerkt <time dateTime={post.updated}>{articleDate.format(new Date(post.updated))}</time>
+                            </div>
+                        )}
+                        <div className="flex flex-wrap gap-2">
                             {post.tags.map(tag => (
                                 <span key={tag} className="text-xs font-semibold text-[var(--secondary)] bg-[var(--secondary)]/10 px-2 py-1 rounded-full">
                                     {tag}
@@ -148,29 +161,6 @@ const BlogPostPage = async ({ params }: { params: Promise<{ slug: string }> }) =
                     </div>
 
                     <BlogContent content={contentHtml} />
-
-                    {author && (
-                        <div className="mt-12 p-6 bg-[var(--card-background)] rounded-2xl border border-[var(--card-border)]">
-                            <div className="flex gap-4 items-start">
-                                <Link href={`/author/${author.slug}`}>
-                                    <Image
-                                        src={author.image}
-                                        alt={author.name}
-                                        width={80}
-                                        height={80}
-                                        className="rounded-full"
-                                    />
-                                </Link>
-                                <div className="flex-1">
-                                    <Link href={`/author/${author.slug}`} className="text-xl font-bold text-[var(--foreground)] hover:text-[var(--secondary)] transition-colors">
-                                        {author.name}
-                                    </Link>
-                                    <p className="text-sm text-[var(--secondary)] mb-2">{author.role}</p>
-                                    <p className="text-[var(--foreground-accent)] text-sm">{author.bio}</p>
-                                </div>
-                            </div>
-                        </div>
-                    )}
                 </div>
             </Container>
         </div>

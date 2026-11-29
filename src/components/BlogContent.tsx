@@ -15,6 +15,10 @@ export default function BlogContent({ content }: BlogContentProps) {
                     line-height: 1.8;
                     color: var(--foreground-accent);
                 }
+                .blog-content :is(h2, h3, h4, h5, h6) {
+                    hyphens: none;
+                    overflow-wrap: anywhere;
+                }
                 .blog-content h2 {
                     font-size: 2rem;
                     font-weight: 700;
