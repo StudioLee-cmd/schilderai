@@ -1,11 +1,13 @@
 
-import { publicContacts } from "@/data/publicContacts";
 import type { Metadata } from "next";
 import { GoogleAnalytics } from '@next/third-parties/google';
 import { Source_Sans_3, Manrope, Caveat, Outfit } from "next/font/google";
 
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
+import Image from "next/image";
+import Link from "next/link";
+
+import Container from "@/components/Container";
+import { AnimatedThemeToggler } from "@/components/ui/animated-theme-toggler";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import { siteDetails } from '@/data/siteDetails';
 
@@ -59,21 +61,60 @@ export default function RootLayout({
       <body
         className={`${manrope.className} ${sourceSans.className} ${outfit.variable} ${caveat.variable} antialiased`}
       >
-        <div className="waitlist-banner" role="status">
-          Currently there&apos;s a wait list. Please email{' '}
-          <a href={("mailto:" + publicContacts.primary.email)}>{publicContacts.primary.email}</a>{' '}
-          for more information.
-        </div>
         <ThemeProvider>
           {siteDetails.googleAnalyticsId && <GoogleAnalytics gaId={siteDetails.googleAnalyticsId} />}
-          <Header />
+          <header className="fixed inset-x-0 top-0 z-50 bg-[var(--background)] text-foreground">
+            <Container>
+              <nav aria-label="Hoofdnavigatie" className="flex min-h-16 items-center justify-between gap-4">
+                <Link href="/blog" className="flex items-center gap-2 hover:text-foreground-accent">
+                  <Image
+                    src={siteDetails.siteLogo}
+                    alt={siteDetails.siteName}
+                    width={400}
+                    height={120}
+                    className="h-14 w-auto object-contain logo-dark-filter"
+                  />
+                  <span>Blog</span>
+                </Link>
+                <AnimatedThemeToggler />
+              </nav>
+            </Container>
+          </header>
           <main>
             {children}
           </main>
-          <Footer />
+          <footer className="bg-hero-background py-8 text-foreground">
+            <Container>
+              <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3 text-sm">
+                <p>© {new Date().getFullYear()} {siteDetails.siteName}</p>
+                <nav aria-label="Juridische informatie" className="flex flex-wrap gap-x-5 gap-y-2">
+                  <Link href="/algemene-voorwaarden" className="hover:underline">Algemene voorwaarden</Link>
+                  <Link href="/privacy" className="hover:underline">Privacybeleid</Link>
+                  <Link href="/legal" className="hover:underline">Bedrijfsgegevens</Link>
+                </nav>
+              </div>
+            </Container>
+          </footer>
           <Analytics />
         </ThemeProvider>
-        <Script id="waitlist-mode" strategy="afterInteractive">{("\n          (function(){\n            const intercept = (e) => {\n              const t = e.target && e.target.closest && e.target.closest('button, a');\n              if (!t) return;\n              if (t.closest('.waitlist-banner') || t.closest('header') || t.closest('nav')) return;\n              if (t.getAttribute('data-allow') === 'true') return;\n              const text = (t.innerText || t.textContent || '').toLowerCase().trim();\n              const href = (t.getAttribute('href') || '').toLowerCase();\n              const sale = /(start gratis|start nu|start voor|start mijn|proefperiode|14 dagen voor|gratis start|gratis proberen|gratis trial|free trial|plan een|book a call|book a demo|kies pakket|kies dit pakket|abonneren|aanmelden|registreer|betaal|bestel|nu kopen|koop nu|begin|aan de slag)/.test(text)\n                || /calendly\\.com|\\/\\/cal\\.com|tally\\.so|checkout|stripe\\.com\\/pay/.test(href);\n              if (sale) {\n                e.preventDefault();\n                e.stopImmediatePropagation();\n                window.location.href = 'mailto:" + publicContacts.primary.email + "?subject=Wachtlijst%20-%20' + encodeURIComponent(document.title);\n              }\n            };\n            document.addEventListener('click', intercept, true);\n          })();\n        ")}</Script>
+        <Script id="partner-sales-guard" strategy="afterInteractive">{String.raw`
+          document.addEventListener('click', (event) => {
+            const control = event.target?.closest?.('button, a');
+            if (!control || control.closest('header, nav')) return;
+            if (control.getAttribute('data-allow') === 'true') return;
+            if (control instanceof HTMLAnchorElement && control.origin === window.location.origin
+                && /^\/blog(?:\/|$)/.test(control.pathname)) return;
+
+            const text = (control.innerText || control.textContent || '').toLowerCase().trim();
+            const href = (control.getAttribute('href') || '').toLowerCase();
+            const salesAction = /(start gratis|start nu|start voor|start mijn|proefperiode|14 dagen voor|gratis start|gratis proberen|gratis trial|free trial|plan een|book a call|book a demo|kies pakket|kies dit pakket|abonneren|aanmelden|registreer|betaal|bestel|nu kopen|koop nu|begin|aan de slag)/.test(text)
+              || /calendly\.com|\/\/cal\.com|tally\.so|checkout|stripe\.com\/pay/.test(href);
+            if (!salesAction) return;
+
+            event.preventDefault();
+            event.stopImmediatePropagation();
+          }, true);
+        `}</Script>
       </body>
     </html>
   );
