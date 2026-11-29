@@ -2,6 +2,7 @@
 title: "Hoe schilders met AI meer werk binnenhalen en tijd besparen"
 excerpt: "AI helpt schildersbedrijven bij offertes, planning en klantwerving — zodat je meer opdrachten wint met minder administratieve rompslomp."
 date: "2026-03-06"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/hoe-schilders-met-ai-meer-werk-binnenhalen.png"
 tags: ["AI", "Automatisering", "Schilders"]
@@ -44,5 +45,3 @@ Schilders die dit structureel doen, rapporteren 35% meer herhaalopdrachen uit be
 ## Conclusie
 
 Schilders die AI slim inzetten, doen meer werk met hetzelfde team en bouwen sneller een sterke reputatie op. De tool betaalt zich terug in de eerste extra opdracht die je wint dankzij snellere offertes.
-
-Meer weten? Bezoek [schilderai.nl](https://www.schilderai.nl).

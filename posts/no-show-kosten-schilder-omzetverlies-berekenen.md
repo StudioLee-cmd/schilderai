@@ -2,6 +2,7 @@
 title: "No-show kosten als schilder: hoeveel omzet mis je per maand?"
 excerpt: "Elke no-show kost je als schilder meer dan je denkt. Bereken je werkelijke verlies en ontdek hoe je het voorkomt met slimme automatisering."
 date: "2026-04-09"
+updated: "2026-11-29"
 cluster: "no-shows"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/no-show-kosten-schilder-omzetverlies-berekenen.jpg"
@@ -37,7 +38,7 @@ Je maandelijkse verlies is: (uurtarief maal (klustijd plus reistijd)) maal aanta
 
 Het is zelden kwaadwilligheid. De drie meest voorkomende redenen zijn simpel: ze vergeten de afspraak, ze hebben iets tussengekregen, of ze hebben ondertussen een andere schilder gekozen maar vergeten af te bellen.
 
-Tegen vergeten help je met herinneringen. Tegen iets tussengekregen help je met een makkelijke manier om te verzetten. En tegen de concurrent die sneller was, help je door zelf sneller te reageren op [nieuwe aanvragen](/gratis-scan).
+Tegen vergeten help je met herinneringen. Tegen iets tussengekregen help je met een makkelijke manier om te verzetten. En tegen de concurrent die sneller was, help je door zelf sneller te reageren op nieuwe aanvragen.
 
 De oplossing zit niet in boze telefoontjes achteraf. De oplossing zit in een systeem dat no-shows voorkomt voordat ze gebeuren.
 
@@ -51,12 +52,10 @@ De kosten van zo'n systeem zijn een fractie van wat je nu verliest aan no-shows.
 
 ## Annuleringsbeleid: professioneel en eerlijk
 
-Naast herinneringen helpt een helder annuleringsbeleid. Communiceer bij elke offerte dat je een voorrijbedrag van 35 tot 50 euro rekent bij annulering binnen 24 uur. Zet dit op je [website](/tarieven) en in je offertes.
+Naast herinneringen helpt een helder annuleringsbeleid. Communiceer bij elke offerte dat je een voorrijbedrag van 35 tot 50 euro rekent bij annulering binnen 24 uur. Zet dit op je website en in je offertes.
 
 Het doel is niet om klanten te straffen. Het doel is om duidelijkheid te scheppen. Klanten die weten dat er consequenties zijn, bellen eerder af. En afbellen is precies wat je wilt, want dan kun je die plek nog invullen.
 
 ## Conclusie: stop met omzet verliezen
 
 No-shows zijn geen onvermijdelijk onderdeel van het schildersvak. Met automatische herinneringen en een duidelijk annuleringsbeleid voorkom je het grootste deel. De investering is klein, het rendement is direct merkbaar.
-
-Benieuwd hoeveel jij kunt besparen met automatische no-show preventie? Vraag een [gratis scan](/gratis-scan) aan en we berekenen het voor jouw schildersbedrijf.

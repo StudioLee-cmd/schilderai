@@ -2,6 +2,7 @@
 title: "Google Bedrijfsprofiel als schilder: zo scoor je bovenaan lokaal"
 excerpt: "Je Google Bedrijfsprofiel is je digitale etalage. Ontdek hoe je als schilder bovenaan verschijnt in lokale zoekresultaten."
 date: "2026-03-13"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/google-bedrijfsprofiel-schilder-lokaal.png"
 tags: ["Google", "Lokaal", "Vindbaarheid"]
@@ -94,5 +95,3 @@ In je Bedrijfsprofiel kunnen mensen vragen stellen. Beantwoord deze snel en voll
 Je Google Bedrijfsprofiel is het eerste wat potentiële klanten zien wanneer ze zoeken naar een schilder in hun buurt. Een volledig, actief en goed beoordeeld profiel kan het verschil maken tussen nul aanvragen en een volle planning.
 
 Begin vandaag: claim je profiel, vul alles in, upload foto's van je laatste project, en vraag je volgende klant om een review. De resultaten zul je binnen weken merken.
-
-Wil je hulp bij het optimaliseren van je online zichtbaarheid? Bekijk wat [SchilderAI](/) voor je kan betekenen.

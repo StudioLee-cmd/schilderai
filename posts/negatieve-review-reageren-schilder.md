@@ -2,6 +2,7 @@
 title: "Reageren op een negatieve review als schilder: voorbeelden"
 slug: negatieve-review-reageren-schilder
 date: "2026-11-27"
+updated: "2026-11-29"
 excerpt: "Zo reageer je als schilder op een negatieve review: drie voorbeeldreacties, wat je nooit doet en wanneer Google een review wel verwijdert."
 image: "/images/blog/negatieve-review-reageren-schilder.jpg"
 authorSlug: "tim-van-der-lee"
@@ -17,7 +18,7 @@ Eén negatieve review tussen tientallen goede doet weinig kwaad. Een toekomstige
 
 Kijk er zo naar: de klant die de review schreef, heb je misschien al verloren. Maar alle mensen die de review de komende maanden lezen, nog niet. Voor hen schrijf je je antwoord.
 
-Google zegt het zelf ook: wie op reviews reageert, laat zien dat hij de feedback van klanten serieus neemt. Je kunt pas reageren als je bedrijfsprofiel is geverifieerd, dus regel dat eerst als het nog niet zo is. Hoe je in het algemeen meer en betere reviews krijgt, lees je in [meer Google-reviews als schilder](/blog/meer-google-reviews-als-schilder); wat een reviewsysteem daarbij doet, staat op [reviews voor schilders](/reviews). Dit artikel gaat over de ene review die je liever niet had gekregen.
+Google zegt het zelf ook: wie op reviews reageert, laat zien dat hij de feedback van klanten serieus neemt. Je kunt pas reageren als je bedrijfsprofiel is geverifieerd, dus regel dat eerst als het nog niet zo is. Hoe je in het algemeen meer en betere reviews krijgt, lees je in [meer Google-reviews als schilder](/blog/meer-google-reviews-als-schilder). Dit artikel gaat over de ene review die je liever niet had gekregen.
 
 ## Eerst lezen, dan wachten, dan schrijven
 
@@ -109,4 +110,4 @@ Ook als je nu geen negatieve review hebt, kun je je voorbereiden:
 3. Spreek met jezelf af: nooit reageren binnen een uur, altijd iemand laten meelezen.
 4. Controleer of je bedrijfsprofiel is geverifieerd, zodat je kunt reageren.
 
-Zo ben je klaar als die ene review komt. Wil je zorgen dat de goede reviews de kritische ruim overtreffen, kijk dan hoe je na elke klus vanzelf om een [review vraagt](/reviews), en hoe je je [vindbaarheid in Google](/seo) daarmee versterkt.
+Zo ben je klaar als die ene review komt. Lees ook hoe je [na elke klus automatisch om een review vraagt](/blog/reviews-automatiseren-schilder) en hoe reviews bijdragen aan je [vindbaarheid in Google Maps](/blog/schilder-google-maps-lokale-seo).

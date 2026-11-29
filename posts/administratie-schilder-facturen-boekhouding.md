@@ -2,6 +2,7 @@
 title: "Administratie voor schilders: facturen, boekhouding en tijdbesparing"
 excerpt: "Ontdek hoe je als schilder je administratie efficiënt regelt en meer tijd overhoudt voor je vak."
 date: "2026-03-29"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/administratie-schilder-facturen-boekhouding.jpg"
 tags: ["Administratie", "Efficiëntie", "Tools"]
@@ -77,5 +78,3 @@ Een slim systeem voor schilders:
 Dit klinkt misschien ingewikkeld om op te zetten, maar de meeste boekhoudpakketten bieden dit standaard. Een middag investeren in het inrichten bespaart je jarenlang uren per week.
 
 Goede administratie is geen doel op zich — het is een middel om je bedrijf gezond te houden en meer tijd te besteden aan wat je het liefst doet: schilderen.
-
-Wil je weten hoe je jouw bedrijfsvoering kunt optimaliseren? [Vraag een gratis scan aan](https://www.schilderai.nl/gratis-scan) en ontdek waar je tijd kunt besparen.

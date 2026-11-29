@@ -2,6 +2,7 @@
 title: "Meerwerk als schilder: zo leg je het vast en krijg je het betaald"
 slug: meerwerk-schilder-vastleggen-factureren
 date: "2026-11-28"
+updated: "2026-11-29"
 excerpt: "Extra werk op de klus en achteraf discussie over de rekening? Zo leg je als schilder meerwerk vast, krijg je akkoord en factureer je het zonder gedoe."
 image: "/images/blog/meerwerk-schilder-vastleggen-factureren.jpg"
 authorSlug: "tim-van-der-lee"
@@ -13,7 +14,7 @@ De klant staat naast je op de oprit. "Als je toch bezig bent, doe je dat schuurt
 
 Meerwerk is voor een schilder een van de makkelijkste manieren om geld te verliezen. Niet omdat het werk slecht is, maar omdat het nergens staat. Extra werk tijdens een lopende klus hoeft geen ruzie op te leveren, als je het vastlegt voordat je begint en het apart factureert. Voor de offerte vóór de opdracht lees je [je offerteproces als schilder verbeteren](/blog/offerte-proces-schilder-verbeteren).
 
-Een tip vooraf: hoe meer de klant al vóór de klus schriftelijk aangeeft, hoe minder verrassingen op de steiger. Een [chatbot op je website](/chatbot) vraagt bij de aanvraag naar foto's, het soort werk en de staat van het houtwerk, zodat je dat al op papier hebt voordat je gaat kijken.
+Een tip vooraf: hoe meer de klant al vóór de klus schriftelijk aangeeft, hoe minder verrassingen op de steiger. Een chatbot op je website vraagt bij de aanvraag naar foto's, het soort werk en de staat van het houtwerk, zodat je dat al op papier hebt voordat je gaat kijken.
 
 Dit is geen juridisch advies. Loopt een discussie hoog op, neem dan een jurist in de arm.
 
@@ -93,7 +94,7 @@ Meerwerk hoort niet verstopt in het totaalbedrag. Zet het als aparte regels op d
 
 Hoe je facturen en boekhouding verder op orde houdt, staat in [administratie voor schilders: facturen en boekhouding](/blog/administratie-schilder-facturen-boekhouding).
 
-Een klant die precies ziet waar hij voor betaalt, betaalt sneller en klaagt minder. Dat zie je terug in je reviews. Hoe je die na een klus binnenhaalt, lees je op de pagina over [Google reviews voor schilders](/reviews).
+Een klant die precies ziet waar hij voor betaalt, betaalt sneller en klaagt minder. Dat zie je terug in je reviews. Lees hoe je als schilder [na een klus om een Google-review vraagt](/blog/meer-google-reviews-als-schilder).
 
 ## Houtrot en andere verrassingen: zo bespreek je ze op de steiger
 

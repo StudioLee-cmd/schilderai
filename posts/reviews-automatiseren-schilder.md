@@ -2,6 +2,7 @@
 title: "Reviews automatiseren als schilder: meer vertrouwen"
 excerpt: "Leer hoe je als schilder automatisch meer Google Reviews verzamelt met slimme timing, WhatsApp-flows en foto's als bewijs."
 date: "2026-03-31"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/reviews-automatiseren-schilder.jpg"
 tags: ["Reviews", "Automatisering", "Groei"]
@@ -78,5 +79,3 @@ Potentiële klanten lezen je reacties. Een schilder die professioneel omgaat met
 Combineer automatische WhatsApp-flows met regelmatige foto-uploads en consequent reageren. Dit systeem kost je na de opzet maximaal 10 minuten per week — en die 10 minuten besteed je aan het beantwoorden van reviews.
 
 De rest draait automatisch. Elke afgeronde klus levert potentieel een nieuwe review op, elke review versterkt je positie op Google, en elke hogere positie brengt nieuwe offerteaanvragen.
-
-Benieuwd hoe review-automatisering werkt voor jouw schildersbedrijf? Vraag een [gratis AI-scan](/gratis-scan) aan en ontdek wat er mogelijk is.

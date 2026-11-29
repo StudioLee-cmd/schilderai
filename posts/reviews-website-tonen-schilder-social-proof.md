@@ -2,6 +2,7 @@
 title: "Reviews op je schilderwebsite tonen: social proof die vertrouwen bouwt"
 excerpt: "Google reviews op je eigen website tonen overtuigt bezoekers sneller. Zo integreer je reviews op je schilderwebsite."
 date: "2026-04-10"
+updated: "2026-11-29"
 cluster: "review-automatisering"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/reviews-website-tonen-schilder-social-proof.jpg"
@@ -23,7 +24,7 @@ Op je homepage: toon je drie beste reviews met de meeste sterren en de meest lov
 
 Op je portfolio pagina: koppel reviews aan specifieke projecten. Een review die zegt "Prachtig buitenschilderwerk, netjes afgewerkt en opgeruimd" hoort bij de foto's van dat project. Die combinatie van beeld en woorden is krachtiger dan elk van beide alleen.
 
-Op je [offerte-aanvraagpagina](/gratis-scan): toon reviews die specifiek gaan over betrouwbaarheid, prijs-kwaliteitverhouding en communicatie. De bezoeker die op het punt staat een offerte aan te vragen, wil zekerheid dat je betrouwbaar bent.
+Op je offerte-aanvraagpagina: toon reviews die specifiek gaan over betrouwbaarheid, prijs-kwaliteitverhouding en communicatie. De bezoeker die op het punt staat een offerte aan te vragen, wil zekerheid dat je betrouwbaar bent.
 
 ## Automatisch vs handmatig
 
@@ -63,4 +64,4 @@ De meeste klanten vinden het prima of zelfs leuk. Ze hebben de review vrijwillig
 
 Reviews verzamelen is stap 1. Ze zichtbaar maken op je website is stap 2. Samen vormen ze een krachtig systeem dat bezoekers omzet in klanten. Elke review die op je website staat, is een stille verkoper die 24 uur per dag werkt.
 
-Begin met het actief verzamelen van [Google reviews](/reviews). Wil je weten hoe je [reviews](/reviews) automatisch op je website integreert? Vraag een [gratis scan](/gratis-scan) aan en ontvang een persoonlijk plan.
+Begin met het actief [verzamelen van Google-reviews](/blog/meer-google-reviews-als-schilder).

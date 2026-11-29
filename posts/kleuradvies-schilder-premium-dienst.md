@@ -2,6 +2,7 @@
 title: "Kleuradvies als schilder: maak er een premium dienst van"
 excerpt: "De meeste schilders laten klanten zelf een kleur kiezen. Maar kleuradvies als service bieden verhoogt je opdracht en marge aanzienlijk."
 date: "2026-03-12"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/kleuradvies-schilder-premium-dienst.png"
 tags: ["Schilder", "Kleuradvies", "Premium"]
@@ -53,9 +54,5 @@ Maak voor-en-na foto's van elk project. Dit is je portfolio en je beste marketin
 ## Conclusie
 
 Kleuradvies is een strategische dienst die je opdrachtwaarde verhoogt en je onderscheidt. Het kost 30 minuten per klant en levert honderden euro's extra op.
-
-Met [SchilderAI](/) helpen we schilders bij hun online presentatie en klantwerving. Onze managed service kost slechts 15 minuten van je tijd per maand.
-
-Vraag een [gratis scan](/gratis-scan) aan en ontdek hoe je meer haalt uit elke opdracht.
 
 Lees ook onze andere artikelen over [online groei voor schilders](/blog).

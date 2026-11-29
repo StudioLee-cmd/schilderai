@@ -2,6 +2,7 @@
 title: "Verduurzaming als schilder: isolerend schilderwerk en duurzame verven"
 excerpt: "Ontdek hoe je als schilder inspeelt op de verduurzamingstrend met isolerende coatings en milieuvriendelijke verven."
 date: "2026-03-20"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/verduurzaming-schilder-isolerend-schilderwerk.png"
 tags: ["Verduurzaming", "Duurzaam", "Innovatie"]
@@ -57,4 +58,4 @@ Klanten die zoeken op "duurzame schilder" of "isolerend schilderwerk" hebben een
 
 ## Conclusie
 
-Verduurzaming is de volgende grote kans voor schilders. Met isolerende coatings, milieuvriendelijke verven en kennis van subsidies onderscheid je je van de concurrentie. Investeer in training, pas je aanbod aan en draag het actief uit. Wil je weten hoe je duurzaam schilderwerk kunt inzetten als groeistrategie? Vraag een [gratis scan](/gratis-scan) aan.
+Verduurzaming is de volgende grote kans voor schilders. Met isolerende coatings, milieuvriendelijke verven en kennis van subsidies onderscheid je je van de concurrentie. Investeer in training, pas je aanbod aan en draag het actief uit.

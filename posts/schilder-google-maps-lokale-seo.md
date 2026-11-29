@@ -2,6 +2,7 @@
 title: "Schilder vindbaar in Google Maps: lokale SEO die echt werkt"
 excerpt: "Hoe kom je als schilder in de top 3 van Google Maps? Een complete gids met concrete stappen voor lokale vindbaarheid en meer aanvragen."
 date: "2026-04-08"
+updated: "2026-11-29"
 cluster: "vindbaarheid"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/schilder-google-maps-lokale-seo.jpg"
@@ -99,7 +100,7 @@ Niet wachten tot volgende week. Stuur dezelfde dag of de volgende ochtend een ko
 
 In je Google Bedrijfsprofiel zit een knop "Beoordelingen aanvragen" die een korte link genereert (g.page/r/...). Sla deze op in je telefoon en gebruik 'm overal. Klanten klikken erop, geven sterren, typen twee zinnen, klaar.
 
-Wil je dit hele proces automatiseren zodat je er niet meer aan hoeft te denken? Een [review-pakket](/review-pakket) zorgt ervoor dat elke klant 24 uur na de klus automatisch een vriendelijk verzoek ontvangt. Schildersbedrijven die dit gebruiken zien gemiddeld een verdubbeling van hun reviews binnen drie maanden.
+Stel een automatisch, vriendelijk reviewverzoek in dat de klant binnen 24 uur na de klus ontvangt.
 
 ### Reageer op elke review
 
@@ -190,5 +191,3 @@ De meeste schilders geven het na een maand op omdat ze geen directe omzetstijgin
 3. Plaats één Google Post over een recent project of een seizoenstip
 
 Doe dit elke week opnieuw. Na zes maanden sta je waar je nu nog niet staat.
-
-Wil je weten waar jouw bedrijf nu staat in de lokale zoekresultaten en welke acties het meeste opleveren? Vraag een [gratis AI-scan](/gratis-scan) aan en krijg binnen 24 uur een helder overzicht.

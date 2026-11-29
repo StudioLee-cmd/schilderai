@@ -2,6 +2,7 @@
 title: "Personal branding schilder: jouw naam als merk in de regio"
 slug: "personal-branding-schilder-regio"
 date: "2026-03-22"
+updated: "2026-11-29"
 excerpt: "Als schilder concurreer je met tientallen collega's in je regio. Personal branding helpt je opvallen en de schilder worden waar klanten specifiek om vragen."
 image: "/images/blog/personal-branding-schilder-regio.png"
 author: "Tim van der Lee"
@@ -69,5 +70,3 @@ Het belangrijkste: wees jezelf. Personal branding werkt alleen als het authentie
 Personal branding kost geen geld, maar wel tijd en consistentie. Begin met je verhaal: wie ben je, wat doe je anders en waarom zou een klant jou moeten kiezen?
 
 Vertaal dat verhaal naar je website, je Google-profiel en je social media. Wees consistent, wees zichtbaar en wees jezelf. Over zes maanden ben jij de schilder waar klanten in je regio specifiek om vragen.
-
-Wil je ontdekken hoe je online beter gevonden wordt als schilder? [Vraag een gratis scan aan](/gratis-scan) en ontdek wat er beter kan.

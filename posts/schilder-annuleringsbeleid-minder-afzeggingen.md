@@ -2,6 +2,7 @@
 title: "Annuleringsbeleid als schilder: minder afzeggingen"
 excerpt: "Een goed annuleringsbeleid voorkomt last-minute afzeggingen en beschermt je omzet. Zo stel je het op als schildersbedrijf zonder klanten af te schrikken."
 date: "2026-04-19"
+updated: "2026-11-29"
 cluster: "no-shows"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/schilder-annuleringsbeleid-minder-afzeggingen.jpg"
@@ -45,14 +46,14 @@ Drie berichten maken het verschil:
 - **24 uur van tevoren:** "Morgen starten we met het schilderwerk. Alles nog volgens plan?"
 - **Ochtend van de klus:** "We zijn onderweg, verwachte aankomsttijd: 08:30"
 
-Een systeem dat dit automatisch doet bespaart je de moeite van handmatig bellen. Wil je weten hoe zoiets werkt? Vraag een [gratis scan](/gratis-scan) aan en we laten je precies zien hoe automatische herinneringen je planning beschermen.
+Een systeem dat dit automatisch doet bespaart je de moeite van handmatig bellen.
 
 ## Wat als een klant toch annuleert?
 
 Wees professioneel maar duidelijk. Stuur een korte bevestiging van de annulering met daarin de kosten conform het beleid. Bied tegelijkertijd een nieuwe datum aan. In veel gevallen willen klanten niet annuleren maar verplaatsen, en dan is een soepele reactie de beste manier om de opdracht te behouden.
 
-Houd een wachtlijst bij van klanten die op korte termijn willen starten. Valt er een klus weg? Dan heb je direct een vervanger. Een [AI chatbot](/chatbot) op je website kan 24/7 aanvragen opvangen, zodat je wachtlijst altijd gevuld is.
+Houd een wachtlijst bij van klanten die op korte termijn willen starten. Valt er een klus weg? Dan heb je direct een vervanger. Een AI chatbot op je website kan 24/7 aanvragen opvangen, zodat je wachtlijst altijd gevuld is.
 
 ## Begin vandaag
 
-Voeg een annuleringsbeleid toe aan je volgende offerte. Stel automatische bevestigingen in. Bouw een wachtlijst op. Drie kleine stappen die samen duizenden euro's per jaar aan gemiste omzet voorkomen. Bekijk de [tarieven](/tarieven) om te zien wat een compleet automatiseringspakket kost.
+Voeg een annuleringsbeleid toe aan je volgende offerte. Stel automatische bevestigingen in. Bouw een wachtlijst op. Drie kleine stappen die samen duizenden euro’s per jaar aan gemiste omzet voorkomen.

@@ -2,6 +2,7 @@
 title: "Email marketing voor schilders: onderhoud-herinneringen die werken"
 slug: "email-marketing-schilder-onderhoud"
 date: "2026-03-21"
+updated: "2026-11-29"
 excerpt: "Als schilder heb je een uniek voordeel: schilderwerk moet regelmatig herhaald worden. Email marketing helpt je om op het juiste moment top-of-mind te zijn."
 image: "/images/blog/email-marketing-schilder-onderhoud.png"
 author: "Tim van der Lee"
@@ -90,5 +91,3 @@ Combineer e-mail met je andere kanalen: verwijs naar je [website](/blog/terugker
 ## Aan de slag
 
 Begin vandaag. Maak een lijst van al je klanten van de afgelopen vijf jaar. Noteer wat je hebt gedaan en wanneer. Stuur iedereen die langer dan twee jaar geleden is geschilderd een korte, persoonlijke e-mail.
-
-Wil je je online zichtbaarheid verbeteren zodat ook nieuwe klanten je vinden? [Vraag een gratis scan aan](/gratis-scan) en ontdek je mogelijkheden.

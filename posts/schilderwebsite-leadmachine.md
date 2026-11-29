@@ -2,6 +2,7 @@
 title: "Je schilderwebsite als leadmachine: meer aanvragen zonder advertenties"
 excerpt: "Je website kan je beste verkoper zijn — als je het goed aanpakt. Ontdek hoe je als schilder meer aanvragen genereert via je website."
 date: "2026-03-24"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/schilderwebsite-leadmachine.png"
 tags: ["Website", "Leads", "Groei"]
@@ -78,14 +79,6 @@ Een blog op je schilderwebsite doet twee dingen:
 2. **Expertise tonen** — artikelen over [kleuradvies](/blog/kleuradvies-schilder-premium-dienst) of onderhoudstips positioneren je als expert, niet als "weer een schilder"
 
 Je hoeft geen wekelijkse blogger te worden. Één artikel per maand over een relevant onderwerp is al voldoende om je website te laten groeien in Google.
-
-## Wat als je dit niet zelf kunt?
-
-Je bent schilder, geen webdeveloper. En dat hoeft ook niet. Met een managed service besteed je slechts **15 minuten per maand** aan een kort gesprek. Website-optimalisatie, SEO, content, reviews — het wordt allemaal voor je geregeld.
-
-Het risico ligt 100% bij ons.
-
-[Vraag een gratis scan aan](/gratis-scan) en ontdek welke quick wins er voor jouw schilderwebsite zijn.
 
 ## Conclusie
 

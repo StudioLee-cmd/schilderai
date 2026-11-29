@@ -1,7 +1,8 @@
 ---
 title: "Werkspot alternatief voor schilder: geen leadkosten"
-excerpt: "Ontdek waarom steeds meer schilders stoppen met Werkspot en kiezen voor een eigen klantenstroom zonder commissie, met managed service."
+excerpt: "Waarom kiezen schilders voor een eigen klantenstroom zonder commissie? Vergelijk de kosten en aanpak met Werkspot."
 date: "2026-03-30"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/werkspot-alternatief-schilder.jpg"
 tags: ["Vergelijking", "Werkspot", "Groei"]
@@ -29,55 +30,28 @@ De frustraties stapelen zich op:
 
 ![Fris geschilderde Nederlandse gevel in de zon](/images/blog/werkspot-alternatief-schilder-2.jpg)
 
-## SchilderAI: je eigen klantenstroom opbouwen
+## Je eigen klantenstroom opbouwen
 
-Met SchilderAI draai je het model om. In plaats van te betalen per lead op een platform, bouw je je eigen online aanwezigheid op. Klanten vinden jou via Google, lezen je content, zien je reviews en nemen direct contact op. Geen tussenpersoon, geen commissie.
+Met je eigen online aanwezigheid bouw je aan een klantenstroom waarbij je niet per reactie op een aanvraag betaalt. Klanten vinden je via Google, lezen je artikelen, zien je reviews en nemen rechtstreeks contact op.
 
 En het belangrijkste: alles wat je opbouwt is van jou. Je website, je content, je reviews, je klantgegevens — als je ooit zou stoppen, neem je alles mee.
 
-## Werkspot vs SchilderAI op een rij
+## Werkspot en eigen kanalen op een rij
 
-| Wat | Werkspot | SchilderAI |
+| Wat | Werkspot | Eigen kanalen |
 |---|---|---|
-| Kosten | €15-30 per reactie | Vast maandbedrag |
-| Leads | Gedeeld met 3-5 concurrenten | 100% exclusief |
-| Reviews | Op Werkspot | Op jouw Google-profiel |
-| Vindbaarheid | Via Werkspot | Via jouw eigen website |
-| AI Telefoniste | Nee | Ja — 24/7 bereikbaar |
-| Chatbot | Nee | Ja — leads opvangen |
-| Review automatisering | Nee | Ja — automatisch via WhatsApp |
-| No-show herinneringen | Nee | Ja |
-| SEO blog | Nee | Ja — structurele groei |
-| Social media | Nee | Ja — content planning |
-| Managed service | Nee | Ja — complete ontzorging |
-| Eigenaarschap | Platform is eigenaar | Alles is van jou |
-| Aantal tools | 1 | 25+ |
+| Kosten | €15–30 per reactie in dit voorbeeld | Kosten voor beheer van je eigen kanalen |
+| Aanvragen | Gedeeld met 3 tot 5 concurrenten | Rechtstreeks aan je bedrijf |
+| Reviews | Op Werkspot | Op je eigen Google-profiel |
+| Vindbaarheid | Via Werkspot | Via je eigen website en profiel |
 
-## Managed service: wij bouwen jouw groei
-
-Dit is waar SchilderAI fundamenteel verschilt van Werkspot. Werkspot is een platform — je plaatst een profiel en hoopt op leads. SchilderAI biedt managed service: een compleet team dat jouw online groei beheert.
-
-Wat dat betekent in de praktijk:
-
-- Wij zetten je AI telefoniste op zodat je nooit een oproep mist
-- Wij schrijven en publiceren blog artikelen die klanten via Google aantrekken
-- Wij automatiseren je review-verzoeken zodat je Google-score stijgt
-- Wij plannen en maken je social media content
-- Wij optimaliseren continu op basis van resultaten
-
-Jouw bijdrage: **15 minuten per maand**. Dat is alles. De rest doen wij. Dat is geen software kopen — dat is een traditioneel marketingbureau vervangen voor een fractie van de prijs.
-
-Met managed service zorgen wij dat je website en Google-profiel klaar zijn voor het seizoen. Als de vraag piekt, vinden klanten jou direct via Google — zonder dat je €30 per reactie betaalt aan Werkspot.
+Voor eigen kanalen zet je je website en Google-profiel klaar voor het seizoen. Gebruik artikelen en projectfoto’s om je werk te laten zien. Vraag na een klus om een review en vang gemiste oproepen of berichten op met een telefonist of chatbot.
 
 ## Wat je opbouwt blijft van jou
 
-Bij Werkspot huur je klanten. Stop je met betalen? Dan verdwijn je. Bij SchilderAI bouw je iets op dat blijft werken:
+Via Werkspot ben je vindbaar zolang je profiel er actief is. Via je eigen kanalen bouw je aan je eigen website en zichtbaarheid:
 
 - Je blog artikelen blijven ranken in Google
 - Je reviews staan permanent op jouw Google-profiel
 - Je website wordt elke maand sterker
 - Je klantgegevens zijn altijd van jou
-
-Geen groei na drie maanden?
-
-Vraag een [gratis AI-scan](/gratis-scan) aan en ontdek hoeveel je bespaart door te stoppen met Werkspot.

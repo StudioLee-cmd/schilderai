@@ -2,6 +2,7 @@
 title: "Portfolio-website schilder: voor-en-na foto's die verkopen"
 excerpt: "Schilderwerk is visueel — maar de meeste schilders laten hun werk niet zien online. Met een portfolio-website en goede foto's trek je meer klanten."
 date: "2026-03-11"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/portfolio-website-schilder-voor-na-fotos.png"
 tags: ["Schilder", "Portfolio", "Website"]
@@ -89,9 +90,5 @@ Schilders die een visueel portfolio opbouwen rapporteren:
 ## Conclusie
 
 Als schilder is je werk je visitekaartje. Maar alleen als mensen het kunnen zien. Een portfolio-website met sterke voor-en-na foto's is de eenvoudigste manier om meer klanten te trekken en je te onderscheiden van de concurrentie.
-
-Met [SchilderAI](/) helpen we je bij je online aanwezigheid — van portfolio tot social media. Onze managed service kost slechts 15 minuten van je tijd per maand.
-
-Vraag een [gratis scan](/gratis-scan) aan en ontdek hoe je je werk beter laat zien.
 
 Lees ook onze andere artikelen over [online groei voor schilders](/blog).

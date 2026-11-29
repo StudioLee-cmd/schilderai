@@ -2,6 +2,7 @@
 title: "9% of 21% btw op je offerte: zo kiest een schilder het juiste tarief"
 slug: btw-schilderwerk-offerte-9-of-21
 date: "2026-11-29"
+updated: "2026-11-29"
 excerpt: "Wanneer reken je 9% btw op schilderwerk en wanneer 21%? Zo zet je als schilder het juiste tarief per post op je offerte en factuur, en toon je het aan."
 image: "/images/blog/btw-schilderwerk-offerte-9-of-21.jpg"
 authorSlug: "tim-van-der-lee"
@@ -13,7 +14,7 @@ Een klant belt over je offerte. Zijn buurman kreeg van een andere schilder 9% bt
 
 De regels komen van de Belastingdienst. Dit is geen belastingadvies: twijfel je over een specifieke klus, leg hem dan voor aan je boekhouder.
 
-Het scheelt al veel als je bij de aanvraag direct het bouwjaar en het soort pand weet. Een [chatbot op je website](/chatbot) vraagt dat bij elke aanvraag mee uit, samen met het adres, zodat je bij het maken van de offerte al weet welk tarief past.
+Het scheelt al veel als je bij de aanvraag direct het bouwjaar en het soort pand weet. Een chatbot op je website vraagt dat bij elke aanvraag mee uit, samen met het adres, zodat je bij het maken van de offerte al weet welk tarief past.
 
 ## De hoofdregel: 9% voor woningen ouder dan 2 jaar
 
@@ -126,7 +127,7 @@ Hoe je facturen en boekhouding verder op orde houdt, lees je in [administratie v
 
 ## Klanten die bellen met een btw-vraag
 
-Een klant die twijfelt over het tarief, belt vaak overdag. Als je dan op de steiger staat, blijft die vraag liggen en blijft de offerte ook liggen. Een [AI-telefonist voor schilders](/voice-ai) neemt het gesprek aan en noteert de vraag, zodat jij 's avonds met één telefoontje de offerte rond hebt.
+Een klant die twijfelt over het tarief, belt vaak overdag. Als je dan op de steiger staat, blijft die vraag liggen en blijft de offerte ook liggen. Een AI-telefonist voor schilders neemt het gesprek aan en noteert de vraag, zodat jij 's avonds met één telefoontje de offerte rond hebt.
 
 ## Wat je deze week doet
 

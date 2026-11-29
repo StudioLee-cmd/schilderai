@@ -1,7 +1,8 @@
 ---
 title: "Einde van de telefoon op de steiger: 24/7 bereikbaar"
-excerpt: "Mis nooit meer een klus omdat je op de ladder staat. Onze Voice AI neemt op, plant bezichtigingen en beantwoordt vragen. Veilig en winstgevend."
+excerpt: "Wat kan een AI-telefonist voor je doen als je op de ladder staat? Denk aan opnemen, bezichtigingen plannen en vragen beantwoorden."
 date: "2026-01-02"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/ai-telefoniste-voor-schilders.png"
 tags: ["Voice AI", "Innovatie", "Ondernemen"]
@@ -16,13 +17,13 @@ Maar wat doet die klant? Belt hij later terug? Vaak niet. In onze branche geldt:
 
 ## Focus Eerst (En Kwaliteit)
 
-Laten we ook eerlijk zijn over kwaliteit. Lakken en verven is een kwestie van timing. De verf wacht op niemand. Stoppen tijdens het lakken is funest voor het eindresultaat. Je wilt die strakke, egale afwerking afleveren waar je trots op bent. Met SchilderAI hoef je nooit meer te kiezen tussen een perfect resultaat en je omzet.
+Laten we ook eerlijk zijn over kwaliteit. Lakken en verven is een kwestie van timing. De verf wacht op niemand. Stoppen tijdens het lakken is funest voor het eindresultaat. Je wilt die strakke, egale afwerking afleveren waar je trots op bent.
 
 Je telefoon blijft gewoon in je zak (of in de bus). Jij blijft gefocust op je werk, in je flow. Dat werkt niet alleen veel prettiger en rustiger, het levert uiteindelijk ook beter schilderwerk op. En een beter resultaat betekent weer blijere klanten.
 
 ## Voice AI: Je nieuwe planner die nooit pauze heeft
 
-Onze Voice AI is geen krakend bandje met een irritant keuzemenu ("Toets 1 voor planning..."). Klanten haten dat en hangen op. Dit is een geavanceerde AI (laten we haar Sarah noemen) die praat als een mens. Ze klinkt vriendelijk, professioneel, empathisch en ze weet alles van je bedrijf.
+Een AI-telefonist kan een gesprek voeren en antwoorden geven op basis van informatie over je bedrijf. In dit voorbeeld heet de telefonist Sarah.
 
 ### Wat Sarah voor je doet:
 - **24/7 Opnemen:** Ook als jij vrij bent, op de steiger staat, slaapt, onder de douche staat of op vakantie bent. Je bedrijf is altijd 'open'. Een klant die op zondagavond belt voor een spoedklus? Sarah staat ze te woord.
@@ -36,6 +37,6 @@ Reken even mee. Stel je mist 3 oproepen per week omdat je staat te werken. Dat z
 
 Bij een gemiddelde klus van €1.500 winst, gooi je dus **€37.500 per jaar** weg door simpelweg niet op te nemen. Dat is een bizarre hoeveelheid geld.
 
-Een eigen telefoniste aannemen kost je al snel €30.000+ per jaar aan salaris en lasten. Onze Voice AI kost een fractie daarvan (vanaf €297/maand). De ROI (Return on Investment) is vaak binnen één week al positief. Je hebt de investering eruit bij de eerste klus die je anders gemist had.
+Een eigen telefoniste aannemen kost je al snel €30.000+ per jaar aan salaris en lasten. Vergelijk de kosten van een AI-telefonist met de winst op klussen die je anders zou missen.
 
 En het mooiste? Je klanten vinden het fantastisch. Ze worden direct geholpen, hun probleem wordt serieus genomen, en ze hebben een afspraak in de agenda staan. Ze hoeven niet verder te bellen. Dat is service anno 2026.

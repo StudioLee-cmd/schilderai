@@ -2,6 +2,7 @@
 title: "Wanneer vraag je als schilder om een review? De perfecte timing"
 excerpt: "Te vroeg vragen voelt opdringerig, te laat en de klant is het vergeten. Dit is het ideale moment om als schilder een review te vragen."
 date: "2026-04-15"
+updated: "2026-11-29"
 cluster: "review-automatisering"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/eerste-review-vragen-schilder-timing.jpg"
@@ -37,13 +38,13 @@ De toon is cruciaal. Een bericht als "Laat een review achter!" voelt als een opd
 
 Persoonlijk, kort, en met een reden waarom het ertoe doet. Klanten willen best helpen als je het op de juiste manier vraagt.
 
-Een [NFC-reviewkaart](/review-pakket) is een slim alternatief: je geeft de klant bij oplevering een fysieke kaart. Eén tik met de telefoon en de Google-reviewpagina opent. Geen typen, geen zoeken, geen gedoe.
+Een NFC-reviewkaart is een slim alternatief: je geeft de klant bij oplevering een fysieke kaart. Eén tik met de telefoon en de Google-reviewpagina opent. Geen typen, geen zoeken, geen gedoe.
 
 ## Automatisch vragen zonder er zelf aan te denken
 
 Het probleem met handmatig review-verzoeken: je vergeet het. Na een drukke dag op de ladder is het laatste waar je aan denkt een WhatsApp-bericht naar de klant.
 
-Een [automatisch review-systeem](/reviews) stuurt het bericht voor je. Zodra je een klus als afgerond markeert, gaat het verzoek automatisch naar de klant via WhatsApp. Met de juiste timing, de juiste tekst, en een directe link. Jij hoeft er niet meer aan te denken.
+Een automatisch review-systeem stuurt het bericht voor je. Zodra je een klus als afgerond markeert, gaat het verzoek automatisch naar de klant via WhatsApp. Met de juiste timing, de juiste tekst, en een directe link. Jij hoeft er niet meer aan te denken.
 
 Het systeem kan ook een herinnering sturen als de klant na 48 uur nog niet heeft gereageerd. Niet opdringerig, maar een vriendelijke tweede poging. Dat tweede bericht haalt nog eens 10 tot 15 procent extra respons op.
 
@@ -57,4 +58,4 @@ Google reviews zijn meer dan een ego-boost. Ze bepalen direct of nieuwe klanten 
 
 ## Begin vandaag
 
-Elk project dat je oplevert zonder review-verzoek is een gemiste kans. [Vraag een gratis scan aan](/gratis-scan) en ontdek hoe je automatisch reviews verzamelt na elke klus.
+Elk project dat je oplevert zonder review-verzoek is een gemiste kans.

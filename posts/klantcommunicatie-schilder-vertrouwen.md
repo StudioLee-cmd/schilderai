@@ -2,6 +2,7 @@
 title: "Klantcommunicatie als schilder: vertrouwen tot oplevering"
 slug: "klantcommunicatie-schilder-vertrouwen"
 date: "2026-03-23"
+updated: "2026-11-29"
 excerpt: "Klanten beoordelen je niet alleen op schilderwerk maar ook op communicatie. Zo bouw je als schilder vertrouwen op van offerte tot oplevering."
 image: "/images/blog/klantcommunicatie-schilder-vertrouwen.png"
 author: "Tim van der Lee"
@@ -64,5 +65,3 @@ Je hoeft niet alles handmatig te doen:
 Professionele communicatie kost niets extra maar levert meer op: betere reviews, meer [doorverwijzingen](/blog/personal-branding-schilder-regio) en klanten die je direct bellen voor hun volgende project.
 
 Begin met de basis: snel reageren, helder communiceren en altijd opvolgen. Dat onderscheidt je van de meerderheid.
-
-Wil je als schilder online beter vindbaar worden? [Vraag een gratis scan aan](/gratis-scan) en ontdek wat er beter kan.

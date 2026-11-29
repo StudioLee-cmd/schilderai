@@ -2,6 +2,7 @@
 title: "Veelgestelde vragen van klanten: antwoorden voor de schilder"
 slug: veelgestelde-vragen-klanten-schilder
 date: "2026-11-25"
+updated: "2026-11-29"
 excerpt: "De 15 veelgestelde vragen van klanten aan een schilder, met voorbeeldantwoorden en drie plekken waar je ze neerzet: website, offerte en chatbot."
 image: "/images/blog/veelgestelde-vragen-klanten-schilder.jpg"
 authorSlug: "tim-van-der-lee"
@@ -17,7 +18,7 @@ Een vraag die steeds terugkomt, is geen klant die lastig doet. Het is een gat in
 
 Reken het voor jezelf eens uit. Stel dat je 12 van die vragen per week krijgt en elk antwoord kost je 4 minuten, met terugbellen en uitleggen. Dan ben je 48 minuten per week kwijt, ruim 40 uur per jaar. Dat is een volle werkweek op de steiger die je aan herhaling besteedt.
 
-Er zit nog een tweede kant aan. Een klant die vooraf zijn vragen beantwoord ziet, komt beter voorbereid binnen. Hij weet dat hij de kamer leeg moet maken, hij weet dat buitenwerk afhangt van het weer en hij weet hoe je prijs tot stand komt. Dat scheelt discussie op de dag zelf. En wie zijn antwoorden eenmaal op papier heeft, kan ze later ook door een [chatbot op je website](/chatbot) laten geven.
+Er zit nog een tweede kant aan. Een klant die vooraf zijn vragen beantwoord ziet, komt beter voorbereid binnen. Hij weet dat hij de kamer leeg moet maken, hij weet dat buitenwerk afhangt van het weer en hij weet hoe je prijs tot stand komt. Dat scheelt discussie op de dag zelf. En wie zijn antwoorden eenmaal op papier heeft, kan ze later ook door een chatbot op je website laten geven.
 
 ## De 15 vragen die elke schilder wekelijks krijgt
 
@@ -138,4 +139,4 @@ Je hoeft niet alles in één keer te doen. Begin met deze drie stappen:
 2. Geef elke vraag een antwoord van maximaal 4 zinnen, volgens het patroon hierboven.
 3. Zet die 5 antwoorden deze week op je website en onderaan je volgende offerte.
 
-Volgende maand voeg je er 5 aan toe. Binnen een kwartaal staan alle 15 vragen online, en merk je aan de telefoon dat klanten beter voorbereid bellen. Wil je dat de antwoorden ook 's avonds klaarstaan, kijk dan wat een [chatbot voor schilders](/chatbot) voor je kan opvangen, en hoe je met [reviews](/reviews) laat zien dat je doet wat je belooft.
+Volgende maand voeg je er 5 aan toe. Binnen een kwartaal staan alle 15 vragen online, en merk je aan de telefoon dat klanten beter voorbereid bellen. Een chatbot kan die antwoorden ook ’s avonds geven. Met [reviews van klanten](/blog/meer-google-reviews-als-schilder) laat je zien dat je doet wat je belooft.

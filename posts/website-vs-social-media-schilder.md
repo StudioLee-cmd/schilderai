@@ -2,6 +2,7 @@
 title: "Website of social media: waar vind je als schilder meer klanten?"
 excerpt: "Moet je als schilder investeren in een website, social media of beide? Ontdek welk kanaal je het meeste oplevert en hoe je slim kiest."
 date: "2026-04-17"
+updated: "2026-11-29"
 cluster: "vindbaarheid"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/website-vs-social-media-schilder.jpg"
@@ -19,7 +20,7 @@ Een website is je digitale visitekaartje dat 24 uur per dag werkt. Het belangrij
 
 Een goede schilderswebsite bevat minimaal: een duidelijke beschrijving van je diensten, een portfolio met voor-en-na foto's, contactgegevens en reviews van eerdere klanten. Alles wat een potentiële klant nodig heeft om te beslissen of ze jou willen bellen.
 
-Daarnaast werkt een website voor je [vindbaarheid op Google](/seo). Hoe beter je website is geoptimaliseerd, hoe hoger je verschijnt in de zoekresultaten. Dat levert passief nieuwe aanvragen op zonder dat je er dagelijks iets voor hoeft te doen.
+Daarnaast werkt een website voor je vindbaarheid op Google. Hoe beter je website is geoptimaliseerd, hoe hoger je verschijnt in de zoekresultaten. Dat levert passief nieuwe aanvragen op zonder dat je er dagelijks iets voor hoeft te doen.
 
 ## Wat social media je oplevert
 
@@ -31,7 +32,7 @@ Dat is branding. Social media bouwt naamsbekendheid op in je regio. Het werkt he
 - **Korte video's** van het werkproces. Een versnelde opname van het schuren en schilderen van een voordeur trekt aandacht.
 - **Seizoenstips.** "Wanneer is het beste moment om je huis te laten schilderen?" Dit soort posts wordt gedeeld en bouwt je expertise op.
 
-Het nadeel van social media: het kost tijd om consistent te posten en het effect is lastig te meten. Een post die honderd likes krijgt, levert niet per se een klus op. Overweeg [social media beheer](/social-media) uit te besteden als je niet wekelijks wilt posten.
+Het nadeel van social media: het kost tijd om consistent te posten en het effect is lastig te meten. Een post die honderd likes krijgt, levert niet per se een klus op. Overweeg social media beheer uit te besteden als je niet wekelijks wilt posten.
 
 ![Penselen en verfblikken op een schilderswerkblad met kleurstalen](/images/blog/website-vs-social-media-schilder-2.jpg)
 
@@ -41,7 +42,7 @@ De meeste schildersbedrijven zijn het best af met een goede website als basis en
 
 Begin met het fundament:
 
-1. **Een professionele website** met portfolio, reviews en contactmogelijkheden. Hoeft niet duur te zijn: een goed template met de juiste content is genoeg. Bekijk de mogelijkheden voor een [website laten maken](/gratis-website) zonder hoge opstartkosten.
+1. **Een professionele website** met portfolio, reviews en contactmogelijkheden. Hoeft niet duur te zijn: een goed template met de juiste content is genoeg.
 2. **Een compleet Google Bedrijfsprofiel** met foto's, openingstijden en reviews. Dit is gratis en levert direct lokale vindbaarheid op.
 3. **Social media als aanvulling.** Post twee tot drie keer per week een project-foto of tip. Meer is niet nodig om zichtbaar te blijven.
 
@@ -55,4 +56,4 @@ Begin met het fundament:
 
 ## Kies het kanaal dat bij je past
 
-Of je nu begint met een website of met social media: het belangrijkste is dat je ergens begint. Elke schilder die online zichtbaar is, heeft een voorsprong op de concurrent die alleen via mond-tot-mond werkt. Wil je weten waar jouw bedrijf nu staat en waar de grootste kansen liggen? Vraag een [gratis scan](/gratis-scan) aan voor een persoonlijk advies.
+Of je nu begint met een website of met social media: het belangrijkste is dat je ergens begint. Elke schilder die online zichtbaar is, heeft een voorsprong op de concurrent die alleen via mond-tot-mond werkt.

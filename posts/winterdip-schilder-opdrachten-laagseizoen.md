@@ -2,6 +2,7 @@
 title: "Winterdip als schilder: opdrachten in het laagseizoen"
 excerpt: "Als schilder ken je de winterdip: minder buitenwerk, minder aanvragen. Ontdek hoe je ook in het laagseizoen een volle agenda houdt."
 date: "2026-03-10"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/winterdip-schilder-opdrachten-laagseizoen.png"
 tags: ["Schilder", "Seizoenswerk", "Opdrachten"]
@@ -62,9 +63,5 @@ Het bijhouden van klantcontact kost tijd — tijd die je liever besteedt aan je 
 ## Conclusie
 
 De winterdip is geen onvermijdelijk lot — het is een planningsprobleem. Schilders die hun marketing jaarrond draaien, actief binnenschilderwerk promoten en bestaande klanten warm houden, hebben ook in december een volle agenda.
-
-Met [SchilderAI](/) automatiseer je je klantcommunicatie en marketing het hele jaar door. Onze managed service kost slechts 15 minuten van je tijd per maand.
-
-Vraag een [gratis scan](/gratis-scan) aan en ontdek hoe je de winterdip achter je laat.
 
 Lees ook onze andere artikelen over [online groei voor schilders](/blog).

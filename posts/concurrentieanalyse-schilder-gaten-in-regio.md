@@ -2,6 +2,7 @@
 title: "Concurrentieanalyse als schilder: gaten vinden in jouw regio"
 excerpt: "Concurrentieanalyse voor schildersbedrijven: waar de kansen liggen in jouw regio en hoe je ze blootlegt zonder dure software."
 date: "2026-04-21"
+updated: "2026-11-29"
 cluster: "concurrentieanalyse"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/concurrentieanalyse-schilder-gaten-in-regio.jpg"
@@ -30,7 +31,7 @@ Start met wat zichtbaar is — hoe vind een potentiële klant jouw concurrent? Z
 
 Per zoekopdracht noteer je welke drie bedrijven bovenaan staan, wie in Google Maps bovenaan staat, en wie betaalde advertenties draait. Dat zijn je top-5 digitale concurrenten per zoekterm.
 
-Belangrijk om op te merken: vaak staan er twee tot drie verschillende bedrijven bij verschillende zoekwoorden. Dat betekent dat niemand écht alles bezet — er is ruimte voor wie zijn [Google-vindbaarheid](/seo) structureel opbouwt rond een specifieke combinatie van zoektermen die anderen over het hoofd zien.
+Belangrijk om op te merken: vaak staan er twee tot drie verschillende bedrijven bij verschillende zoekwoorden. Dat betekent dat niemand écht alles bezet — er is ruimte voor wie zijn Google-vindbaarheid structureel opbouwt rond een specifieke combinatie van zoektermen die anderen over het hoofd zien.
 
 ![Schilder mengt verf in een emmer op een werkbank, verfrollers en schaarbanden staan ernaast, zonlicht valt naar binnen door een raam](/images/blog/concurrentieanalyse-schilder-gaten-in-regio-2.jpg)
 
@@ -40,7 +41,7 @@ Google reviews zijn de meest waardevolle gratis marktinformatie die er bestaat. 
 
 Daarin staan de impliciete klachten die mensen aardig verpakken: "verder prima werk maar ze kwamen drie uur later", "eindresultaat goed maar veel communicatieproblemen onderweg", "ze deden hun best maar het nawerk was niet afgesproken". Die klachten zijn gouden informatie. Als jij die klachten bij drie concurrenten ziet terugkomen, heb jij concrete scheidslijnen om op te positioneren: punctueel zijn, transparante communicatie, duidelijke nawerk-afspraken.
 
-Let ook op wat consistent positief is. Als alle top-concurrenten worden geroemd om "snelle reactie", betekent dat klanten in die regio gewend zijn aan snelle reactie. Als jij twee dagen nodig hebt om een offerte te maken, verlies je van ze — ongeacht wat jouw kwaliteit is. Het beeld dat je hier opbouwt van de markt bepaalt hoe jouw eigen [reviewstroom](/reviews) eruit zou moeten zien om mee te kunnen.
+Let ook op wat consistent positief is. Als alle top-concurrenten worden geroemd om "snelle reactie", betekent dat klanten in die regio gewend zijn aan snelle reactie. Als jij twee dagen nodig hebt om een offerte te maken, verlies je van ze — ongeacht wat jouw kwaliteit is. Het beeld dat je hier opbouwt van de markt bepaalt hoe jouw eigen reviewstroom eruit zou moeten zien om mee te kunnen.
 
 ## 3. Hun websites: wat beloven ze wel en niet?
 
@@ -48,7 +49,7 @@ Open de website van je drie grootste concurrenten en noteer per site vier dingen
 
 Maak daarna een simpele vergelijkingstabel. Wat zie je vaak terugkomen? Wat zie je NIEMAND doen? Dat laatste is waar jouw website direct kan winnen. Als alle concurrenten "vakmanschap sinds 1998" beloven maar niemand concreet zegt wat de inpak-service inhoudt bij binnenwerk, dan is dat jouw blue ocean-tekst.
 
-Een praktische tweede kijk: hoe snel laden hun websites, hoe goed ziet het er op mobiel uit, en hoe makkelijk is het om contact op te nemen? Een concurrent met een trage of verwarrende website verliest leads aan de eerste die beter overbrengt. Een [overzichtelijke, conversie-gerichte schilderwebsite](/gratis-website) is een van de makkelijkste onderscheidende factoren om te bouwen.
+Een praktische tweede kijk: hoe snel laden hun websites, hoe goed ziet het er op mobiel uit, en hoe makkelijk is het om contact op te nemen? Een concurrent met een trage of verwarrende website verliest leads aan de eerste die beter overbrengt. Een overzichtelijke, conversie-gerichte schilderwebsite is een van de makkelijkste onderscheidende factoren om te bouwen.
 
 ## 4. Offertes en prijsstelling
 
@@ -79,5 +80,3 @@ Drie acties per kwartaal is twaalf per jaar. Na een jaar ben je consequent op tw
 Voor de meeste schilders is Google Search, Google Maps en Instagram in de browser voldoende. Wie wil versnellen: een SEO-tool (Ahrefs of SEMrush gratis trial) geeft in 30 minuten een compleet overzicht van waar concurrenten op ranken, hun backlinks en hun trafficvolume. Een gratis alternatief is SimilarWeb voor globale cijfers over de top-3 websites.
 
 Voor social media geeft de business-view van Instagram al veel inzicht. Meer geavanceerd is Social Blade voor follower-groei over tijd.
-
-Als je deze analyse niet zelf wilt doen: een [gratis scan](/gratis-scan) van jouw regio geeft je in één keer een overzicht van jouw top-concurrenten per zoekterm, hun sterke en zwakke punten, en drie concrete acties die je direct kunt uitvoeren. Dat scheelt je de drie uur die de handmatige analyse kost.

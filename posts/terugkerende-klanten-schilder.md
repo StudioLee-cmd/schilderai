@@ -2,6 +2,7 @@
 title: "Terugkerende Klanten als Schilder — Zo Bouw Je Loyale Relaties"
 slug: "terugkerende-klanten-schilder"
 date: "2026-03-20"
+updated: "2026-11-29"
 excerpt: "Eenmalige klussen zijn duur om binnen te halen. Leer hoe je als schilder vaste klanten opbouwt die steeds terugkomen — en je doorverwijzen."
 image: "/images/blog/terugkerende-klanten-schilder.png"
 author: "Tim van der Lee"
@@ -20,7 +21,7 @@ De rekensommen zijn simpel. Stel dat je via Google Ads gemiddeld 80 euro betaalt
 
 Een terugkerende klant kost je nul euro aan acquisitie. Sterker nog: tevreden klanten verwijzen je door naar buren, familie en collega's. Een loyale klant levert je over vijf jaar vaak drie tot vijf extra opdrachten op via mond-tot-mondreclame.
 
-Daarnaast zijn terugkerende klanten makkelijker in de omgang. Ze kennen je werkwijze, vertrouwen je advies en hebben geen uitgebreide [offerte-vergelijking](/blog/elite-schilder-app) meer nodig. Dat scheelt je tijd bij de voorbereiding en verhoogt je marge.
+Daarnaast zijn terugkerende klanten makkelijker in de omgang. Ze kennen je werkwijze, vertrouwen je advies en hebben geen uitgebreide offertevergelijking meer nodig. Dat scheelt je tijd bij de voorbereiding en verhoogt je marge.
 
 ## De Eerste Indruk: Hier Begint Loyaliteit
 
@@ -32,7 +33,7 @@ Drie concrete tips voor een sterke eerste indruk:
 2. **Stuur een nette offerte** met een duidelijke omschrijving van werkzaamheden, materialen en planning
 3. **Wees eerlijk over levertijden** — een realistische planning wekt meer vertrouwen dan een te optimistische belofte
 
-Een professionele [website](/gratis-scan) draagt hier enorm aan bij. Klanten die online zien dat je betrouwbaar en georganiseerd overkomt, staan al positiever tegenover je voordat het eerste gesprek begint.
+Een professionele website draagt hier enorm aan bij. Klanten die online zien dat je betrouwbaar en georganiseerd overkomt, staan al positiever tegenover je voordat het eerste gesprek begint.
 
 ## Kwaliteit Leveren Die Voor Zich Spreekt
 
@@ -117,5 +118,3 @@ Klantbehoud hoeft niet ingewikkeld te zijn. Begin met drie stappen:
 3. Stel een herinnering in voor onderhoudscontroles
 
 De schilders die hier consequent mee bezig zijn, merken binnen een jaar het verschil. Minder afhankelijkheid van advertenties, een vollere agenda en klanten die je met naam aanbevelen bij anderen.
-
-Wil je je online zichtbaarheid verbeteren zodat ook nieuwe klanten je makkelijker vinden? [Vraag een gratis scan aan](/gratis-scan) en ontdek wat er beter kan.

@@ -2,6 +2,7 @@
 title: "Winterstop en kerst: zo blijft je schildersbedrijf bereikbaar"
 slug: schildersbedrijf-bereikbaar-vakantie-winterstop
 date: "2026-11-27"
+updated: "2026-11-29"
 excerpt: "Zo blijft je schildersbedrijf bereikbaar in de vakantie rond kerst en de winterstop: afwezigheidsberichten, spoed regelen en in één dag bij zijn."
 image: "/images/blog/schildersbedrijf-bereikbaar-vakantie-winterstop.jpg"
 authorSlug: "tim-van-der-lee"
@@ -33,7 +34,7 @@ Een klant moet op elk kanaal hetzelfde horen: je bent er even niet, en dit is wa
 
 Spreek een aparte voicemail in voor de vakantie. Noem je bedrijfsnaam, de periode en wanneer je terugbelt. Een voorbeeld dat ook spoed regelt: "Hoi, met Schildersbedrijf De Vries. We zijn met winterstop en maandag 4 januari staan we weer klaar. Laat je naam en nummer achter, dan hoor je die week van ons. Gaat het om schade aan werk dat wij deden? Stuur dan een WhatsApp met het woord SPOED."
 
-Wil je dat bellers niet alleen een bandje horen maar ook een antwoord krijgen, dan kan een [AI-telefonist](/voice-ai) de telefoon opnemen. Die noteert wie belde en wat hij wil, zodat jij na de stop een lijst hebt in plaats van 20 voicemails.
+Wil je dat bellers niet alleen een bandje horen maar ook een antwoord krijgen, dan kan een AI-telefonist de telefoon opnemen. Die noteert wie belde en wat hij wil, zodat jij na de stop een lijst hebt in plaats van 20 voicemails.
 
 ### Je e-mail
 
@@ -65,7 +66,7 @@ Vijf instellingen, samen een half uur werk. Zet ze op de laatste werkdag aan en 
 
 De weken rond de jaarwisseling zijn voor klanten het moment om plannen te maken. Maak daar gebruik van, ook als je zelf vrij bent.
 
-Laat klanten hun aanvraag compleet achterlaten, zodat jij in januari meteen kunt rekenen. Een formulier op je website dat vraagt naar het soort werk, de grootte, de gewenste periode en een paar foto's doet dat werk voor je. Een [chatbot op je website](/chatbot) kan dezelfde vragen stellen aan bezoekers die liever iets vragen dan een formulier invullen.
+Laat klanten hun aanvraag compleet achterlaten, zodat jij in januari meteen kunt rekenen. Een formulier op je website dat vraagt naar het soort werk, de grootte, de gewenste periode en een paar foto's doet dat werk voor je. Een chatbot op je website kan dezelfde vragen stellen aan bezoekers die liever iets vragen dan een formulier invullen.
 
 Een voorbeeld van hoe dat uitpakt. Stel dat er tijdens je stop 8 aanvragen binnenkomen. Zonder formulier heb je 8 namen en telefoonnummers en moet je iedereen bellen voor de details. Met een goed formulier heb je 8 aanvragen met foto's, waarvan je er een aantal meteen kunt prijzen. Op je eerste werkdag gaan die offertes de deur uit, en ben je sneller dan een concurrent die dan pas begint met terugbellen.
 
@@ -109,4 +110,4 @@ Kerst lijkt ver weg, maar je instellingen klaarzetten kost nu een half uur en sc
 4. Bepaal wat voor jou spoed is en via welk kanaal het binnenkomt.
 5. Zet een herinnering op je eerste werkdag om alles weer uit te zetten.
 
-Zo geniet je van je vrije dagen terwijl de aanvragen voor het voorjaar gewoon binnenkomen. Wil je dat de telefoon in die weken toch wordt opgenomen, kijk dan wat een [AI-telefonist voor schilders](/voice-ai) voor je opvangt.
+Zo geniet je van je vrije dagen terwijl de aanvragen voor het voorjaar gewoon binnenkomen.

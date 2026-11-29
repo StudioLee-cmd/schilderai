@@ -2,6 +2,7 @@
 title: "Samenwerken als schilder: met partnerschappen naar meer opdrachten"
 excerpt: "Strategische samenwerkingen met stukadoors, makelaars en interieurontwerpers helpen schilders aan een constante stroom opdrachten."
 date: "2026-03-28"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/samenwerken-als-schilder-partnerschappen.png"
 tags: ["samenwerkingen", "schilder", "groei"]
@@ -63,11 +64,3 @@ Registreer bij elke nieuwe klus hoe de klant is binnengekomen. Na drie maanden w
 ## Waarom de beste schilders samenwerkingen hebben
 
 De schilders die het meest succesvol zijn, hebben niet het grootste advertentiebudget. Ze hebben het sterkste netwerk. Een vaste samenwerking met twee stukadoors, een makelaar en een vastgoedbeheerder levert meer op dan elke Google Ads campagne. Het verschil is dat samenwerkingen gratis zijn en structureel — ze leveren maand na maand klussen op, zonder dat je steeds opnieuw moet investeren. Begin klein, bewijs je waarde en bouw van daaruit verder.
-
-## Hulp nodig?
-
-Bij SchilderAI helpen we schilders met het opzetten van slimme samenwerkingen en automatisering. Alles voor slechts 15 minuten per maand van jouw tijd.
-
-Geen groei?
-
-Vraag een [gratis AI-scan](/gratis-scan) aan.

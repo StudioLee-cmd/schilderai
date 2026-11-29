@@ -2,6 +2,7 @@
 title: "Schilder: open offertes alsnog binnenhalen met slimme opvolging"
 excerpt: "60% van je offertes wordt nooit gelezen, laat staan getekend. Zo zet je met 2 follow-up momenten open offertes om in getekende klussen."
 date: "2026-04-23"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/schilder-open-offertes-opvolging.jpg"
 tags: ["Leads", "Opvolging", "Schilder"]
@@ -91,7 +92,7 @@ Persoonlijk aanpassen kan snel. Slaat drie berichten binnen 10 minuten klaar voo
 
 Handmatig 3 WhatsApp-berichten sturen per offerte, kost je ongeveer 10 minuten per klant. Met 20-40 offertes per maand ben je al 3-6 uur per maand kwijt aan alleen opvolging. Tel daarbij op dat je het vaak vergeet als je druk bent met schilderen, dan mis je nog steeds 30-40% van de kansen.
 
-Een [chatbot of opvolging-automatisering](/chatbot) gekoppeld aan je offerte-tool stuurt de follow-ups automatisch op de juiste momenten. Zelfs als je 3 dagen op een dak aan het schilderen bent, loopt het door. Wil je weten of dat voor jouw offerte-volume loont? Vraag een [gratis AI-scan aan](/gratis-scan), we rekenen je huidige conversie door en laten zien wat automatische opvolging oplevert.
+Een chatbot of opvolgautomatisering gekoppeld aan je offertesoftware stuurt de opvolgberichten automatisch op de juiste momenten. Zelfs als je 3 dagen op een dak aan het schilderen bent, loopt het door.
 
 ## Twee dingen niet doen
 
@@ -108,4 +109,4 @@ Schilders die dit systeem 60 dagen volhouden, zien typisch:
 - **Kortere doorlooptijd** tussen offerte en start van de klus.
 - **Meer feedback** over waarom klanten afvallen, wat je helpt je offertes te verbeteren.
 
-Kortom: hetzelfde aantal aanvragen, meer omzet. Begin deze week met sjabloon 1 en 2. Je zult binnen 14 dagen de eerste "oh ik wilde nog reageren"-berichten binnenkrijgen. Bekijk ook [tarieven van ons pakket](/tarieven) als je dit volledig geautomatiseerd wilt hebben.
+Kortom: hetzelfde aantal aanvragen, meer omzet. Begin deze week met sjabloon 1 en 2. Je zult binnen 14 dagen de eerste "oh ik wilde nog reageren"-berichten binnenkrijgen.
