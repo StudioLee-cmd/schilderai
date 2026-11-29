@@ -80,7 +80,7 @@ export default function RootLayout({
               </nav>
             </Container>
           </header>
-          <main>
+          <main className="max-sm:[&_h1]:hyphens-auto max-sm:[&_h1]:[overflow-wrap:anywhere]">
             {children}
           </main>
           <footer className="bg-hero-background py-8 text-foreground">
