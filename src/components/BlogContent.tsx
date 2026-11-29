@@ -81,6 +81,9 @@ export default function BlogContent({ content }: BlogContentProps) {
                     font-weight: 700;
                     font-size: 1.125rem;
                 }
+                .blog-content .blog-table-scroll {
+                    overflow-x: auto;
+                }
                 .blog-content blockquote {
                     border-left: 4px solid var(--secondary);
                     padding-left: 1.5rem;
