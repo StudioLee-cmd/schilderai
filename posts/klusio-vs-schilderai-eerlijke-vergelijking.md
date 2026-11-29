@@ -17,7 +17,7 @@ Klusio is een Nederlands platform voor vaklui dat helpt bij werkbonnen, planning
 
 ## Wat is SchilderAI?
 
-SchilderAI combineerde administratie met functies voor klantcontact en online vindbaarheid:
+Bij de eerste publicatie was SchilderAI een pakket met twintig functies voor schildersbedrijven. Het combineerde administratie met functies voor klantcontact en online vindbaarheid:
 
 - **AI-telefoniste** die 24/7 aanvragen opneemt
 - **Automatische herinneringen** via WhatsApp voor bevestigingen en opvolging
@@ -45,7 +45,7 @@ SchilderAI combineerde administratie met functies voor klantcontact en online vi
 
 ## Prijs vs waarde
 
-Klusio rekende in deze vergelijking een vast bedrag per maand voor werkbonnen, planning en facturatie. SchilderAI bundelde daarnaast functies voor onder meer reviews, social media, SEO en telefonie. Bij losse tools voor die functies tellen ook de kosten en het beheer van koppelingen mee.
+Klusio rekende in deze vergelijking een vast bedrag per maand voor werkbonnen, planning en facturatie. SchilderAI bundelde daarnaast functies voor onder meer reviews, social media, SEO en telefonie in één vast tarief. Bij de toenmalige beheerde variant hoorde een maandelijks gesprek van 15 minuten over onder meer SEO, reviews en sociale media. Bij losse tools voor die functies tellen ook de kosten en het beheer van koppelingen mee.
 
 ## De groeicomponent
 

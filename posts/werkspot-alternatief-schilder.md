@@ -47,6 +47,8 @@ En het belangrijkste: alles wat je opbouwt is van jou. Je website, je content, j
 
 Voor eigen kanalen zet je je website en Google-profiel klaar voor het seizoen. Gebruik artikelen en projectfoto’s om je werk te laten zien. Vraag na een klus om een review en vang gemiste oproepen of berichten op met een telefonist of chatbot.
 
+Bij de eerste publicatie beschreef dit artikel ook het toenmalige pakket van SchilderAI. Dat had een vast maandbedrag en aanvragen via de eigen kanalen waren exclusief voor het bedrijf. Het pakket combineerde 25 of meer functies, waaronder een AI-telefonist die dag en nacht opnam, een chatbot voor aanvragen, automatische WhatsApp-reviewverzoeken en afspraakherinneringen. De beheerde dienst verzorgde blogartikelen, plande en maakte socialmediaberichten en stelde die aanpak bij op basis van de resultaten, met een maandelijks gesprek van 15 minuten. Werkspot was in die vergelijking gericht op aanvragen via zijn platform. De website, artikelen, reviews en klantgegevens bleven bij het bedrijf.
+
 ## Wat je opbouwt blijft van jou
 
 Via Werkspot ben je vindbaar zolang je profiel er actief is. Via je eigen kanalen bouw je aan je eigen website en zichtbaarheid:

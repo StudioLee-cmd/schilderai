@@ -30,6 +30,8 @@ En wat krijg je daarvoor? Dan heb je iemand die er is van maandag tot woensdag, 
 - **Gelijktijdige oproepen:** Een AI-telefonist kan meerdere bellers tegelijk helpen.
 - **Vaste werkwijze:** De assistent volgt dezelfde instructies voor antwoorden en afspraken.
 
+Het Elite-pakket van SchilderAI uit de oorspronkelijke vergelijking was maandelijks opzegbaar.
+
 ## Automatisering met iemand die meekijkt
 
 Software kan het terugkerende werk doen. Een medewerker of specialist kan de instellingen beheren, advertenties bijstellen en controleren of de afspraken en meldingen goed doorlopen.

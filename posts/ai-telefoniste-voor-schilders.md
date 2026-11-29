@@ -23,7 +23,7 @@ Je telefoon blijft gewoon in je zak (of in de bus). Jij blijft gefocust op je we
 
 ## Voice AI: Je nieuwe planner die nooit pauze heeft
 
-Een AI-telefonist kan een gesprek voeren en antwoorden geven op basis van informatie over je bedrijf. In dit voorbeeld heet de telefonist Sarah.
+Een AI-telefonist kan met een natuurlijke stem een gesprek voeren en antwoorden geven op basis van informatie over je bedrijf. In dit voorbeeld heet de telefonist Sarah.
 
 ### Wat Sarah voor je doet:
 - **24/7 Opnemen:** Ook als jij vrij bent, op de steiger staat, slaapt, onder de douche staat of op vakantie bent. Je bedrijf is altijd 'open'. Een klant die op zondagavond belt voor een spoedklus? Sarah staat ze te woord.

@@ -73,7 +73,7 @@ Zo richt je het reviewverzoek in:
 
 - Kies het moment waarop het verzoek automatisch wordt verstuurd.
 - Gebruik WhatsApp of sms, afhankelijk van welk kanaal de klant het snelst ziet.
-- Voeg de directe reviewlink toe, zodat de klant meteen kan reageren.
+- Voeg de directe reviewlink toe, zodat de klant in ongeveer 30 seconden een review kan achterlaten.
 - Gebruik een NFC-kaart of QR-code voor een fysiek reviewverzoek.
 
 Lees ook hoe je [meer klanten vindt via Google](/blog/hoe-schilders-meer-klanten-vinden-via-google).

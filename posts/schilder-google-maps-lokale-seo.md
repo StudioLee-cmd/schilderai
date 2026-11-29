@@ -100,7 +100,7 @@ Niet wachten tot volgende week. Stuur dezelfde dag of de volgende ochtend een ko
 
 In je Google Bedrijfsprofiel zit een knop "Beoordelingen aanvragen" die een korte link genereert (g.page/r/...). Sla deze op in je telefoon en gebruik 'm overal. Klanten klikken erop, geven sterren, typen twee zinnen, klaar.
 
-Stel een automatisch, vriendelijk reviewverzoek in dat de klant binnen 24 uur na de klus ontvangt.
+Stel een automatisch, vriendelijk reviewverzoek in dat de klant 24 uur na de klus ontvangt.
 
 ### Reageer op elke review
 

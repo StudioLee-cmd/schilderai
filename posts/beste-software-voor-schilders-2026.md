@@ -61,7 +61,7 @@ Als schilder wil je bezig zijn met je vak, niet met software uitzoeken. Maar de 
 
 ## SchilderAI — bij de eerste publicatie van dit artikel
 
-Toen dit artikel in maart 2026 verscheen, combineerde SchilderAI planning, facturatie, automatische reviews via WhatsApp, een chatbot en optimalisatie voor AI-zoekmachines. De facturatie was minder diepgaand dan een boekhoudprogramma als Moneybird. Dit pakket wordt niet meer via deze site aangeboden, dus de vergelijking hieronder gaat over de andere opties. Wat je zelf aan [vindbaarheid op Google](/blog/hoe-schilders-meer-klanten-vinden-via-google) kunt doen, lees je in onze gids.
+Toen dit artikel in maart 2026 verscheen, combineerde SchilderAI planning, basisfacturatie, automatische reviews via WhatsApp, een chatbot en optimalisatie voor AI-zoekmachines. Het pakket kostte een vast bedrag per maand. Via Google en AI-zoekmachines hielp het exclusieve aanvragen binnen te halen die rechtstreeks bij het bedrijf terechtkwamen. De facturatie was minder diepgaand dan een boekhoudprogramma als Moneybird. Dit pakket wordt niet meer via deze site aangeboden, dus de vergelijking hieronder gaat over de andere opties. Wat je zelf aan [vindbaarheid op Google](/blog/hoe-schilders-meer-klanten-vinden-via-google) kunt doen, lees je in onze gids.
 
 ## Vergelijking: welke tool past bij jou?
 

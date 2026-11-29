@@ -37,7 +37,7 @@ Een AI-telefonist kan meerdere gesprekken tegelijk aannemen. Terwijl jij de geve
 
 Veel ondernemers denken dat AI hun vakmanschap wil vervangen. Dat is onzin. Een robot kan (voorlopig) niet tippen aan het gevoel van een vakman die een kozijn perfect lakt. Dit zijn drie soorten kantoorwerk die je met AI kunt ondersteunen:
 - **Telefonie en planning:** Een kracht op kantoor kost je al snel €35.000 per jaar. Een AI-telefonist kan 24/7 opnemen, afspraken plannen en vragen over m²-prijzen, verfsoorten en droogtijden beantwoorden.
-- **Marketing:** Wil je meer exclusieve klussen, zoals monumentaal schilderwerk of spuitwerk? Een bureau kostte in het voorbeeld €1.500 per maand. Met AI kun je teksten voor je projectfoto’s op Instagram en blogs opstellen.
+- **Marketing:** Wil je meer exclusieve klussen, zoals monumentaal schilderwerk of spuitwerk? Een bureau kostte in het voorbeeld €1.500 per maand. Met AI kun je projectfoto’s op Instagram plaatsen en teksten voor blogs opstellen.
 - **Boekhouding:** Je hebt nog steeds een boekhouder nodig. Voor het dagelijkse werk kan software bonnetjes verwerken en facturen automatisch versturen na oplevering.
 
 ## Waarom het een No-Brainer is voor elke schilder

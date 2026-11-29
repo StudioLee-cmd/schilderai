@@ -17,7 +17,7 @@ Deze partijen hebben vaak tientallen panden of projecten in beheer. Ze worden ge
 
 Stel je voor. Je gaat in gesprek met een grote aannemer in jouw regio die veel renovaties doet. Je zegt niet: "Bel me maar als je een klus hebt." Nee, je pakt je telefoon en zegt: "Hier is mijn eigen app. Als je een pand hebt dat geschilderd moet worden, maak je een foto in de app, je zet de meters erbij, en wij lossen het op."
 
-Zo’n klus-app kan een webapp zijn die klanten op hun telefoon installeren (PWA), met **jouw logo, jouw kleuren en jouw naam**.
+Zo’n klus-app kan een webapp zijn die klanten op hun telefoon installeren (PWA), met **jouw logo, jouw kleuren en jouw naam**. Bij de eerste publicatie bouwde SchilderAI zo’n app in de huisstijl van het bedrijf, uitsluitend als onderdeel van het toenmalige Elite-pakket.
 
 ### Wat kan de klant in de app?
 - **Direct Melden:** Nieuwe klus? Foto maken van het kozijn of de gevel, m2 doorgeven, gewenste afwerking selecteren en verzenden. Het staat direct in jouw systeem als werkbon. Geen telefoontjes of verloren appjes meer.
