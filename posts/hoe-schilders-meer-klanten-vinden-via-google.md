@@ -2,6 +2,7 @@
 title: "Hoe schilders meer klanten vinden via Google"
 excerpt: "Als schilder word je ingehuurd op vertrouwen — maar dat vertrouwen begint nu online. Zo zorg je dat potentiële klanten jou vinden vóór de concurrent."
 date: "2026-03-03"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/hoe-schilders-meer-klanten-vinden-via-google.png"
 tags: ["Vindbaarheid", "Google", "Klanten", "Schilder"]
@@ -99,19 +100,9 @@ Een AI Chatbot op je website pakt die berichten op. Hij verzamelt de contactgege
 
 ---
 
-## Wat SchilderAI voor je regelt
+## Meet welke stap aanvragen oplevert
 
-Jij schildert. Wij regelen de rest:
-
-- **Google Bedrijfsprofiel** volledig ingericht en bijgehouden
-- **Automatische reviews** na elke klus via WhatsApp
-- **AI Chatbot** die aanvragen opvangt buiten werktijd
-- **SEO-teksten** per dienst en werkgebied
-- **Maandrapportage** — hoeveel leads, via welk kanaal
-
-Meer aanvragen, minder gemiste kansen. Dat is het idee.
-
-**Ontdek wat SchilderAI voor jouw schildersbedrijf kan doen.** Neem contact op via [schilderai.nl](https://www.schilderai.nl).
+Noteer elke maand hoeveel aanvragen er binnenkomen en via welk kanaal.
 
 ---
 

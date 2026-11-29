@@ -2,6 +2,7 @@
 title: "Afspraakherinneringen voor schilders: minder gemiste afspraken"
 excerpt: "Klanten vergeten afspraken, jij rijdt voor niks. Automatische herinneringen via WhatsApp lossen dit op voor schildersbedrijven."
 date: "2026-04-05"
+updated: "2026-11-29"
 cluster: "afspraak-herinneringen"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/afspraak-herinneringen-schilder.jpg"
@@ -55,12 +56,10 @@ Schildersbedrijven die automatische herinneringen gebruiken melden:
 
 Je hoeft dit niet allemaal handmatig te doen. Met de juiste tools draait het op de achtergrond terwijl jij gewoon je werk doet als schilder.
 
-Een [AI telefonist](/voice-ai) vangt automatisch vragen op en plant afspraken in — ook buiten werktijd. Een [gratis scan](/gratis-scan) zorgt ervoor dat je bereikbaar bent zonder zelf de telefoon op te pakken. En met [automatische review-verzoeken](/reviews) bouw je ondertussen je online reputatie op.
+Een AI-telefonist kan automatisch vragen opvangen en afspraken inplannen, ook buiten werktijd. Met automatische reviewverzoeken bouw je ondertussen je online reputatie op.
 
-Het resultaat? Meer klanten, minder administratie, en een systeem dat draait zonder dat je eraan hoeft te denken. Alles begint met een [reviews](/reviews) — we analyseren je huidige situatie en laten zien wat er mogelijk is.
+Het resultaat? Meer klanten, minder administratie, en een systeem dat draait zonder dat je eraan hoeft te denken.
 
 ## Conclusie
 
 Herinneringen kosten je vijf minuten om in te stellen en besparen je uren per maand aan lege ritten en gemiste afspraken. Het is een van de simpelste verbeteringen met het grootste effect op je bedrijfsvoering.
-
-Wil je automatische herinneringen instellen voor jouw schildersbedrijf? [Vraag een gratis scan aan](/gratis-scan) en we regelen het voor je.

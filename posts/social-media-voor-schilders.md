@@ -1,7 +1,8 @@
 ---
 title: "Social media voor schilders die er een hekel aan hebben"
-excerpt: "Geen dansjes op TikTok. Gewoon je vakmanschap tonen. Met onze AI bouw je een portfolio op Instagram in 5 seconden per week."
+excerpt: "Laat je schilderwerk zien met voor-en-nafoto’s en gebruik AI om er een bericht voor social media van te maken."
 date: "2026-01-15"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/social-media-voor-schilders.png"
 tags: ["Social Media", "Branding", "Automatisering"]
@@ -18,14 +19,14 @@ Waarschijnlijk maak je al foto's. Je hebt er honderden op je telefoon staan. Van
 
 Waarom niet? Omdat je 's avonds op de bank zit en geen zin hebt om teksten te bedenken. "Wat moet ik erbij zetten?", "Welke hashtags moet ik gebruiken?", "Hoe werkt die app ook alweer?". Het gedoe houdt je tegen. En dus blijft je Facebookpagina leeg en lijkt het voor de buitenwereld alsof je geen werk hebt.
 
-## De 5-Seconden Workflow van SchilderAI
+## Van klusfoto naar een bericht
 
-Wij hebben het proces gestript tot de absolute essentie. Omdat we weten dat je druk bent. Het kost je letterlijk 5 seconden na een klus. Geen gedoe, geen apps openen, geen teksten typen.
+Gebruik een mooie afgeronde klus om een bericht voor je portfolio voor te bereiden.
 - **Stap 1:** Je hebt een mooie klus opgeleverd. Je pakt je telefoon.
 - **Stap 2:** Je maakt twee foto's (bijvoorbeeld een voor-foto van het verweerde kozijn en een na-foto van het strak gelakte resultaat).
 - **Stap 3:** Je appt ze naar je AI-assistent via WhatsApp. Gewoon, in de chat die je al hebt. Je typt er misschien bij: "Kozijnen in Utrecht, hoogglans gelakt." **Klaar.**
 
-## De Magie: Wat onze AI vervolgens doet
+## Wat een AI-assistent met de foto kan doen
 
 Zodra jij die foto stuurt, neemt de AI het over. De AI "bekijkt" jouw foto met geavanceerde computervisie. Hij herkent direct wat het is: "Hé, dit zijn vers gelakte kozijnen, hoogglans afwerking, klaar voor oplevering."
 
@@ -35,4 +36,4 @@ Vervolgens schrijft de AI **zelf** een leuke, wervende, professionele tekst die 
 
 Maar daar stopt het niet. Hij voegt automatisch de juiste hashtags toe die populair zijn in jouw regio en niche (#schilder #schilderwerk #kozijnen #renovatie #utrecht #vakmanschap). Hij kiest het beste moment om te posten (wanneer jouw potentiële klanten online zijn, bijvoorbeeld zondagochtend). En hij plaatst het automatisch op Instagram, Facebook en LinkedIn tegelijk.
 
-Jij hoeft niets te doen, alleen maar goed werk leveren en een foto maken. Zo bouw je in een jaar tijd een portfolio op waar je 'u' tegen zegt, zonder dat het je ook maar één minuut extra tijd kost. En dat portfolio? Dat zorgt ervoor dat klanten JOU bellen in plaats van de concurrent.
+Met foto’s van afgeronde klussen bouw je geleidelijk een portfolio op, zodat potentiële klanten je werk kunnen zien voordat ze bellen.

@@ -2,6 +2,7 @@
 title: "Eerste indruk bij een schilderklant: zo win je de opdracht"
 excerpt: "De eerste indruk bepaalt of je de klus krijgt. Leer hoe je als schilder vanaf het eerste contact vertrouwen opbouwt en meer opdrachten binnenhaalt."
 date: "2026-04-17"
+updated: "2026-11-29"
 cluster: "lead-opvolging"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/eerste-indruk-schilderklant-opdracht.jpg"
@@ -19,7 +20,7 @@ Vijf jaar geleden was een reactie binnen een dag normaal. Vandaag verwachten kla
 
 De oplossing hoeft niet ingewikkeld te zijn. Een korte bevestiging via WhatsApp of SMS volstaat: "Bedankt voor je aanvraag. Ik neem vandaag nog contact op om de klus te bespreken." Daarmee laat je zien dat de aanvraag is gezien en serieus wordt genomen.
 
-Kun je niet altijd direct reageren omdat je op een klus staat? Dan kan een [AI chatbot](/chatbot) op je website die eerste reactie automatisch afhandelen: de vraag bevestigen, basisinformatie verzamelen en een terugbelmoment voorstellen.
+Kun je niet altijd direct reageren omdat je op een klus staat? Dan kan een AI chatbot op je website die eerste reactie automatisch afhandelen: de vraag bevestigen, basisinformatie verzamelen en een terugbelmoment voorstellen.
 
 ## Het inspectiebezoek als verkoopmoment
 
@@ -45,8 +46,8 @@ Je hebt de offerte gestuurd, drie dagen stilte. Veel schilders wachten dan passi
 
 Een kort berichtje werkt het best: "Hoi, ik wilde even checken of je mijn offerte hebt ontvangen en of er nog vragen zijn. Geen haast, maar ik plan graag vooruit." Kort, niet pusherig en het geeft de klant een makkelijk excuus om te reageren.
 
-Wil je dit automatiseren zonder het persoonlijke te verliezen? Met een [AI telefonist](/voice-ai) kun je automatische opvolgberichten insturen op het juiste moment, afgestemd op jouw planning.
+Wil je dit automatiseren zonder het persoonlijke te verliezen? Met een AI telefonist kun je automatische opvolgberichten insturen op het juiste moment, afgestemd op jouw planning.
 
 ## Maak van elk contact een kans
 
-Elke aanvraag is een kans op een opdracht die maanden of jaren doorwerkt via aanbevelingen. Behandel het eerste contact met dezelfde zorg als de klus zelf. Reageer snel, wees professioneel bij de inspectie, stuur een duidelijke offerte en volg op wanneer het stil blijft. Wil je weten hoe je meer aanvragen kunt omzetten in opdrachten? Vraag een [gratis scan](/gratis-scan) aan en ontdek je verbeterpunten.
+Elke aanvraag is een kans op een opdracht die maanden of jaren doorwerkt via aanbevelingen. Behandel het eerste contact met dezelfde zorg als de klus zelf. Reageer snel, wees professioneel bij de inspectie, stuur een duidelijke offerte en volg op wanneer het stil blijft.

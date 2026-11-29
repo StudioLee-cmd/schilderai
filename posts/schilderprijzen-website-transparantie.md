@@ -2,6 +2,7 @@
 title: "Schilderprijzen op je website: transparantie die oplevert"
 excerpt: "Moet je als schilder prijzen op je website tonen? Ontdek hoe transparantie meer en betere aanvragen oplevert."
 date: "2026-03-28"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/schilderprijzen-website-transparantie.png"
 tags: ["prijzen communiceren", "schilder", "website"]
@@ -55,11 +56,3 @@ Prijsgerelateerde zoekopdrachten hebben hoge volumes: "schilder kosten", "huis l
 ## Begin vandaag
 
 Start met je 5 meest gevraagde diensten. Publiceer vanafprijzen met een duidelijke disclaimer. Meet het resultaat na een maand. De meeste schilders die deze stap zetten, zien direct meer en betere leads binnenkomen via hun website.
-
-## Hulp nodig?
-
-Bij SchilderAI helpen we schilders met het optimaliseren van hun website en prijzenstrategie. Alles voor slechts 15 minuten per maand van jouw tijd.
-
-Geen groei?
-
-Vraag een [gratis AI-scan](/gratis-scan) aan.

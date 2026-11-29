@@ -2,6 +2,7 @@
 title: "Offerte opvolgen als schilder: van vrijblijvend naar opdracht"
 excerpt: "Stuur je offertes maar hoor je niks terug? Leer hoe je als schilder je offertes opvolgt en meer opdrachten binnenhaalt zonder opdringerig over te komen."
 date: "2026-04-11"
+updated: "2026-11-29"
 cluster: "lead-opvolging"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/offerte-opvolgen-schilder-opdracht.jpg"
@@ -60,7 +61,7 @@ Geef ze een zachte reden om nu te beslissen:
 
 Zonder systeem vergeet je welke offertes openstaan en wanneer je voor het laatst contact hebt gehad. Een simpele spreadsheet of notitie-app is al voldoende. Noteer bij elke offerte: klantnaam, datum verstuurd, bedrag, en wanneer je hebt opgevolgd.
 
-Beter nog: gebruik een CRM-systeem dat dit automatisch bijhoudt. Je ziet in één overzicht welke offertes openstaan, welke klanten je moet bellen en welke opdrachten binnen zijn. Als schilder heb je geen ingewikkeld systeem nodig. Een [eenvoudig klantbeheersysteem](/chatbot) dat je leads, offertes en opvolging bundelt is genoeg.
+Beter nog: gebruik een CRM-systeem dat dit automatisch bijhoudt. Je ziet in één overzicht welke offertes openstaan, welke klanten je moet bellen en welke opdrachten binnen zijn. Als schilder heb je geen ingewikkeld systeem nodig. Een eenvoudig klantbeheersysteem dat je leads, offertes en opvolging bundelt is genoeg.
 
 ## Wat als de klant alsnog nee zegt?
 
@@ -71,5 +72,3 @@ Reageer altijd positief: "Geen probleem, ik snap het. Mocht je in de toekomst sc
 ## Meer opdrachten begint bij betere opvolging
 
 Je hoeft niet meer leads te genereren om meer opdrachten te krijgen. Je hoeft alleen de leads die je al hebt beter op te volgen. Door consequent binnen twee dagen op te volgen, drie contactmomenten in te plannen en het accepteren makkelijk te maken, haal je meer uit elke offerte die je verstuurt.
-
-Wil je weten hoeveel opdrachten je nu mist en waar de verbeterpunten zitten? Vraag een [gratis scan](/gratis-scan) aan. Je krijgt inzicht in je online zichtbaarheid, je opvolging en concrete stappen om meer offertes om te zetten in opdrachten.

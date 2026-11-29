@@ -2,6 +2,7 @@
 title: "Specialisatie als schilder: 5 niches met meer omzet per dag"
 excerpt: "Waarom generalisten op uurprijs concurreren en gespecialiseerde schilders dagtarieven vragen — plus 5 niches die nu groeien in Nederland."
 date: "2026-04-22"
+updated: "2026-11-29"
 cluster: "specialisatie"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/schilder-specialisatie-niches-meer-omzet.jpg"
@@ -59,7 +60,7 @@ Typ je potentiële niche in Google en kijk wie al ranked. Veel concurrentie bete
 
 ### Stap 3: bouw je website en portfolio rond de niche
 
-De fatale fout die veel schilders maken: ze beslissen om zich te specialiseren maar blijven een generalistische website hebben. Resultaat: als een VvE-voorzitter jouw site bezoekt voor monumentenwerk, ziet hij zes categorieën en vraagt zich af of je wel echt specialist bent. Bouw een [website](/gratis-website) die in één zin duidelijk maakt waar jij voor kiest, met een portfolio dat uitsluitend dat type werk laat zien.
+De fatale fout die veel schilders maken: ze beslissen om zich te specialiseren maar blijven een generalistische website hebben. Resultaat: als een VvE-voorzitter jouw site bezoekt voor monumentenwerk, ziet hij zes categorieën en vraagt zich af of je wel echt specialist bent. Bouw een website die in één zin duidelijk maakt waar jij voor kiest, met een portfolio dat uitsluitend dat type werk laat zien.
 
 ## Hoe je je nieuwe specialisatie in de markt zet
 
@@ -69,14 +70,10 @@ Specialiseren zonder zichtbaar te zijn werkt niet. Drie dingen die je direct kun
 - Schrijf drie artikelen of case-studies rond de niche (portfolio-posts met voor-en-na)
 - Vraag bestaande klanten die op dat type werk positief waren om een specifiekere review ("fijn dat X een specialist is in Y")
 
-De combinatie van [lokale SEO](/seo), gerichte [Google-reviews](/reviews) en een portfolio dat één verhaal vertelt, zorgt dat jij binnen drie tot zes maanden bovenaan staat in je niche-zoekopdracht.
+De combinatie van lokale SEO, gerichte Google-reviews en een portfolio dat één verhaal vertelt, zorgt dat jij binnen drie tot zes maanden bovenaan staat in je niche-zoekopdracht.
 
 ## Wat dit gemiddeld oplevert
 
 Schilders die specialiseren naar een goed gekozen niche zien hun dagtarief stijgen van gemiddeld €400 naar €600-€700 binnen het eerste jaar. Dat is bij een werkagenda van 200 dagen per jaar een omzetverschil van €40.000 tot €60.000. Niet omdat ze harder werken, maar omdat klanten een andere prijs accepteren voor specialisme.
 
 Dat is niet alleen een mooi idee. Dat is een keuze die binnen negen tot twaalf maanden zichtbaar is in je omzet én in de kwaliteit van je klanten: niche-klanten zeuren minder over prijs en betalen op tijd.
-
-## Hoe wij je helpen te specialiseren
-
-Wij bouwen de volledige zichtbaarheid rond je gekozen niche in onze managed service: website, [Google Bedrijfsprofiel](/seo), reviews-flow en een contentstrategie die jouw specialisme voor lokale zoekers bovenaan zet. Binnen drie maanden is jouw niche jouw stempel in de regio.

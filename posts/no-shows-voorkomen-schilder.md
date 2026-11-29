@@ -2,6 +2,7 @@
 title: "No-shows voorkomen als schilder"
 excerpt: "Klant niet thuis op de afgesproken schilderdag? No-shows verstoren je planning en kosten omzet. Leer hoe je als schilder no-shows voorkomt met bewezen methoden."
 date: "2026-04-03"
+updated: "2026-11-29"
 cluster: "no-shows"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/no-shows-voorkomen-schilder.jpg"
@@ -77,6 +78,4 @@ Met een wachtlijst van flex-klanten kun je een slot vaak binnen een dag hervulle
 
 ## Conclusie
 
-No-shows als schilder voorkom je met drie pijlers: [automatische herinneringen](/chatbot), een duidelijke voorbereidingschecklist en een professioneel annuleringsbeleid. De investering is klein, de impact groot.
-
-Wil je ontdekken hoe SchilderAI je hele planning en klantcommunicatie automatiseert? Vraag een [gratis scan](/gratis-scan) aan. StudioLee regelt het — jij schildert.
+No-shows als schilder voorkom je met drie pijlers: automatische herinneringen, een duidelijke voorbereidingschecklist en een professioneel annuleringsbeleid. De investering is klein, de impact groot.

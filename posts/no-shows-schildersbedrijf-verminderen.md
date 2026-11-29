@@ -2,6 +2,7 @@
 title: "No-shows verminderen als schilder: concrete aanpak"
 excerpt: "Elke gemiste afspraak kost je als schilder honderden euro's. Leer hoe je no-shows vermindert met herinneringen, aanbetalingen en slimme planning."
 date: "2026-04-07"
+updated: "2026-11-29"
 cluster: "no-shows"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/no-shows-schildersbedrijf-verminderen.jpg"
@@ -47,7 +48,7 @@ De makkelijkste en meest effectieve maatregel: stuur twee automatische herinneri
 
 WhatsApp werkt het best: 98 procent van de Nederlanders gebruikt het, en het leespercentage is 95 procent (tegenover 20 procent voor e-mail). Een automatisch WhatsApp-bericht kost je niets en voorkomt de helft van alle no-shows.
 
-Je kunt herinneringen automatisch laten versturen via je boekingssysteem of met een [AI-chatbot](/chatbot) die je planning bijhoudt.
+Je kunt herinneringen automatisch laten versturen via je boekingssysteem of met een AI-chatbot die je planning bijhoudt.
 
 ## Stap 2: Vraag om actieve bevestiging
 
@@ -124,5 +125,3 @@ Met deze 7 stappen gecombineerd kun je no-shows terugbrengen van 10 procent naar
 - Per jaar: 6.000 tot 12.000 euro meer omzet
 
 En misschien nog belangrijker: minder frustratie, een voorspelbare planning, en meer vertrouwen in je werkweek.
-
-Wil je weten hoe je jouw planning en opvolging kunt verbeteren? Vraag een [gratis AI-scan](/gratis-scan) aan en ontdek binnen 24 uur waar je kansen laat liggen. Je vindbaarheid, planning en klantcommunicatie in een helder overzicht, inclusief concrete verbeterpunten.

@@ -2,6 +2,7 @@
 title: "Online reputatie schilder: reviews die klanten trekken"
 excerpt: "Je online reputatie bepaalt of nieuwe klanten jou bellen. Leer hoe je als schilder reviews verzamelt en je imago beschermt."
 date: "2026-03-27"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/online-reputatie-schilder.png"
 tags: ["online reputatie", "schilder", "reviews"]
@@ -73,11 +74,3 @@ Schilders die actief aan hun online reputatie werken zien:
 - Meer doorverwijzingen
 
 De investering in je online reputatie betaalt zichzelf terug. Elke review is een permanent verkoopargument dat 24 uur per dag werkt — ook wanneer jij op de ladder staat.
-
-## Hulp nodig?
-
-Bij SchilderAI helpen we schilders met het automatiseren van reviewverzoeken en het opbouwen van een sterke online reputatie. Alles voor slechts 15 minuten per maand van jouw tijd.
-
-Geen groei?
-
-Vraag een [gratis AI-scan](/gratis-scan) aan.

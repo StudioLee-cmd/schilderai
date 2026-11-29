@@ -2,6 +2,7 @@
 title: "Schilders werven via social media: vacatures die wel reacties krijgen"
 slug: schilders-werven-social-media
 date: "2026-11-28"
+updated: "2026-11-29"
 excerpt: "Geen reacties op je vacature? Zo werf je als schildersbedrijf nieuwe schilders via Instagram, Facebook en je eigen mensen, en hou je ze daarna vast."
 image: "/images/blog/schilders-werven-social-media.jpg"
 authorSlug: "tim-van-der-lee"
@@ -23,7 +24,7 @@ Daar zitten drie problemen in:
 2. **Elke vacature lijkt op de andere.** "Wij zoeken een ervaren schilder voor binnen- en buitenwerk, rijbewijs B, marktconform salaris." Er staan er honderd zo.
 3. **De schilder ziet niet bij wie hij komt te werken.** Geen gezichten, geen bus, geen klussen, geen sfeer.
 
-Op social media kun je alle drie oplossen. Een schilder die je post in zijn tijdlijn ziet terwijl hij niet zoekt, kan toch denken: daar wil ik wel eens heen. Hoe je social media in het algemeen inzet voor je bedrijf, lees je op de pagina over [social media voor schilders](/social-media). Hier gaat het alleen over werven.
+Op social media kun je alle drie oplossen. Een schilder die je post in zijn tijdlijn ziet terwijl hij niet zoekt, kan toch denken: daar wil ik wel eens heen. Lees ook hoe je [social media inzet voor je schildersbedrijf](/blog/social-media-voor-schilders). Hier gaat het alleen over werven.
 
 ## Laten zien hoe het is om bij jou te werken
 
@@ -86,7 +87,7 @@ Een schilder die reageert, reageert vaak 's avonds of in het weekend. Als je pas
 2. **Plan het eerste gesprek op de klus** of in de bus, niet op kantoor.
 3. **Laat hem een halve dag meedraaien** voordat je over een contract praat.
 
-Mis je telefoontjes omdat je zelf op de steiger staat? Dan loop je niet alleen klanten mis, maar ook sollicitanten. Een [AI-telefonist die opneemt als jij aan het werk bent](/voice-ai) noteert wie er belde en waarom, zodat je 's avonds weet wie je moet terugbellen.
+Mis je telefoontjes omdat je zelf op de steiger staat? Dan loop je niet alleen klanten mis, maar ook sollicitanten. Een AI-telefonist die opneemt als jij aan het werk bent noteert wie er belde en waarom, zodat je 's avonds weet wie je moet terugbellen.
 
 ## Behouden wie je vindt: de eerste maanden
 

@@ -2,6 +2,7 @@
 title: "Leadgeneratie als schilder: nieuwe klanten via slimme kanalen"
 excerpt: "Niet alleen Google levert klanten op. Ontdek welke leadkanalen schilders vaak missen en hoe je ze benut."
 date: "2026-03-24"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/leadgeneratie-schilder.png"
 tags: ["leadgeneratie", "schilder", "klanten werven"]
@@ -70,11 +71,7 @@ Je bestaande klanten zijn je beste verkopers. Maak het officieel:
 
 Vraag bij elke nieuwe klant: "Hoe heb je ons gevonden?" Houd dit bij in een simpel spreadsheet of CRM. Na 3 maanden weet je precies welke kanalen het meest opleveren.
 
-## Laat de leadgeneratie aan specialisten over
-
-Bij StudioLee bouwen we je online aanwezigheid uit zodat leads automatisch binnenkomen. Van [branding](/blog/personal-branding-schilder-regio) tot content marketing — alles afgestemd op jouw specialisatie. Met slechts **15 minuten per maand** aan jouw kant.
-
-[Vraag een gratis scan aan](/gratis-scan) en ontdek welke kanalen voor jou het best werken.
+Lees ook hoe je [als schilder herkenbaar wordt in je regio](/blog/personal-branding-schilder-regio).
 
 ## Conclusie
 

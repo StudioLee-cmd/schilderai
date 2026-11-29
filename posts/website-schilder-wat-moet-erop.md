@@ -2,6 +2,7 @@
 title: "Website als schilder: wat moet erop staan om klanten te trekken?"
 excerpt: "Je website is je digitale visitekaartje. Ontdek welke pagina's en content je als schilder nodig hebt om online klanten binnen te halen."
 date: "2026-04-12"
+updated: "2026-11-29"
 cluster: "vindbaarheid"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/website-schilder-wat-moet-erop.jpg"
@@ -65,7 +66,7 @@ Geen contactformulier met tien velden. Hoe korter het formulier, hoe meer mensen
 
 **Snelheid.** Meer dan 70 procent zoekt op mobiel. Als je site meer dan 3 seconden laadt op een telefoon, verlies je de helft van je bezoekers. Test het via Google PageSpeed Insights.
 
-**Blog.** Eén artikel per maand over een veelgestelde vraag ("Hoeveel kost het om een huis te laten schilderen?") versterkt je [vindbaarheid in Google](/seo).
+**Blog.** Eén artikel per maand over een veelgestelde vraag ("Hoeveel kost het om een huis te laten schilderen?") versterkt je vindbaarheid in Google.
 
 ## Begin met de basis
 
@@ -75,7 +76,3 @@ Je hoeft geen dure website te laten bouwen. De basis is:
 3. Projectfoto's
 4. Een kort contactformulier
 5. Je Google reviews zichtbaar
-
-Heb je nog geen goede website? Bekijk de mogelijkheden voor een [gratis website](/gratis-website) die al geoptimaliseerd is voor schilders.
-
-Wil je weten hoe je huidige website presteert? Vraag een [gratis scan](/gratis-scan) aan.

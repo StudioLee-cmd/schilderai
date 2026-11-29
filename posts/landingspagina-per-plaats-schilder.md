@@ -2,6 +2,7 @@
 title: "Een pagina per werkgebied: landingspagina's per plaats voor schilders"
 slug: landingspagina-per-plaats-schilder
 date: "2026-11-28"
+updated: "2026-11-29"
 excerpt: "Werk je in meerdere plaatsen? Zo maak je als schilder per plaats een eigen pagina die gevonden wordt, zonder dunne kopieën van dezelfde tekst."
 image: "/images/blog/landingspagina-per-plaats-schilder.jpg"
 authorSlug: "tim-van-der-lee"
@@ -22,7 +23,7 @@ Daar komen twee dingen bij:
 1. **De zoeker wil bewijs uit zijn eigen buurt.** Iemand in Soest wil zien dat je daar al gewerkt hebt. Een lijstje plaatsnamen bewijst niets.
 2. **Google Maps en je website versterken elkaar.** Je [bedrijfsprofiel op Google](/blog/google-bedrijfsprofiel-schilder-lokaal) en de kaart in de zoekresultaten tonen vooral bedrijven dicht bij de zoeker. Een sterke pagina per plaats geeft je in de gewone zoekresultaten een kans waar de kaart je overslaat.
 
-Hoe je in de kaart zelf hoger komt, staat in [lokale SEO voor schilders in Google Maps](/blog/schilder-google-maps-lokale-seo). Dit stuk gaat over je eigen website. Wil je weten hoe [SEO voor schilders](/seo) als geheel werkt, dan is dat de plek om te beginnen.
+Hoe je in de kaart zelf hoger komt, staat in [lokale SEO voor schilders in Google Maps](/blog/schilder-google-maps-lokale-seo). Dit stuk gaat over je eigen website. Lees ook [hoe schilders meer klanten vinden via Google](/blog/hoe-schilders-meer-klanten-vinden-via-google) voor de bredere aanpak.
 
 ## Wat een goede werkgebiedpagina bevat
 
@@ -62,7 +63,7 @@ Een korte omschrijving werkt beter dan een lange. Bijvoorbeeld: "Hoekwoning in L
 
 ### Reviews
 
-Vraag klanten bij het reviewverzoek om hun woonplaats te noemen, of noteer zelf bij welke klus een review hoort. Zet daarna per pagina 2 of 3 reviews van klanten uit die plaats. Een review die begint met "Fijne schilder uit de buurt, ons huis in Hoevelaken ziet er weer strak uit" doet op die pagina meer dan vijf algemene reviews. Hoe je structureel meer reviews binnenkrijgt, staat op de pagina over [Google reviews voor schilders](/reviews).
+Vraag klanten bij het reviewverzoek om hun woonplaats te noemen, of noteer zelf bij welke klus een review hoort. Zet daarna per pagina 2 of 3 reviews van klanten uit die plaats. Een review die begint met "Fijne schilder uit de buurt, ons huis in Hoevelaken ziet er weer strak uit" doet op die pagina meer dan vijf algemene reviews. Lees hoe je als schilder [structureel Google-reviews verzamelt](/blog/meer-google-reviews-als-schilder).
 
 ## Hoeveel plaatsen je aanmaakt zonder dunne pagina's
 

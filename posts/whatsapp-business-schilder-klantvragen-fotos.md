@@ -2,6 +2,7 @@
 title: "WhatsApp Business voor schilders: vragen en foto's afhandelen"
 slug: whatsapp-business-schilder-klantvragen-fotos
 date: "2026-11-26"
+updated: "2026-11-29"
 excerpt: "Zo richt je WhatsApp Business in als schilder: profiel, catalogus, labels, snelle antwoorden en foto's van klussen ordenen voor je offerte."
 image: "/images/blog/whatsapp-business-schilder-klantvragen-fotos.jpg"
 authorSlug: "tim-van-der-lee"
@@ -21,7 +22,7 @@ Daar komen drie voordelen bij:
 - Jij kunt antwoorden als het jou uitkomt, bijvoorbeeld in je koffiepauze.
 - Alles staat op schrift, dus je weet later precies wat er is afgesproken.
 
-Het nadeel ken je ook: berichten die tussen je privé-chats verdwijnen, klanten die verwachten dat je binnen 5 minuten reageert en foto's die je na 2 weken niet meer terugvindt. Daar is WhatsApp Business voor bedoeld. Wil je eerst het grotere verhaal over contact met klanten tot aan de oplevering, lees dan [klantcommunicatie als schilder](/blog/klantcommunicatie-schilder-vertrouwen). Voor vragen die binnenkomen via je website is een [chatbot op je site](/chatbot) het vergelijkbare kanaal.
+Het nadeel ken je ook: berichten die tussen je privé-chats verdwijnen, klanten die verwachten dat je binnen 5 minuten reageert en foto's die je na 2 weken niet meer terugvindt. Daar is WhatsApp Business voor bedoeld. Wil je eerst het grotere verhaal over contact met klanten tot aan de oplevering, lees dan [klantcommunicatie als schilder](/blog/klantcommunicatie-schilder-vertrouwen). Voor vragen die binnenkomen via je website is een chatbot op je site het vergelijkbare kanaal.
 
 ## WhatsApp Business inrichten: profiel, catalogus en labels
 
@@ -112,7 +113,7 @@ De standaard app helpt veel, maar je antwoordt nog steeds zelf. Op een gegeven m
 - Klanten wachten regelmatig langer dan een halve dag op antwoord.
 - Je stelt aan elke klant dezelfde 4 vragen voordat je een prijs kunt maken.
 
-Dan kan een assistent die de eerste vragen stelt, foto's ophaalt en een afspraak voorstelt je een groot deel van dat typwerk schelen. Hetzelfde idee werkt op je website met een [chatbot die aanvragen opvangt](/chatbot), en aan de telefoon met een [AI-telefonist](/voice-ai). Zo snel opvolgen loont: hoe snelheid het verschil maakt, lees je in [leads opvolgen als schilder](/blog/leads-opvolgen-schilder-snelheid).
+Dan kan een assistent die de eerste vragen stelt, foto's ophaalt en een afspraak voorstelt je een groot deel van dat typwerk schelen. Hetzelfde idee werkt op je website met een chatbot die aanvragen opvangt, en aan de telefoon met een AI-telefonist. Zo snel opvolgen loont: hoe snelheid het verschil maakt, lees je in [leads opvolgen als schilder](/blog/leads-opvolgen-schilder-snelheid).
 
 ## Veelgemaakte fouten met WhatsApp als schilder
 
@@ -133,4 +134,4 @@ Je hebt geen hele dag nodig. Plan één avond van een uur en doe dit:
 4. Zet een afwezigheidsbericht aan voor 's avonds en in het weekend.
 5. Maak de 5 labels aan en geef je openstaande gesprekken een label.
 
-Na een week merk je dat je minder typt en minder zoekt. Kijk daarna of je website dezelfde snelheid biedt, met een [chatbot voor schilders](/chatbot) die ook 's avonds antwoord geeft.
+Na een week merk je dat je minder typt en minder zoekt. Kijk daarna of je website dezelfde snelheid biedt. Een chatbot kan ook ’s avonds antwoord geven.

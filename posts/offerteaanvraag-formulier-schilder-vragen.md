@@ -2,6 +2,7 @@
 title: "Offerteaanvraagformulier voor schilders: welke vragen stel je?"
 slug: offerteaanvraag-formulier-schilder-vragen
 date: "2026-11-26"
+updated: "2026-11-29"
 excerpt: "Welke vragen zet je als schilder in je offerteaanvraag formulier? De 5 vaste velden, foto's uploaden en de balans tussen drempel en informatie."
 image: "/images/blog/offerteaanvraag-formulier-schilder-vragen.jpg"
 authorSlug: "tim-van-der-lee"
@@ -25,7 +26,7 @@ Tel de stappen maar eens na bij zo'n aanvraag:
 
 Vijf stappen voordat je kunt rekenen. Bij elke stap haakt een deel van de klanten af. Een formulier dat de juiste vragen stelt, haalt stap 2 tot en met 4 weg. Dan ga je van aanvraag naar prijs, of van aanvraag naar een gericht bezoek.
 
-Het hele offerteproces, van aanvraag tot handtekening, staat in [je offerteproces als schilder verbeteren](/blog/offerte-proces-schilder-verbeteren). Dit artikel gaat over de eerste stap: wat er in het formulier staat. Dezelfde vragen kan ook een [chatbot op je website](/chatbot) stellen; daarover verderop meer.
+Het hele offerteproces, van aanvraag tot handtekening, staat in [je offerteproces als schilder verbeteren](/blog/offerte-proces-schilder-verbeteren). Dit artikel gaat over de eerste stap: wat er in het formulier staat. Dezelfde vragen kan ook een chatbot op je website stellen; daarover verderop meer.
 
 ## De vaste velden: soort werk, oppervlak, binnen of buiten
 
@@ -98,7 +99,7 @@ Daarna is snelheid alles. Een aanvraag die binnen een uur een reactie krijgt, is
 
 Niet iedereen vult graag een formulier in. Sommige klanten willen gewoon een vraag stellen. Voor hen werkt een chatbot die dezelfde vragen stelt als je formulier, maar dan als gesprek. "Gaat het om binnen of buiten?" "Hoeveel ruimtes ongeveer?" "Wil je een paar foto's sturen?" Het resultaat is hetzelfde: een aanvraag met alle informatie, ook als die om 22:00 binnenkomt.
 
-Zet in elk geval je telefoonnummer naast het formulier. Een klant die liever belt, moet dat kunnen. Neem je overdag niet op, dan kan een [AI-telefonist](/voice-ai) die oproepen opvangen.
+Zet in elk geval je telefoonnummer naast het formulier. Een klant die liever belt, moet dat kunnen. Neem je overdag niet op, dan kan een AI-telefonist die oproepen opvangen.
 
 ## Veelgemaakte fouten in offerteformulieren
 
@@ -118,4 +119,4 @@ Kijk vandaag kritisch naar je eigen formulier en pak het in drie stappen aan:
 2. Pas het aan naar de 5 vaste velden, met periode, bouwjaar en foto's als vrijwillig.
 3. Zet onder het uploadveld welke 3 foto's je wilt en schrijf een bevestiging die zegt wanneer de klant van je hoort.
 
-Houd daarna een maand bij hoe vaak je nog moet navragen voor je een prijs kunt maken. Dat getal laat zien of je formulier werkt. Wil je dat aanvragen ook buiten je werktijden compleet binnenkomen, kijk dan wat een [chatbot voor schilders](/chatbot) voor je opvangt.
+Houd daarna een maand bij hoe vaak je nog moet navragen voor je een prijs kunt maken. Dat getal laat zien of je formulier werkt. Een chatbot kan buiten je werktijden dezelfde vragen stellen als het formulier.

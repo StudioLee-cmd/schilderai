@@ -2,6 +2,7 @@
 title: "Schilder offerte-doorlooptijd inkorten van 14 naar 3 werkdagen"
 excerpt: "Zo breng je je offerte-doorlooptijd als schilder van 14 naar 3 werkdagen terug zonder kwaliteitsverlies — de klant kiest zelden de langzaamste."
 date: "2026-04-20"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/schilder-offerte-doorlooptijd-inkorten.jpg"
 tags: ["Offertes", "Snelheid", "Schilder"]
@@ -35,8 +36,6 @@ Wat de chatbot uitvraagt:
 - Foto's van de te schilderen oppervlakken
 
 Met deze informatie binnen kun je op dag 1 nog een bandbreedte-offerte sturen voor eenvoudige klussen, of een bezichtigingsmoment voorstellen voor complexere werk. De eerste fase kort je met 2 tot 3 dagen in.
-
-Bekijk onze aanpak voor [een AI chatbot voor schildersbedrijven](/chatbot) voor hoe we de intake-flow per klustype opzetten.
 
 ## Verandering 2: bezichtiging alleen waar écht nodig
 
@@ -89,5 +88,3 @@ Twee tot drie weken tot volledige implementatie:
 - **Week 1:** werk je offerte-template uit voor de vijf meest-voorkomende klustypes
 - **Week 2:** installeer AI chatbot met intake-flow per klustype + verplichte foto-upload
 - **Week 3:** train jezelf op nieuwe workflow (bandbreedte-offerte waar kan, alleen rijden waar moet)
-
-Wil je dat STUDIOLEE de complete offerte-flow voor jouw schildersbedrijf versnelt, inclusief AI chatbot, template-werk en koppeling met je offertesoftware? Doe onze [gratis AI-scan](/gratis-scan) om te zien hoeveel omzet je huidige doorlooptijd je ontgaat. Binnen vijf minuten een realistische berekening voor jouw specifieke situatie.

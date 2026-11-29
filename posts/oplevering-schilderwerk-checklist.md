@@ -2,6 +2,7 @@
 title: "Oplevering van schilderwerk: checklist voor een tevreden klant"
 slug: oplevering-schilderwerk-checklist
 date: "2026-11-26"
+updated: "2026-11-29"
 excerpt: "Een vaste oplevering van schilderwerk voorkomt discussie over meerwerk. Met checklist per ruimte, restpunten met datum en de brug naar je review."
 image: "/images/blog/oplevering-schilderwerk-checklist.jpg"
 authorSlug: "tim-van-der-lee"
@@ -15,7 +16,7 @@ De laatste laag zit erop, de tape is eraf en je wilt door naar de volgende klus.
 
 Van een klus blijft bij een klant vaak vooral het einde hangen. Hoe netjes je de dagen daarvoor werkte, telt mee, maar het laatste kwartier maakt de indruk af. Loop je samen door het huis, wijs je zelf een plekje aan dat je nog bijwerkt en laat je een schone ruimte achter, dan is dat het verhaal dat de klant aan de buren vertelt.
 
-Er speelt nog iets. Een klant die pas na je vertrek een vlekje ziet, voelt zich alleen gelaten. Een klant die het samen met jou ziet en hoort "dat werk ik morgen bij", voelt zich serieus genomen. Hetzelfde vlekje, een heel andere review. En [Google-reviews](/reviews) zijn voor een schilder wat mond-tot-mond vroeger was: de reviews die een nieuwe klant als eerste leest, wegen zwaar mee als hij beslist of hij jou belt.
+Er speelt nog iets. Een klant die pas na je vertrek een vlekje ziet, voelt zich alleen gelaten. Een klant die het samen met jou ziet en hoort "dat werk ik morgen bij", voelt zich serieus genomen. Hetzelfde vlekje, een heel andere review. En Google-reviews zijn voor een schilder wat mond-tot-mond vroeger was: de reviews die een nieuwe klant als eerste leest, wegen zwaar mee als hij beslist of hij jou belt.
 
 Daarom loont het om de oplevering als vast onderdeel van elke klus te zien, met een eigen plek in je planning. Reken op 20 tot 30 minuten voor een binnenklus en op 45 minuten voor een buitenklus met kozijnen.
 
@@ -86,7 +87,7 @@ Laat de klant het lijstje zien en geef hem een kopie, via WhatsApp of e-mail. Co
 
 ## Opruimen en onderhoudsadvies meegeven
 
-Een schone werkplek is het eerste wat de klant ziet. Veeg en zuig na, neem al je afval mee en zet alles terug zoals het stond. Maak voor je vertrekt 4 of 5 nafoto's in daglicht, met toestemming van de klant; die gebruik je later voor je [social media](/social-media) en je portfolio. Klinkt vanzelfsprekend, maar juist hier verliezen schilders punten.
+Een schone werkplek is het eerste wat de klant ziet. Veeg en zuig na, neem al je afval mee en zet alles terug zoals het stond. Maak voor je vertrekt 4 of 5 nafoto's in daglicht, met toestemming van de klant; die gebruik je later voor je social media en je portfolio. Klinkt vanzelfsprekend, maar juist hier verliezen schilders punten.
 
 Geef daarna een kort onderhoudsadvies mee. Op papier of in een bericht, met een paar regels:
 
@@ -129,4 +130,4 @@ Je hoeft geen nieuw systeem te bouwen. Begin bij je volgende klus:
 4. Leg restpunten vast met een datum en stuur de klant een kopie.
 5. Stuur na afronding van het laatste punt dezelfde dag je reviewlink.
 
-Doe dit drie klussen achter elkaar en het wordt een gewoonte. Je merkt het aan minder discussie over de factuur en aan meer [Google-reviews](/reviews) na elke klus.
+Doe dit drie klussen achter elkaar en het wordt een gewoonte. Je merkt het aan minder discussie over de factuur en aan meer Google-reviews na elke klus.

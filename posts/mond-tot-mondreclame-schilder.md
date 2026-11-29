@@ -2,6 +2,7 @@
 title: "Mond-tot-mondreclame als schilder: van tevreden klant naar aanbeveling"
 excerpt: "Mond-tot-mondreclame is de krachtigste marketingvorm voor schilders. Leer hoe je er actief voor zorgt dat klanten je aanbevelen."
 date: "2026-03-26"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/mond-tot-mondreclame-schilder.png"
 tags: ["mond-tot-mond", "schilder", "klantwerving"]
@@ -77,11 +78,3 @@ Je zult merken dat bepaalde buurten, bepaalde klanten en bepaalde periodes meer 
 Werk je in een nieuwbouwwijk? Dan hebben alle buren hetzelfde type huis en dezelfde behoeften. Een tevreden klant in zo'n wijk kan je vijf nieuwe klussen opleveren.
 
 Maak er een strategie van: lever uitzonderlijk werk bij de eerste klant, vraag actief om aanbevelingen, en bied de buren een kennismakingskorting.
-
-## Hulp nodig?
-
-Bij SchilderAI helpen we schilders met het opzetten van een systeem dat mond-tot-mondreclame stimuleert en versterkt met online marketing. Alles voor slechts 15 minuten per maand van jouw tijd.
-
-Geen groei? Het risico ligt 100% bij ons.
-
-Vraag een [gratis AI-scan](/gratis-scan) aan en ontdek hoe je meer uit je bestaande klantkring kunt halen.

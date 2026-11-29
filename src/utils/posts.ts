@@ -1,7 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import matter from 'gray-matter';
-import { marked } from 'marked';
+import { marked, Renderer, type Tokens } from 'marked';
 
 const postsDirectory = path.join(process.cwd(), 'posts');
 
@@ -11,6 +11,7 @@ export interface IPost {
     excerpt: string;
     content: string;
     date: string;
+    updated?: string;
     authorSlug: string;
     image: string;
     tags: string[];
@@ -35,6 +36,7 @@ export function getAllPosts(): IPost[] {
             excerpt: data.excerpt || '',
             content,
             date: data.date || '',
+            updated: data.updated,
             authorSlug: data.authorSlug || 'tim-van-der-lee',
             image: data.image || '',
             tags: data.tags || [],
@@ -58,6 +60,7 @@ export function getPostBySlug(slug: string): IPost | null {
         excerpt: data.excerpt || '',
         content,
         date: data.date || '',
+        updated: data.updated,
         authorSlug: data.authorSlug || 'tim-van-der-lee',
         image: data.image || '',
         tags: data.tags || [],
@@ -65,8 +68,14 @@ export function getPostBySlug(slug: string): IPost | null {
     };
 }
 
+class ArticleRenderer extends Renderer {
+    table(token: Tokens.Table): string {
+        return `<div class="blog-table-scroll" role="region" aria-label="Tabel" tabindex="0">${super.table(token)}</div>`;
+    }
+}
+
 export async function getPostHtml(slug: string): Promise<string> {
     const post = getPostBySlug(slug);
     if (!post) return '';
-    return await marked.parse(post.content);
+    return await marked.parse(post.content, { renderer: new ArticleRenderer() });
 }

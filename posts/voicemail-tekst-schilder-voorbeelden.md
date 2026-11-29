@@ -2,6 +2,7 @@
 title: "Voicemailtekst voor schilders: 5 voorbeelden die werken"
 slug: voicemail-tekst-schilder-voorbeelden
 date: "2026-11-27"
+updated: "2026-11-29"
 excerpt: "Vijf voorbeelden van een voicemail tekst voor de schilder op de steiger: wat er altijd in moet, wat je weglaat en hoe je binnen het uur terugbelt."
 image: "/images/blog/voicemail-tekst-schilder-voorbeelden.jpg"
 authorSlug: "tim-van-der-lee"
@@ -19,7 +20,7 @@ Voor de beller zegt dat iets. Een standaardstem klinkt alsof hij een verkeerd nu
 
 Een beller die een schilder zoekt, belt vaak meerdere bedrijven achter elkaar. Hij is niet ontevreden over jou, hij heeft gewoon haast. Je voicemail heeft één taak: zorgen dat hij bij jou blijft. Dat lukt als hij in 15 seconden hoort wie je bent, wanneer je terugbelt en wat hij in de tussentijd kan doen.
 
-Hoe een [AI-telefonist](/voice-ai) oproepen opvangt als jij niet kunt, lees je aan het eind. Dit artikel begint bij de eerste, eenvoudigste stap: je voicemail.
+Hoe een AI-telefonist oproepen opvangt als jij niet kunt, lees je aan het eind. Dit artikel begint bij de eerste, eenvoudigste stap: je voicemail.
 
 ## Wat er altijd in moet: naam, terugbeltijd en alternatief
 
@@ -98,7 +99,7 @@ Signalen dat je aan iets anders toe bent:
 - Veel bellers spreken niets in en je weet niet wie het waren.
 - Je belt 's avonds nog een half uur klanten terug.
 
-Dan kan een [AI-telefonist voor schilders](/voice-ai) de telefoon opnemen terwijl jij werkt. Die vraagt wat de klant wil, noteert zijn gegevens en plant waar nodig een moment in. Vragen die via je website binnenkomen, vangt een [chatbot](/chatbot) op dezelfde manier op. Zo blijven meer aanvragen bij jou, ook als je op de steiger staat.
+Dan kan een AI-telefonist voor schilders de telefoon opnemen terwijl jij werkt. Die vraagt wat de klant wil, noteert zijn gegevens en plant waar nodig een moment in. Vragen die via je website binnenkomen, vangt een chatbot op dezelfde manier op. Zo blijven meer aanvragen bij jou, ook als je op de steiger staat.
 
 ## Wat je deze week doet
 
@@ -110,4 +111,4 @@ Dit kost je minder dan een half uur:
 4. Zet een afwezigheidsbericht aan in WhatsApp Business.
 5. Zet 3 vaste momenten per dag in je telefoon om je voicemail te checken.
 
-Bel jezelf daarna nog een keer. Klinkt het als iemand bij wie je je huis zou laten schilderen? Dan is je voicemail klaar. Merk je na een paar weken dat je de oproepen niet bijhoudt, kijk dan wat een [AI-telefonist](/voice-ai) voor je opvangt.
+Bel jezelf daarna nog een keer. Klinkt het als iemand bij wie je je huis zou laten schilderen? Dan is je voicemail klaar. Merk je na een paar weken dat je de oproepen niet bijhoudt, dan kan een AI-telefonist ze opvangen en noteren wat de klant nodig heeft.

@@ -2,6 +2,7 @@
 title: "Offertes winnen als schilder: hoe je opvalt tussen de concurrentie"
 excerpt: "Klanten vragen drie offertes aan. Ontdek hoe je als schilder de offerte schrijft die het vaakst gekozen wordt."
 date: "2026-04-18"
+updated: "2026-11-29"
 cluster: "offerte-proces"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/offertes-winnen-schilder-concurrentie.jpg"
@@ -43,14 +44,12 @@ Je hebt de offerte gestuurd, drie dagen stilte. Veel schilders wachten passief. 
 
 "Hoi, ik wilde even checken of je mijn offerte hebt ontvangen en of er nog vragen zijn. Geen haast, maar ik plan graag vooruit." Kort, niet opdringerig en het geeft de klant een makkelijk excuus om te reageren.
 
-Met een [AI telefonist](/voice-ai) kun je opvolgberichten automatisch laten versturen op het juiste moment. Zo vergeet je het nooit en houdt het persoonlijk.
+Met een AI telefonist kun je opvolgberichten automatisch laten versturen op het juiste moment. Zo vergeet je het nooit en houdt het persoonlijk.
 
 ## Prijzen op je website als pre-selectie
 
-Overweeg om richtprijzen op je website te zetten. "Binnenschilderwerk: vanaf 18 euro per m2" of "Buitenschilderwerk kozijnen: vanaf 45 euro per kozijn." Klanten die bellen na het zien van je prijzen, weten al wat ze kunnen verwachten. Het gesprek gaat over de klus, niet over onderhandelen. Lees meer over hoe je [vindbaarheid](/seo) verbetert met de juiste content op je website.
+Overweeg om richtprijzen op je website te zetten. "Binnenschilderwerk: vanaf 18 euro per m2" of "Buitenschilderwerk kozijnen: vanaf 45 euro per kozijn." Klanten die bellen na het zien van je prijzen, weten al wat ze kunnen verwachten. Het gesprek gaat over de klus, niet over onderhandelen. Lees hoe je [met de juiste informatie op je website beter gevonden wordt](/blog/hoe-schilders-meer-klanten-vinden-via-google).
 
 ## Maak van je offerte je sterkste marketingtool
 
 Elke offerte die je stuurt is een kans om een klant te winnen of te verliezen. Investeer in een professioneel template, wees specifiek in je omschrijvingen, reageer snel en volg op. De schilders die dit doen, winnen structureel meer opdrachten dan de concurrenten die alleen op prijs concurreren.
-
-Wil je weten hoe je meer offerteaanvragen kunt binnenkrijgen? Vraag een [gratis scan](/gratis-scan) aan.

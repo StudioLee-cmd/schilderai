@@ -2,6 +2,7 @@
 title: "Leads opvolgen als schilder: snelheid wint"
 excerpt: "De schilder die het eerste belt na een offerteaanvraag, wint de klus. Ontdek hoe je als schilder sneller en slimmer leads opvolgt."
 date: "2026-04-03"
+updated: "2026-11-29"
 cluster: "lead-opvolging"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/leads-opvolgen-schilder-snelheid.jpg"
@@ -15,13 +16,13 @@ Als je binnen een uur reageert op een offerteaanvraag, is de kans op conversie v
 
 ## Automatische eerste reactie
 
-Je kunt niet altijd direct bellen als je op een ladder staat. Daarom is een [automatische eerste reactie](/chatbot) essentieel:
+Je kunt niet altijd direct bellen als je op een ladder staat. Daarom is een automatische eerste reactie essentieel:
 
 **Via je website:** Klant vult formulier in → automatisch antwoord binnen 1 minuut: "Bedankt voor je aanvraag! Ik neem binnen 2 uur contact op om een inspectie in te plannen."
 
 **Via telefoon (gemist):** Automatische WhatsApp binnen 30 seconden: "Sorry dat ik niet kon opnemen — ik sta op de ladder. Ik bel je terug. Wil je alvast een foto sturen van het schilderwerk?"
 
-Die eerste snelle reactie voorkomt dat de klant doorscrollt. Systemen zoals die van [SchilderAI](/) automatiseren dit volledig.
+Die eerste snelle reactie voorkomt dat de klant doorscrollt.
 
 ![Kleurstalen en verfroller klaar voor gebruik](/images/blog/leads-opvolgen-schilder-snelheid-2.jpg)
 
@@ -58,5 +59,3 @@ Beide. Start met een automatisch bericht (WhatsApp/mail) en volg op met een tele
 ## Conclusie
 
 Leads opvolgen als schilder draait om snelheid en persoonlijkheid. Automatiseer de eerste reactie, bel na elke offerte en bied kleuradvies als extra service. De schilder die het beste communiceert, wint de klus.
-
-Wil je weten hoe SchilderAI je lead opvolging automatiseert? Vraag een [gratis scan](/gratis-scan) aan. StudioLee regelt het — jij schildert.

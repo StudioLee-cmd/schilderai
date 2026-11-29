@@ -1,10 +1,11 @@
 ---
-title: "SchilderAI vs. kantoorpersoneel: waarom meer betalen?"
-excerpt: "De harde cijfers. Waarom zou je €3000 per maand betalen aan personeel als AI het beter kan voor een fractie van de prijs?"
+title: "AI of kantoorpersoneel voor je schildersbedrijf?"
+excerpt: "Wat kost een parttime kantoormedewerker en welke kantoortaken kun je automatiseren bij een schildersbedrijf?"
 date: "2026-01-25"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/schilder-ai-vs-personeel.png"
-tags: ["Managed Service", "Kostenbesparing", "Strategie"]
+tags: ["Automatisering", "Kostenbesparing", "Strategie"]
 cluster: "ai-automatisering"
 ---
 
@@ -23,18 +24,16 @@ Laten we de feiten en harde cijfers eens op een rij zetten. Stel je neemt een pa
 
 En wat krijg je daarvoor? Dan heb je iemand die er is van maandag tot woensdag, van 9 tot 5. Niet in het weekend. Niet 's avonds. Niet tijdens vakanties. En als ze griep heeft, of zwanger wordt, ligt je hele planning en bereikbaarheid stil. Bovendien moet je iemand inwerken, managen en functioneringsgesprekken voeren. Heb je daar zin in?
 
-### SchilderAI: Het Slimme Alternatief
+### Wat AI kan overnemen
 
-Vergelijk dat eens met ons Elite pakket (€297 / maand). Voor minder dan 10% van de kosten van een parttimer krijg je een systeem dat vele malen krachtiger is:
-- **24/7 Bereikbaarheid:** AI slaapt nooit, is nooit ziek, gaat nooit op vakantie en neemt ook op zondagavond op.
-- **Oneindige Schaalbaarheid:** Bellen er 10 mensen tegelijk? De AI helpt ze allemaal tegelijk. Een mens kan maar één telefoon vasthouden.
-- **Geen Werkgeversrisico's:** Geen contracten, geen ontslagbescherming, geen gedoe met Arbo-diensten. Maandelijks opzegbaar.
-- **Altijd Vrolijk:** De AI heeft nooit een ochtendhumeur en staat elke klant even vriendelijk te woord.
+- **Bereikbaarheid:** Een AI-telefonist kan ook ’s avonds, in het weekend en op feestdagen opnemen.
+- **Gelijktijdige oproepen:** Een AI-telefonist kan meerdere bellers tegelijk helpen.
+- **Vaste werkwijze:** De assistent volgt dezelfde instructies voor antwoorden en afspraken.
 
-## Managed Service: Het beste van twee werelden
+Het Elite-pakket van SchilderAI uit de oorspronkelijke vergelijking was maandelijks opzegbaar.
 
-Misschien denk je: "Maar ik ben digibeet, ik kan dat niet instellen." Of: "Ik vind het toch fijn als er een mens meekijkt." Dat snappen we heel goed. Daarom bieden we onze **Managed Service** aan.
+## Automatisering met iemand die meekijkt
 
-Hierbij doet de AI het zware, Repetitieve werk, maar kijkt een expert van ons team (een echt mens) mee om alles in goede banen te leiden. Wij stellen de flows in, wij optimaliseren je advertenties, wij checken of alles goed loopt. Jij hebt de voordelen van een marketingteam en een binnendienst, zonder de loonlijst en de zorgen. Wij zijn jouw partner op afstand.
+Software kan het terugkerende werk doen. Een medewerker of specialist kan de instellingen beheren, advertenties bijstellen en controleren of de afspraken en meldingen goed doorlopen.
 
 De conclusie is simpel: investeer in mensen op de vloer (daar verdien je het geld, meters maken), en laat computers het kantoorwerk doen. Dat is hoe je in 2026 een winstgevend en ontspannen schildersbedrijf runt.

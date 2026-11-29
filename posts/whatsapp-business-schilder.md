@@ -2,6 +2,7 @@
 title: "WhatsApp Business voor schilders: aanvragen en foto's vanaf de steiger"
 slug: whatsapp-business-schilder
 date: "2026-11-29"
+updated: "2026-11-29"
 excerpt: "Klanten appen je liever dan dat ze bellen. Zo richt je als schilder WhatsApp Business in: profiel, afwezigheidsbericht, foto-intake, labels en privacy."
 image: "/images/blog/whatsapp-business-schilder.jpg"
 authorSlug: "tim-van-der-lee"
@@ -23,7 +24,7 @@ Voor jou heeft dat ook voordelen:
 - Je hebt alles op schrift: wat de klant vroeg, welke kleur hij wilde, welke datum je afsprak.
 - Je ziet de klus al voordat je gaat kijken.
 
-Het nadeel: een app wacht niet. Een klant die 's avonds om negen uur een vraag stuurt en pas de volgende middag antwoord krijgt, heeft intussen ook twee andere schilders geappt. Hoe snel je moet reageren om de klus te winnen, staat in [leads opvolgen als schilder: snelheid wint](/blog/leads-opvolgen-schilder-snelheid). Komen de meeste aanvragen via je website binnen, dan vangt een [chatbot op je website](/chatbot) ze ook 's avonds op en vraagt hij direct naar adres, soort klus en foto's.
+Het nadeel: een app wacht niet. Een klant die 's avonds om negen uur een vraag stuurt en pas de volgende middag antwoord krijgt, heeft intussen ook twee andere schilders geappt. Hoe snel je moet reageren om de klus te winnen, staat in [leads opvolgen als schilder: snelheid wint](/blog/leads-opvolgen-schilder-snelheid). Komen de meeste aanvragen via je website binnen, dan vangt een chatbot op je website ze ook 's avonds op en vraagt hij direct naar adres, soort klus en foto's.
 
 ## WhatsApp Business of je privé-WhatsApp: het verschil
 
@@ -140,7 +141,7 @@ WhatsApp voelt informeel, maar de regels voor klantgegevens gelden gewoon. De AV
 
 ## Als je ook niet kunt appen
 
-WhatsApp Business lost veel op, maar niet alles. Klanten die bellen, blijven bellen. En als je in de drukke maanden de hele dag op de steiger staat, liggen ook de appjes tot de avond stil. Een [AI-telefonist die opneemt als jij schildert](/voice-ai) neemt gemiste oproepen aan, noteert wat de klant wil en stuurt je een samenvatting, zodat je 's avonds weet wie je moet terugappen.
+WhatsApp Business lost veel op, maar niet alles. Klanten die bellen, blijven bellen. En als je in de drukke maanden de hele dag op de steiger staat, liggen ook de appjes tot de avond stil. Een AI-telefonist die opneemt als jij schildert neemt gemiste oproepen aan, noteert wat de klant wil en stuurt je een samenvatting, zodat je 's avonds weet wie je moet terugappen.
 
 ## Wat je deze week doet
 

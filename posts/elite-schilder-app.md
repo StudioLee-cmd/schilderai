@@ -1,10 +1,11 @@
 ---
-title: "De Elite Schilder App: geef klanten hun eigen klus-app"
-excerpt: "Onderscheid jezelf van de prutsers. Met de Client App in het Elite plan kunnen jouw vaste klanten (Aannemers, woningbouw) zelf meldingen doen en status inzien."
+title: "Een eigen klus-app voor je schilderklanten"
+excerpt: "Met een eigen klus-app kunnen vaste zakelijke klanten meldingen doen en de status van schilderwerk inzien."
 date: "2026-02-01"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/elite-schilder-app.png"
-tags: ["Elite Plan", "Client App", "Innovatie"]
+tags: ["Client App", "Innovatie"]
 cluster: "software-vergelijking"
 ---
 
@@ -16,7 +17,7 @@ Deze partijen hebben vaak tientallen panden of projecten in beheer. Ze worden ge
 
 Stel je voor. Je gaat in gesprek met een grote aannemer in jouw regio die veel renovaties doet. Je zegt niet: "Bel me maar als je een klus hebt." Nee, je pakt je telefoon en zegt: "Hier is mijn eigen app. Als je een pand hebt dat geschilderd moet worden, maak je een foto in de app, je zet de meters erbij, en wij lossen het op."
 
-Als 'Elite' gebruiker van SchilderAI bouwen wij een eigen app voor jouw bedrijf (PWA). Met **jouw logo, jouw kleuren en jouw naam**. Jouw klanten kunnen die installeren op hun telefoon. Het lijkt alsof jij tienduizenden euro's in software hebt geïnvesteerd.
+Zo’n klus-app kan een webapp zijn die klanten op hun telefoon installeren (PWA), met **jouw logo, jouw kleuren en jouw naam**. Bij de eerste publicatie bouwde SchilderAI zo’n app in de huisstijl van het bedrijf, uitsluitend als onderdeel van het toenmalige Elite-pakket.
 
 ### Wat kan de klant in de app?
 - **Direct Melden:** Nieuwe klus? Foto maken van het kozijn of de gevel, m2 doorgeven, gewenste afwerking selecteren en verzenden. Het staat direct in jouw systeem als werkbon. Geen telefoontjes of verloren appjes meer.
@@ -30,5 +31,3 @@ Dit is strategisch goud waard. Dit noemen we een "Lock-In". Een aannemer die jou
 Waarom zou hij teruggaan naar een schilder die hij moet bellen, die niet opneemt, waar hij achter de factuur aan moet vangen en waar hij geen overzicht heeft? Dat doet hij niet.
 
 Je maakt jezelf onmisbaar. Je wordt de 'preferred supplier' omdat jij het proces voor hen makkelijker maakt dan wie dan ook. Zo win je met software, in plaats van alleen met je kwast. Je bindt klanten aan je voor de lange termijn.
-
-Deze app is exclusief onderdeel van ons Elite Plan. Wij bouwen hem voor je, helemaal in jouw huisstijl. Jij deelt hem uit aan je beste klanten en ziet je omzet stabiliseren en groeien.

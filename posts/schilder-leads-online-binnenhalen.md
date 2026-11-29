@@ -2,6 +2,7 @@
 title: "Leads online binnenhalen als schilder: van website naar opdracht"
 excerpt: "Je website kan je beste verkoper worden. Leer hoe schilders online structureel leads genereren en omzetten in opdrachten."
 date: "2026-04-06"
+updated: "2026-11-29"
 cluster: "lead-opvolging"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/schilder-leads-online-binnenhalen.jpg"
@@ -53,7 +54,7 @@ Niet "Neem contact op" maar "Vraag een gratis offerte aan." Specifiek, laagdremp
 
 ### AI Chatbot voor directe reactie
 
-Een [AI chatbot](/chatbot) op je website vangt bezoekers op die buiten kantooruren rondkijken. De chatbot beantwoordt veelgestelde vragen, verzamelt contactgegevens en plant zelfs een offerte-afspraak in. 40 procent van alle websitebezoekers komt buiten werktijden. Zonder chatbot mis je die allemaal.
+Een AI chatbot op je website vangt bezoekers op die buiten kantooruren rondkijken. De chatbot beantwoordt veelgestelde vragen, verzamelt contactgegevens en plant zelfs een offerte-afspraak in. 40 procent van alle websitebezoekers komt buiten werktijden. Zonder chatbot mis je die allemaal.
 
 ### Click-to-call op mobiel
 
@@ -71,7 +72,7 @@ Eigen leadgeneratie via je website en Google kost tijd maar is duurzamer:
 | Google Ads | €8-20 | 20-30% | Stopt als je stopt met betalen |
 | Eigen SEO | €0 (tijd) | 25-40% | Blijft jarenlang werken |
 
-De beste aanpak: gebruik leadplatformen voor snelle resultaten, en investeer tegelijk in je eigen [website](/gratis-website) en SEO voor de lange termijn.
+De beste aanpak: gebruik leadplatformen voor snelle resultaten, en investeer tegelijk in je eigen website en SEO voor de lange termijn.
 
 ## Stap 4: opvolging maakt het verschil
 
@@ -82,7 +83,7 @@ Automatiseer de opvolging:
 - Binnen 4 uur: persoonlijk contact, telefonisch of via WhatsApp
 - Na 48 uur (geen reactie op offerte): vriendelijke follow-up
 
-Met een [AI-telefonist](/voice-ai) vang je ook gemiste oproepen op terwijl je op de ladder staat.
+Met een AI-telefonist vang je ook gemiste oproepen op terwijl je op de ladder staat.
 
 ## Stap 5: van lead naar vaste klant
 
@@ -95,5 +96,3 @@ Automatiseer de nazorg: stuur jaarlijks een inspectie-herinnering, seizoenstips 
 1. Optimaliseer je Google Bedrijfsprofiel (gratis, 30 minuten)
 2. Plaats een offerte-formulier op elke pagina van je website
 3. Stel automatische leadopvolging in
-
-Wil je een compleet online groeiplan? [Vraag een gratis scan aan](/gratis-scan) en ontvang een analyse van je huidige online zichtbaarheid en concrete verbeterstappen.
