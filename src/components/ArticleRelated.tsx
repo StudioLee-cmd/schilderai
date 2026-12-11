@@ -1,14 +1,23 @@
 import React from 'react';
 import Link from 'next/link';
 import type { IPost } from '@/utils/posts';
+import { relatedSubjects, type RelatedSubjects } from '@/data/relatedSubjects';
 
 // Northstar own-site template (clusters/seo/own-sites/template): related articles under every article, and one
 // "Lees ook" link inside the text after its first section (clusters/seo/own_sites.py related-articles).
-// Chosen by subject: the same cluster, the tags and the title and excerpt words the two articles share that few other
-// articles carry (a word both titles carry counts twice; a tag or word on more than a quarter of the site's articles,
-// such as the trade's own name, says nothing of the subject), and how close the two whole texts are; never the
-// article itself, and never two near twins side by side (titles that open with the same uncommon word, as
-// "Kleuradvies geven" and "Kleuradvies als dienst", or share half their uncommon words).
+// On subject first: a card shows only an article that shares one of this article's subjects (the site's own map,
+// src/data/relatedSubjects.ts, written from clusters/seo/own-sites/related-subjects/<site>.json; a site without a map,
+// or a cluster the map does not name, keeps its cluster as its subject; two articles the map keeps apart never meet).
+// Among those, the same cluster comes first, then the article sharing more of its subjects, then the tags and the title and excerpt words the two articles share that few other articles carry (a word both
+// titles carry counts twice; a tag or word on more than a quarter of the site's articles, such as the trade's own
+// name, says nothing of the subject), and how close the two whole texts are; the date only breaks a tie. Five cards
+// where five articles on subject exist; never fewer than three (below three on subject, the "Lees ook" article is
+// shown as a card too, and only then the closest of the rest fill up). Never the article itself, never an article the map keeps off every card (no_card), and a near
+// twin of a card already shown (titles that open with the same uncommon word, as "Kleuradvies geven" and
+// "Kleuradvies als dienst", or share half their uncommon words) only after every other article on subject.
+export const CARDS = 5;
+export const LEAST = 3;
+
 const STOP = new Set(['voor', 'naar', 'over', 'door', 'deze', 'maar', 'niet', 'zijn', 'jouw', 'welke', 'wanneer', 'waarom',
     'zonder', 'tussen', 'hebben', 'kunnen', 'moet', 'moeten', 'wordt', 'worden', 'meer', 'minder', 'zelf', 'eerst', 'alle',
     'echt', 'goed', 'beter', 'werkt', 'doen', 'maak', 'maken', 'krijg', 'krijgen', 'zoals', 'waar', 'eerste', 'tweede', 'vaak',
@@ -24,10 +33,22 @@ function words(text: string): string[] {
     return plain.split(/[^a-z0-9]+/).filter((w) => w.length >= 4 && !STOP.has(w)).map(stem);
 }
 
-interface Subject { title: string[]; words: Set<string>; titleWords: Set<string>; tags: Set<string>; text: Map<string, number> }
+interface Subject { title: string[]; words: Set<string>; titleWords: Set<string>; tags: Set<string>; text: Map<string, number>; subjects: Set<string> }
 interface Library { common: number; wordSpread: Map<string, number>; tagSpread: Map<string, number>; of: Map<string, Subject> }
 
 const libraries = new Map<string, Library>();
+
+/** The subjects an article is read for: each subject of the map that names its cluster or the article itself and does
+ *  not except it; none of those, its cluster (or, without one, nothing but the fill). */
+export function subjectsOf(post: IPost, map: RelatedSubjects = relatedSubjects): Set<string> {
+    const out = new Set<string>();
+    Object.entries(map.subjects).forEach(([name, s]) => {
+        if ((s.except || []).includes(post.slug)) return;
+        if ((post.cluster && (s.clusters || []).includes(post.cluster)) || (s.articles || []).includes(post.slug)) out.add(name);
+    });
+    if (out.size === 0 && post.cluster) out.add(`cluster:${post.cluster}`);
+    return out;
+}
 
 /** Each article's subject, read once per set of articles (every article page of one build asks for the same set). */
 function library(posts: IPost[]): Library {
@@ -56,7 +77,7 @@ function library(posts: IPost[]): Library {
         });
         const norm = Math.sqrt(Array.from(text.values()).reduce((a, x) => a + x * x, 0)) || 1;
         text.forEach((x, w) => text.set(w, x / norm));
-        of.set(r.post.slug, { title: r.title, words: new Set(words(`${r.post.title} ${r.post.excerpt}`)), titleWords: new Set(r.title), tags: r.tags, text });
+        of.set(r.post.slug, { title: r.title, words: new Set(words(`${r.post.title} ${r.post.excerpt}`)), titleWords: new Set(r.title), tags: r.tags, text, subjects: subjectsOf(r.post) });
     });
     const made = {
         common: Math.max(2, Math.floor(posts.length / 4)), of,
@@ -66,27 +87,44 @@ function library(posts: IPost[]): Library {
     return made;
 }
 
-/** Every other article, the closest subject first. */
+/** Two articles the map keeps apart (read side by side and found off subject although they share a subject). */
+function apart(a: IPost, b: IPost, map: RelatedSubjects = relatedSubjects): boolean {
+    return (map.apart?.[a.slug] || []).includes(b.slug) || (map.apart?.[b.slug] || []).includes(a.slug);
+}
+
+/** True when the two articles share a subject (the cards stay within these while there are enough). */
+export function onSubject(current: IPost, other: IPost, posts: IPost[]): boolean {
+    const lib = library(posts.some((p) => p.slug === current.slug) ? posts : [current, ...posts]);
+    const mine = lib.of.get(current.slug)!.subjects;
+    return Array.from(lib.of.get(other.slug)?.subjects || []).some((s) => mine.has(s));
+}
+
+/** Every other article a card may show: those on subject first, the same cluster first among them, then the closest. */
 export function rankedRelated(current: IPost, posts: IPost[]): IPost[] {
     const lib = library(posts.some((p) => p.slug === current.slug) ? posts : [current, ...posts]);
     const mine = lib.of.get(current.slug)!;
+    const hidden = new Set(relatedSubjects.noCard || []);
     const rare = (a: Set<string>, b: Set<string>, spread: Map<string, number>) =>
         Array.from(a).filter((x) => b.has(x) && (spread.get(x) || 0) <= lib.common).length;
     const close = (a: Map<string, number>, b: Map<string, number>) => Array.from(a).reduce((sum, [w, x]) => sum + x * (b.get(w) || 0), 0);
     return posts
-        .filter((p) => p.slug !== current.slug)
+        .filter((p) => p.slug !== current.slug && !hidden.has(p.slug) && !apart(current, p))
         .map((p) => {
             const theirs = lib.of.get(p.slug)!;
+            const shared = Array.from(theirs.subjects).filter((s) => mine.subjects.has(s)).length;
             return {
                 post: p,
-                score: (p.cluster && p.cluster === current.cluster ? 3 : 0)
-                    + 2 * rare(mine.tags, theirs.tags, lib.tagSpread)
+                subject: shared ? 1 : 0,
+                shared,
+                cluster: p.cluster && p.cluster === current.cluster ? 1 : 0,
+                score: 2 * rare(mine.tags, theirs.tags, lib.tagSpread)
                     + rare(mine.words, theirs.words, lib.wordSpread)
                     + rare(mine.titleWords, theirs.titleWords, lib.wordSpread)
                     + 6 * close(mine.text, theirs.text),
             };
         })
-        .sort((a, b) => b.score - a.score || new Date(b.post.date).getTime() - new Date(a.post.date).getTime())
+        .sort((a, b) => b.subject - a.subject || b.cluster - a.cluster || b.shared - a.shared || b.score - a.score
+            || new Date(b.post.date).getTime() - new Date(a.post.date).getTime())
         .map((x) => x.post);
 }
 
@@ -99,23 +137,33 @@ function twins(a: IPost, b: IPost, lib: Library): boolean {
     return ta[0] === tb[0] || shared / Math.min(new Set(ta).size, new Set(tb).size) >= 0.5;
 }
 
-/** The closest articles, never a near twin of one already shown (skip: shown elsewhere on the page, as the "Lees ook"). */
-export function relatedPosts(current: IPost, posts: IPost[], count = 3, skip: string[] = []): IPost[] {
+/** The cards: up to count articles on subject, a near twin of one already shown (skip: shown elsewhere on the page,
+ *  as the "Lees ook") only after every other article on subject; below least, the article skipped for the "Lees ook"
+ *  comes back as a card before the closest of the rest fill up to least. */
+export function relatedPosts(current: IPost, posts: IPost[], count = CARDS, skip: string[] = [], least = LEAST): IPost[] {
     const lib = library(posts.some((p) => p.slug === current.slug) ? posts : [current, ...posts]);
     const shown = posts.filter((p) => skip.includes(p.slug));
+    const ranked = rankedRelated(current, posts);
+    const fresh = (list: IPost[]) => list.filter((p) => !skip.includes(p.slug));
+    const all = ranked.filter((p) => onSubject(current, p, posts));
+    const on = fresh(all);
+    const rest = fresh(ranked.filter((p) => !onSubject(current, p, posts)));
     const out: IPost[] = [];
-    for (const p of rankedRelated(current, posts)) {
-        if (skip.includes(p.slug) || [...shown, ...out].some((q) => twins(p, q, lib))) continue;
-        out.push(p);
-        if (out.length === count) break;
-    }
+    const take = (list: IPost[], limit: number, twinsToo: boolean) => {
+        for (const p of list) {
+            if (out.length >= limit) break;
+            if (out.includes(p) || (!twinsToo && [...shown, ...out].some((q) => twins(p, q, lib)))) continue;
+            out.push(p);
+        }
+    };
+    take(on, count, false); take(on, count, true); take(all, least, true); take(rest, least, false); take(rest, least, true);
     return out;
 }
 
-/** The closest article the text does not link to yet: the "Lees ook" link inside the text. */
+/** The closest article on subject that the text does not link to yet: the "Lees ook" link inside the text. */
 export function readAlso(current: IPost, posts: IPost[], html: string): IPost | null {
     const linked = (slug: string) => new RegExp(`href="(?:https?://[^"/]+)?/blog/${slug.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}/?["#?]`).test(html);
-    return rankedRelated(current, posts).find((p) => !linked(p.slug)) || null;
+    return rankedRelated(current, posts).find((p) => onSubject(current, p, posts) && !linked(p.slug)) || null;
 }
 
 const escape = (text: string) => text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -132,12 +180,12 @@ export function withReadAlso(html: string, post: IPost | null): string {
 }
 
 export default function ArticleRelated({ current, posts, skip = [] }: { current: IPost; posts: IPost[]; skip?: string[] }) {
-    const related = relatedPosts(current, posts, 3, skip);
+    const related = relatedPosts(current, posts, CARDS, skip);
     if (related.length === 0) return null;
     return (
         <section data-related-articles className="mt-12">
             <h2 className="text-2xl font-bold mb-6 text-[var(--foreground)]">Verder lezen</h2>
-            <ul className="grid gap-4 md:grid-cols-3">
+            <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
                 {related.map((p) => (
                     <li key={p.slug}>
                         <Link
