@@ -1,4 +1,5 @@
 import React from 'react';
+import Image from 'next/image';
 import Link from 'next/link';
 import type { IPost } from '@/utils/posts';
 import { relatedSubjects, type RelatedSubjects } from '@/data/relatedSubjects';
@@ -11,11 +12,18 @@ import { relatedSubjects, type RelatedSubjects } from '@/data/relatedSubjects';
 // Among those, the same cluster comes first, then an article that shares a subject over one a subject only offers, then
 // the article sharing more of its subjects, then the tags and the title and excerpt words the two articles share that few other articles carry (a word both
 // titles carry counts twice; a tag or word on more than a quarter of the site's articles, such as the trade's own
-// name, says nothing of the subject), and how close the two whole texts are; the date only breaks a tie. Five cards
-// where five articles on subject exist; never fewer than three (below three on subject, the "Lees ook" article is
-// shown as a card too, and only then the closest of the rest fill up). Never the article itself, never an article the map keeps off every card (no_card), and a near
+// name, says nothing of the subject), and how close the two whole texts are; the date only breaks a tie.
+// One rule for the count (ux review 11-12): the best article on subject is the "Lees ook" in the text, the next five on
+// subject are the cards, and the cards show five wherever five articles on subject exist. Only when the subject has no
+// other article left for a card does the "Lees ook" article come back, as the last card; below three on subject the
+// closest of the rest fill up to three. Never the article itself, never an article the map keeps off every card (no_card), and a near
 // twin of a card already shown (titles that open with the same uncommon word, as "Kleuradvies geven" and
 // "Kleuradvies als dienst", or share half their uncommon words) only after every other article on subject.
+// The block: "Meer over <the subject the cards share>" (the map's Dutch label; without one, or with a card off subject,
+// "Meer artikelen om verder te lezen"), then the cards, all alike, as the site's /blog cards: the article's own picture
+// whole in its 16:9 shape (the site's photos carry their "Gemaakt met AI" label bottom-left, its illustrations their
+// subject on the right: a crop would cut one or the other), a touch dimmer in dark mode, its title, its excerpt from
+// 640 px and "Lees artikel"; on a phone a row with a small picture.
 export const CARDS = 5;
 export const LEAST = 3;
 
@@ -151,8 +159,8 @@ function twins(a: IPost, b: IPost, lib: Library): boolean {
 }
 
 /** The cards: up to count articles on subject, a near twin of one already shown (skip: shown elsewhere on the page,
- *  as the "Lees ook") only after every other article on subject; below least, the article skipped for the "Lees ook"
- *  comes back as a card before the closest of the rest fill up to least. */
+ *  as the "Lees ook") only after every other article on subject; when the subject has no other article left for the
+ *  count, the article skipped for the "Lees ook" comes back as the last card; below least, the closest of the rest fill. */
 export function relatedPosts(current: IPost, posts: IPost[], count = CARDS, skip: string[] = [], least = LEAST): IPost[] {
     const lib = library(posts.some((p) => p.slug === current.slug) ? posts : [current, ...posts]);
     const shown = posts.filter((p) => skip.includes(p.slug));
@@ -169,8 +177,24 @@ export function relatedPosts(current: IPost, posts: IPost[], count = CARDS, skip
             out.push(p);
         }
     };
-    take(on, count, false); take(on, count, true); take(all, least, true); take(rest, least, false); take(rest, least, true);
+    take(on, count, false); take(on, count, true); take(all, count, true); take(rest, least, false); take(rest, least, true);
     return out;
+}
+
+/** What the cards are about, in the map's own words: the label of this article's subject that most cards share (one
+ *  label: two glued together read as "reviews en reputatie en de klus zelf"); null when a card is off subject or no shared
+ *  subject has a label (a site without a map, a cluster the map does not name). */
+export function subjectLine(current: IPost, cards: IPost[], posts: IPost[], map: RelatedSubjects = relatedSubjects): string | null {
+    if (!cards.length || !cards.every((c) => onSubject(current, c, posts))) return null;
+    const lib = library(posts.some((p) => p.slug === current.slug) ? posts : [current, ...posts]);
+    const mine = lib.of.get(current.slug)!.subjects;
+    const count = new Map<string, number>();
+    cards.forEach((c) => (lib.of.get(c.slug)?.reach || new Set<string>()).forEach((s) => {
+        if (mine.has(s)) count.set(s, (count.get(s) || 0) + 1);
+    }));
+    const labels = Array.from(count).sort((a, b) => b[1] - a[1]).map(([s]) => map.subjects[s]?.label?.trim())
+        .filter((l): l is string => !!l);
+    return labels[0] || null;
 }
 
 /** The closest article on subject that the text does not link to yet: the "Lees ook" link inside the text. */
@@ -195,19 +219,31 @@ export function withReadAlso(html: string, post: IPost | null): string {
 export default function ArticleRelated({ current, posts, skip = [] }: { current: IPost; posts: IPost[]; skip?: string[] }) {
     const related = relatedPosts(current, posts, CARDS, skip);
     if (related.length === 0) return null;
+    const line = subjectLine(current, related, posts);
     return (
-        <section data-related-articles className="mt-12">
-            <h2 className="text-2xl font-bold mb-6 text-[var(--foreground)]">Verder lezen</h2>
+        <section data-related-articles aria-labelledby="related-articles-title" className="mt-16 pt-10 border-t border-[var(--card-border)]">
+            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[var(--secondary)] mb-2">Verder lezen</p>
+            <h2 id="related-articles-title" className="text-2xl md:text-3xl font-bold mb-8 text-[var(--foreground)] [overflow-wrap:anywhere]">
+                {line ? `Meer over ${line}` : 'Meer artikelen om verder te lezen'}
+            </h2>
             <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
                 {related.map((p) => (
                     <li key={p.slug}>
                         <Link
                             href={`/blog/${p.slug}`}
-                            className="block h-full p-5 bg-[var(--card-background)] rounded-2xl border border-[var(--card-border)] hover:border-[var(--secondary)] transition-colors"
+                            className="group flex h-full items-center sm:flex-col sm:items-stretch rounded-2xl border border-[var(--card-border)] bg-[var(--card-background)] overflow-hidden transition-all duration-300 hover:border-[var(--secondary)] hover:shadow-lg hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--secondary)]"
                         >
-                            <span className="block font-semibold text-[var(--foreground)] mb-2 [overflow-wrap:anywhere]">{p.title}</span>
-                            <span className="block text-sm text-[var(--foreground-accent)] line-clamp-3">{p.excerpt}</span>
-                            <span className="block mt-3 text-sm font-semibold text-[var(--secondary)]" aria-hidden="true">Lees artikel →</span>
+                            {p.image && (
+                                <span className="relative block w-28 sm:w-full aspect-[16/9] shrink-0 overflow-hidden rounded-lg sm:rounded-none ml-3 sm:ml-0">
+                                    <Image src={p.image} alt="" fill sizes="(min-width: 1024px) 250px, (min-width: 640px) 50vw, 112px"
+                                        className="object-cover object-left-bottom origin-bottom-left transition-transform duration-500 group-hover:scale-105 dark:brightness-[0.85]" />
+                                </span>
+                            )}
+                            <span className="flex min-w-0 flex-1 flex-col gap-2 p-4 pl-3 sm:pl-4">
+                                <span className="block font-semibold leading-snug text-[var(--foreground)] group-hover:text-[var(--secondary)] transition-colors line-clamp-3 [overflow-wrap:anywhere]">{p.title}</span>
+                                <span className="hidden sm:line-clamp-2 text-sm text-[var(--foreground-accent)]">{p.excerpt}</span>
+                                <span className="mt-auto pt-1 text-sm font-semibold text-[var(--secondary)]" aria-hidden="true">Lees artikel →</span>
+                            </span>
                         </Link>
                     </li>
                 ))}

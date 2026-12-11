@@ -2,7 +2,7 @@
 // Written by clusters/seo/own_sites.py related-articles from clusters/seo/own-sites/related-subjects/schilderai.json;
 // change that file and run the command again, never this one.
 export interface RelatedSubjects {
-    subjects: Record<string, { about?: string; clusters?: string[]; articles?: string[]; offered?: string[]; except?: string[] }>;
+    subjects: Record<string, { about?: string; label?: string; clusters?: string[]; articles?: string[]; offered?: string[]; except?: string[] }>;
     noCard?: string[];
     apart?: Record<string, string[]>;
 }
@@ -11,6 +11,7 @@ export const relatedSubjects: RelatedSubjects = {
     "subjects": {
         "uitvoering": {
             "about": "the job itself: preparation, the colour and finish register, extra work, delivery, the customer along the way",
+            "label": "de klus zelf",
             "clusters": [
                 "bedrijfsvoering",
                 "klanttevredenheid"
@@ -23,12 +24,14 @@ export const relatedSubjects: RelatedSubjects = {
         },
         "kleuradvies": {
             "about": "colour advice",
+            "label": "kleuradvies",
             "clusters": [
                 "kleuradvies"
             ]
         },
         "administratie": {
             "about": "invoices, VAT, unpaid bills, terms and extra work on paper",
+            "label": "facturen en administratie",
             "clusters": [
                 "administratie"
             ],
@@ -42,6 +45,7 @@ export const relatedSubjects: RelatedSubjects = {
         },
         "verzekering-en-aansprakelijkheid": {
             "about": "insurance and liability: what the policy and the terms cover",
+            "label": "verzekering en aansprakelijkheid",
             "articles": [
                 "aansprakelijkheidsverzekering-schilder",
                 "algemene-voorwaarden-schilder"
@@ -54,6 +58,7 @@ export const relatedSubjects: RelatedSubjects = {
         },
         "prijzen": {
             "about": "your rate and your prices: working it out, raising it, showing it, the VAT on it",
+            "label": "je tarief en je prijzen",
             "clusters": [
                 "prijzen-communiceren"
             ],
@@ -64,6 +69,7 @@ export const relatedSubjects: RelatedSubjects = {
         },
         "personeel": {
             "about": "taking people on: apprentices, self-employed painters, recruiting, or office help",
+            "label": "personeel aannemen",
             "clusters": [
                 "personeel"
             ],
@@ -78,6 +84,7 @@ export const relatedSubjects: RelatedSubjects = {
         },
         "offertes-en-leads": {
             "about": "from request to signed quote",
+            "label": "offertes en aanvragen",
             "clusters": [
                 "offerte-proces",
                 "lead-opvolging"
@@ -92,6 +99,7 @@ export const relatedSubjects: RelatedSubjects = {
         },
         "gevonden-worden": {
             "about": "the website, Google and being found",
+            "label": "online gevonden worden",
             "clusters": [
                 "vindbaarheid",
                 "google-bedrijfsprofiel",
@@ -107,6 +115,7 @@ export const relatedSubjects: RelatedSubjects = {
         },
         "reviews-en-reputatie": {
             "about": "reviews, reputation and the proof a new customer reads",
+            "label": "reviews en reputatie",
             "clusters": [
                 "review-automatisering",
                 "online-reputatie"
@@ -121,6 +130,7 @@ export const relatedSubjects: RelatedSubjects = {
         },
         "klanten-werven-en-houden": {
             "about": "marketing: social media, referrals, returning customers, partners, the quiet season",
+            "label": "klanten werven en houden",
             "clusters": [
                 "social-media",
                 "mond-tot-mondreclame",
@@ -140,17 +150,21 @@ export const relatedSubjects: RelatedSubjects = {
             ]
         },
         "social-media": {
-            "about": "social media as a channel, for customers and for new painters",
+            "about": "social media as a channel to customers; recruiting painters through social media stays with personeel (ux review 11-12: the same split as stukadoorai)",
+            "label": "social media voor klanten",
             "clusters": [
                 "social-media"
             ],
             "articles": [
-                "schilders-werven-social-media",
                 "website-vs-social-media-schilder"
+            ],
+            "except": [
+                "schilders-werven-social-media"
             ]
         },
         "bereikbaar": {
             "about": "the phone on the scaffold, WhatsApp, answering customers' questions, the holiday stop",
+            "label": "bereikbaar blijven",
             "clusters": [
                 "voice-ai",
                 "sms-whatsapp",
@@ -162,6 +176,7 @@ export const relatedSubjects: RelatedSubjects = {
         },
         "no-shows": {
             "about": "missed appointments: reminders, cancellations and what a no-show costs",
+            "label": "no-shows en gemiste afspraken",
             "clusters": [
                 "no-shows",
                 "afspraak-herinneringen"
@@ -172,6 +187,7 @@ export const relatedSubjects: RelatedSubjects = {
         },
         "software-en-ai": {
             "about": "software, apps, AI and automating the office",
+            "label": "software en AI",
             "clusters": [
                 "ai-automatisering",
                 "tools-uitleg"
@@ -185,6 +201,7 @@ export const relatedSubjects: RelatedSubjects = {
         },
         "positionering": {
             "about": "standing apart: a niche, a quality mark, a premium service, sustainable paint, the competition in the region, your own name",
+            "label": "je onderscheiden",
             "clusters": [
                 "specialisatie",
                 "certificering",
@@ -198,6 +215,7 @@ export const relatedSubjects: RelatedSubjects = {
         },
         "techniek-en-automatisering": {
             "about": "machines and automation taking work off your hands (the 1 April robot article)",
+            "label": "werk automatiseren",
             "articles": [
                 "schilderrobot-verft-huis"
             ],
@@ -216,8 +234,7 @@ export const relatedSubjects: RelatedSubjects = {
             "meerwerk-schilder-vastleggen-factureren"
         ],
         "schilders-werven-social-media": [
-            "uurtarief-berekenen-schilder",
-            "website-vs-social-media-schilder"
+            "uurtarief-berekenen-schilder"
         ],
         "bbl-leerling-schilder-aannemen": [
             "uurtarief-berekenen-schilder"
