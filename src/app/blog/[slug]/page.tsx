@@ -8,6 +8,7 @@ import { getAllPosts, getPostBySlug, getPostHtml } from '@/utils/posts';
 import { getAuthorBySlug } from '@/data/authors';
 import Container from '@/components/Container';
 import BlogContent from '@/components/BlogContent';
+import ArticleRelated, { readAlso, withReadAlso } from '@/components/ArticleRelated';
 import { FiArrowLeft, FiClock } from 'react-icons/fi';
 
 const SITE_URL = 'https://www.schilderai.nl';
@@ -64,7 +65,10 @@ const BlogPostPage = async ({ params }: { params: Promise<{ slug: string }> }) =
         notFound();
     }
 
-    const contentHtml = await getPostHtml(slug);
+    const articleHtml = await getPostHtml(slug);
+    const allPosts = getAllPosts();
+    const alsoRead = readAlso(post, allPosts, articleHtml);
+    const contentHtml = withReadAlso(articleHtml, alsoRead);
     const author = getAuthorBySlug(post.authorSlug);
 
     const postUrl = `${SITE_URL}/blog/${slug}`;
@@ -161,6 +165,8 @@ const BlogPostPage = async ({ params }: { params: Promise<{ slug: string }> }) =
                     </div>
 
                     <BlogContent content={contentHtml} />
+
+                    <ArticleRelated current={post} posts={allPosts} skip={alsoRead ? [alsoRead.slug] : []} />
                 </div>
             </Container>
         </div>
