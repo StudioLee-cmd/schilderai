@@ -3,13 +3,10 @@
 import React from "react";
 import { motion } from "framer-motion";
 import {
-  BsCheck2Circle,
-  BsArrowRight,
   BsWhatsapp,
   BsCalendar3,
   BsChatDots,
   BsGlobe,
-  BsLightning,
   BsPeople,
   BsClockHistory,
   BsQuestionCircle,
@@ -106,10 +103,6 @@ const faqs = [
   {
     q: "Werkt de chatbot ook op mobiel?",
     a: "Ja, de chatbot werkt perfect op telefoon, tablet en desktop. De meeste bezoekers komen via mobiel en de ervaring is daar volledig op geoptimaliseerd.",
-  },
-  {
-    q: `Wat kost een AI chatbot bij ${brand}?`,
-    a: `Een AI chatbot zit inbegrepen in ons maandelijkse pakket vanaf €79/maand. Geen opstartkosten, geen verborgen kosten. Bekijk onze tarieven voor alle details.`,
   },
 ];
 
@@ -292,76 +285,6 @@ export default function ChatbotContent() {
               alle relevante informatie. Zo mis je nooit meer een klant en
               groeit je bedrijf zonder extra personeel in te hoeven huren.
             </p>
-          </div>
-        </div>
-      </section>
-
-      {/* Bureau Vergelijking */}
-      <section className="px-4 pb-12">
-        <div className="max-w-4xl mx-auto">
-          <h2 className="text-2xl md:text-3xl font-bold text-center mb-6">
-            Traditioneel bureau vs. {brand}
-          </h2>
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="bg-gradient-to-r from-[#1a1a2e] to-[#16213e] rounded-2xl p-6 md:p-8 text-white text-center mb-8"
-          >
-            <p className="text-sm text-gray-400 mb-2">Traditioneel bureau voor {niche}</p>
-            <p className="text-2xl md:text-3xl font-bold mb-2">
-              <span className="line-through text-gray-500">€1.500 – €3.000/mnd</span>
-            </p>
-            <p className="text-sm text-gray-400 mb-4">Chatbot als losse add-on, beperkte support, strategie apart betaald</p>
-            <div className="w-16 h-px bg-gray-600 mx-auto mb-4"></div>
-            <p className="text-primary font-semibold text-lg">{brand}</p>
-            <p className="text-3xl md:text-4xl font-bold">€79/maand — alles inbegrepen</p>
-            <p className="text-sm text-gray-300 mt-2">AI chatbot standaard inbegrepen. Inclusief strategie & consulting.</p>
-          </motion.div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {/* Traditioneel bureau */}
-            <div className="border border-[var(--card-border)] rounded-2xl p-6 bg-[var(--card-background)]">
-              <h3 className="text-lg font-bold mb-4">Traditioneel Bureau</h3>
-              <ul className="space-y-3">
-                {[
-                  "€1.500 - €3.000 per maand",
-                  "Wekenlange oplevering",
-                  "Chatbot als losse add-on (meerprijs)",
-                  "Beperkte support buiten kantooruren",
-                  "Strategie is apart betaald",
-                  "Geen AI-kennis in huis",
-                ].map((item, idx) => (
-                  <li key={idx} className="flex items-start gap-2 text-sm">
-                    <BsXCircle className="text-red-500 mt-0.5 flex-shrink-0" />
-                    <span className="text-foreground-accent">{item}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            {/* Brand */}
-            <div className="border-2 border-primary rounded-2xl p-6 bg-[var(--card-background)] relative">
-              <span className="absolute -top-3 left-6 px-3 py-1 rounded-full text-xs font-bold bg-primary text-black">
-                Aanbevolen
-              </span>
-              <h3 className="text-lg font-bold mb-4 mt-1">{brand}</h3>
-              <ul className="space-y-3">
-                {[
-                  "€79 per maand — alles inbegrepen",
-                  "Live binnen 1-2 werkdagen",
-                  "AI chatbot standaard inbegrepen",
-                  "24/7 systeem, altijd bereikbaar",
-                  "Strategie & consulting inbegrepen",
-                  "Gebouwd met de nieuwste AI-technologie",
-                ].map((item, idx) => (
-                  <li key={idx} className="flex items-start gap-2 text-sm">
-                    <BsCheck2Circle className="text-green-500 mt-0.5 flex-shrink-0" />
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
           </div>
         </div>
       </section>

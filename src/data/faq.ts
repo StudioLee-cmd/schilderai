@@ -14,10 +14,6 @@ export const faqs: IFAQ[] = [
         answer: "Geen probleem! Wij stellen je hele systeem voor je in. Jij hoeft alleen af en toe je telefoon te pakken om een foto te maken van je werk. De rest gaat automatisch. We begeleiden je stap voor stap.",
     },
     {
-        question: "Kan ik het eerst proberen?",
-        answer: "Jazeker! Je kunt 14 dagen uitproberen met het Basic plan voor eenmalig €1. Geen verplichtingen. Je ervaart zelf hoe SchilderAI je dagelijks helpt.",
-    },
-    {
         question: "Werkt SchilderAI ook voor grotere schildersbedrijven?",
         answer: "Absoluut. Of je nu ZZP'er bent of een team van 20 schilders aanstuurt: het systeem schaalt mee. Grotere bedrijven profiteren extra van de planningstools en de managed service.",
     },
