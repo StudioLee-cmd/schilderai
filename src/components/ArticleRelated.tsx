@@ -5,10 +5,11 @@ import { relatedSubjects, type RelatedSubjects } from '@/data/relatedSubjects';
 
 // Northstar own-site template (clusters/seo/own-sites/template): related articles under every article, and one
 // "Lees ook" link inside the text after its first section (clusters/seo/own_sites.py related-articles).
-// On subject first: a card shows only an article that shares one of this article's subjects (the site's own map,
+// On subject first: a card shows only an article that shares one of this article's subjects or that one of them offers (the site's own map,
 // src/data/relatedSubjects.ts, written from clusters/seo/own-sites/related-subjects/<site>.json; a site without a map,
 // or a cluster the map does not name, keeps its cluster as its subject; two articles the map keeps apart never meet).
-// Among those, the same cluster comes first, then the article sharing more of its subjects, then the tags and the title and excerpt words the two articles share that few other articles carry (a word both
+// Among those, the same cluster comes first, then an article that shares a subject over one a subject only offers, then
+// the article sharing more of its subjects, then the tags and the title and excerpt words the two articles share that few other articles carry (a word both
 // titles carry counts twice; a tag or word on more than a quarter of the site's articles, such as the trade's own
 // name, says nothing of the subject), and how close the two whole texts are; the date only breaks a tie. Five cards
 // where five articles on subject exist; never fewer than three (below three on subject, the "Lees ook" article is
@@ -33,7 +34,7 @@ function words(text: string): string[] {
     return plain.split(/[^a-z0-9]+/).filter((w) => w.length >= 4 && !STOP.has(w)).map(stem);
 }
 
-interface Subject { title: string[]; words: Set<string>; titleWords: Set<string>; tags: Set<string>; text: Map<string, number>; subjects: Set<string> }
+interface Subject { title: string[]; words: Set<string>; titleWords: Set<string>; tags: Set<string>; text: Map<string, number>; subjects: Set<string>; reach: Set<string> }
 interface Library { common: number; wordSpread: Map<string, number>; tagSpread: Map<string, number>; of: Map<string, Subject> }
 
 const libraries = new Map<string, Library>();
@@ -47,6 +48,16 @@ export function subjectsOf(post: IPost, map: RelatedSubjects = relatedSubjects):
         if ((post.cluster && (s.clusters || []).includes(post.cluster)) || (s.articles || []).includes(post.slug)) out.add(name);
     });
     if (out.size === 0 && post.cluster) out.add(`cluster:${post.cluster}`);
+    return out;
+}
+
+/** The subjects whose articles may show this one as a card: its own, and those that offer it (its own cards stay with its
+ *  own subjects: "AI of kantoorpersoneel" may sit under the hiring articles while its cards stay on software). */
+export function reachOf(post: IPost, map: RelatedSubjects = relatedSubjects): Set<string> {
+    const out = subjectsOf(post, map);
+    Object.entries(map.subjects).forEach(([name, s]) => {
+        if (!(s.except || []).includes(post.slug) && (s.offered || []).includes(post.slug)) out.add(name);
+    });
     return out;
 }
 
@@ -77,7 +88,7 @@ function library(posts: IPost[]): Library {
         });
         const norm = Math.sqrt(Array.from(text.values()).reduce((a, x) => a + x * x, 0)) || 1;
         text.forEach((x, w) => text.set(w, x / norm));
-        of.set(r.post.slug, { title: r.title, words: new Set(words(`${r.post.title} ${r.post.excerpt}`)), titleWords: new Set(r.title), tags: r.tags, text, subjects: subjectsOf(r.post) });
+        of.set(r.post.slug, { title: r.title, words: new Set(words(`${r.post.title} ${r.post.excerpt}`)), titleWords: new Set(r.title), tags: r.tags, text, subjects: subjectsOf(r.post), reach: reachOf(r.post) });
     });
     const made = {
         common: Math.max(2, Math.floor(posts.length / 4)), of,
@@ -96,10 +107,11 @@ function apart(a: IPost, b: IPost, map: RelatedSubjects = relatedSubjects): bool
 export function onSubject(current: IPost, other: IPost, posts: IPost[]): boolean {
     const lib = library(posts.some((p) => p.slug === current.slug) ? posts : [current, ...posts]);
     const mine = lib.of.get(current.slug)!.subjects;
-    return Array.from(lib.of.get(other.slug)?.subjects || []).some((s) => mine.has(s));
+    return Array.from(lib.of.get(other.slug)?.reach || []).some((s) => mine.has(s));
 }
 
-/** Every other article a card may show: those on subject first, the same cluster first among them, then the closest. */
+/** Every other article a card may show: those on subject first, the same cluster first among them, then those that share
+ *  a subject over those a subject only offers, then the one sharing more, then the closest. */
 export function rankedRelated(current: IPost, posts: IPost[]): IPost[] {
     const lib = library(posts.some((p) => p.slug === current.slug) ? posts : [current, ...posts]);
     const mine = lib.of.get(current.slug)!;
@@ -111,10 +123,11 @@ export function rankedRelated(current: IPost, posts: IPost[]): IPost[] {
         .filter((p) => p.slug !== current.slug && !hidden.has(p.slug) && !apart(current, p))
         .map((p) => {
             const theirs = lib.of.get(p.slug)!;
-            const shared = Array.from(theirs.subjects).filter((s) => mine.subjects.has(s)).length;
+            const shared = Array.from(theirs.reach).filter((s) => mine.subjects.has(s)).length;
             return {
                 post: p,
                 subject: shared ? 1 : 0,
+                own: Array.from(theirs.subjects).some((s) => mine.subjects.has(s)) ? 1 : 0,
                 shared,
                 cluster: p.cluster && p.cluster === current.cluster ? 1 : 0,
                 score: 2 * rare(mine.tags, theirs.tags, lib.tagSpread)
@@ -123,7 +136,7 @@ export function rankedRelated(current: IPost, posts: IPost[]): IPost[] {
                     + 6 * close(mine.text, theirs.text),
             };
         })
-        .sort((a, b) => b.subject - a.subject || b.cluster - a.cluster || b.shared - a.shared || b.score - a.score
+        .sort((a, b) => b.subject - a.subject || b.cluster - a.cluster || b.own - a.own || b.shared - a.shared || b.score - a.score
             || new Date(b.post.date).getTime() - new Date(a.post.date).getTime())
         .map((x) => x.post);
 }

@@ -2,7 +2,7 @@
 // Written by clusters/seo/own_sites.py related-articles from clusters/seo/own-sites/related-subjects/schilderai.json;
 // change that file and run the command again, never this one.
 export interface RelatedSubjects {
-    subjects: Record<string, { about?: string; clusters?: string[]; articles?: string[]; except?: string[] }>;
+    subjects: Record<string, { about?: string; clusters?: string[]; articles?: string[]; offered?: string[]; except?: string[] }>;
     noCard?: string[];
     apart?: Record<string, string[]>;
 }
@@ -10,26 +10,46 @@ export interface RelatedSubjects {
 export const relatedSubjects: RelatedSubjects = {
     "subjects": {
         "uitvoering": {
-            "about": "the job itself: preparation, colour and finish, extra work, delivery",
+            "about": "the job itself: preparation, the colour and finish register, extra work, delivery, the customer along the way",
             "clusters": [
                 "bedrijfsvoering",
                 "klanttevredenheid"
             ],
             "articles": [
                 "meerwerk-schilder-vastleggen-factureren",
-                "algemene-voorwaarden-schilder",
                 "kleuradvies-schilder-klant-helpen",
                 "klantcommunicatie-schilder-vertrouwen"
             ]
         },
+        "kleuradvies": {
+            "about": "colour advice",
+            "clusters": [
+                "kleuradvies"
+            ]
+        },
         "administratie": {
-            "about": "invoices, VAT, insurance, unpaid bills, terms and extra work on paper",
+            "about": "invoices, VAT, unpaid bills, terms and extra work on paper",
             "clusters": [
                 "administratie"
             ],
             "articles": [
                 "meerwerk-schilder-vastleggen-factureren",
                 "algemene-voorwaarden-schilder"
+            ],
+            "except": [
+                "aansprakelijkheidsverzekering-schilder"
+            ]
+        },
+        "verzekering-en-aansprakelijkheid": {
+            "about": "insurance and liability: what the policy and the terms cover",
+            "articles": [
+                "aansprakelijkheidsverzekering-schilder",
+                "algemene-voorwaarden-schilder"
+            ],
+            "offered": [
+                "administratie-schilder-facturen-boekhouding",
+                "uurtarief-berekenen-schilder",
+                "zzp-schilder-inhuren-schijnzelfstandigheid"
             ]
         },
         "prijzen": {
@@ -43,13 +63,15 @@ export const relatedSubjects: RelatedSubjects = {
             ]
         },
         "personeel": {
-            "about": "hiring, apprentices, self-employed help, the office and what an hour of work costs",
+            "about": "taking people on: apprentices, self-employed painters, recruiting, or office help",
             "clusters": [
                 "personeel"
             ],
             "articles": [
                 "zzp-schilder-inhuren-schijnzelfstandigheid",
-                "schilders-werven-social-media",
+                "schilders-werven-social-media"
+            ],
+            "offered": [
                 "schilder-ai-vs-personeel",
                 "uurtarief-berekenen-schilder"
             ]
@@ -92,6 +114,9 @@ export const relatedSubjects: RelatedSubjects = {
             "articles": [
                 "oplevering-schilderwerk-checklist",
                 "keurmerk-schildersbedrijf-aansluiten"
+            ],
+            "except": [
+                "schilderrobot-verft-huis"
             ]
         },
         "klanten-werven-en-houden": {
@@ -114,17 +139,35 @@ export const relatedSubjects: RelatedSubjects = {
                 "zzp-schilder-inhuren-schijnzelfstandigheid"
             ]
         },
-        "bereikbaar-en-klantcontact": {
-            "about": "the phone on the scaffold, WhatsApp, reminders, no-shows and keeping customers informed",
+        "social-media": {
+            "about": "social media as a channel, for customers and for new painters",
+            "clusters": [
+                "social-media"
+            ],
+            "articles": [
+                "schilders-werven-social-media",
+                "website-vs-social-media-schilder"
+            ]
+        },
+        "bereikbaar": {
+            "about": "the phone on the scaffold, WhatsApp, answering customers' questions, the holiday stop",
             "clusters": [
                 "voice-ai",
                 "sms-whatsapp",
-                "afspraak-herinneringen",
-                "no-shows",
                 "klantcommunicatie"
             ],
             "articles": [
                 "schildersbedrijf-bereikbaar-vakantie-winterstop"
+            ]
+        },
+        "no-shows": {
+            "about": "missed appointments: reminders, cancellations and what a no-show costs",
+            "clusters": [
+                "no-shows",
+                "afspraak-herinneringen"
+            ],
+            "except": [
+                "schildersbedrijf-automatiseren"
             ]
         },
         "software-en-ai": {
@@ -140,28 +183,8 @@ export const relatedSubjects: RelatedSubjects = {
                 "ai-telefoniste-voor-schilders"
             ]
         },
-        "social-media": {
-            "about": "social media as a channel, for customers and for new painters",
-            "clusters": [
-                "social-media"
-            ],
-            "articles": [
-                "schilders-werven-social-media",
-                "website-vs-social-media-schilder"
-            ]
-        },
-        "kleur-en-afwerking": {
-            "about": "colour advice, paints and finishes as a service",
-            "clusters": [
-                "kleuradvies",
-                "verduurzaming"
-            ],
-            "articles": [
-                "schilder-specialisatie-niches-meer-omzet"
-            ]
-        },
         "positionering": {
-            "about": "standing apart: a niche, a quality mark, a premium service, the competition in the region, your own name",
+            "about": "standing apart: a niche, a quality mark, a premium service, sustainable paint, the competition in the region, your own name",
             "clusters": [
                 "specialisatie",
                 "certificering",
@@ -172,21 +195,51 @@ export const relatedSubjects: RelatedSubjects = {
                 "kleuradvies-schilder-premium-dienst",
                 "verduurzaming-schilder-isolerend-schilderwerk"
             ]
+        },
+        "techniek-en-automatisering": {
+            "about": "machines and automation taking work off your hands (the 1 April robot article)",
+            "articles": [
+                "schilderrobot-verft-huis"
+            ],
+            "offered": [
+                "hoe-ai-schilders-helpt",
+                "hoe-schilders-met-ai-meer-werk-binnenhalen",
+                "schildersbedrijf-automatiseren"
+            ]
         }
     },
     "noCard": [
         "schilderrobot-verft-huis"
     ],
     "apart": {
-        "aansprakelijkheidsverzekering-schilder": [
-            "meerwerk-schilder-vastleggen-factureren"
-        ],
         "kleuradvies-schilder-klant-helpen": [
-            "algemene-voorwaarden-schilder",
             "meerwerk-schilder-vastleggen-factureren"
         ],
         "schilders-werven-social-media": [
+            "uurtarief-berekenen-schilder",
+            "website-vs-social-media-schilder"
+        ],
+        "bbl-leerling-schilder-aannemen": [
             "uurtarief-berekenen-schilder"
+        ],
+        "aansprakelijkheidsverzekering-schilder": [
+            "administratie-schilder-facturen-boekhouding"
+        ],
+        "algemene-voorwaarden-schilder": [
+            "administratie-schilder-facturen-boekhouding",
+            "uurtarief-berekenen-schilder",
+            "schilderprijzen-website-transparantie"
+        ],
+        "btw-schilderwerk-offerte-9-of-21": [
+            "klant-betaalt-factuur-niet-schilder",
+            "tarief-verhogen-schilder"
+        ],
+        "oplevering-schilderwerk-checklist": [
+            "kleuradvies-schilder-klant-helpen"
+        ],
+        "keurmerk-schildersbedrijf-aansluiten": [
+            "oplevering-schilderwerk-checklist",
+            "kleuradvies-schilder-premium-dienst"
         ]
     }
 };
