@@ -312,8 +312,8 @@ export default function ChatbotContent() {
         <div className="max-w-2xl mx-auto text-center">
           <h2 className="text-2xl md:text-3xl font-bold mb-4">Klaar om 24/7 klanten op te vangen?</h2>
           <p className="text-foreground-accent mb-8">
-            Plan een gratis strategiegesprek van 15 minuten. We laten zien hoe een AI chatbot
-            jouw {nicheSingular}sbedrijf kan laten groeien — zonder extra personeel.
+            Lees in onze artikelen hoe een AI chatbot werkt in
+            jouw {nicheSingular}sbedrijf, met voorbeelden uit de praktijk.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a href="/blog" className="inline-flex items-center justify-center gap-2 border-2 border-current px-8 py-3 rounded-full font-semibold hover:opacity-80 transition-opacity">Lees onze artikelen</a>

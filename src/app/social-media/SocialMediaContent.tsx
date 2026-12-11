@@ -229,7 +229,7 @@ export default function SocialMediaContent() {
         <div className="max-w-2xl mx-auto text-center">
           <h2 className="text-2xl md:text-3xl font-bold mb-4">Klaar voor een social media strategie die werkt?</h2>
           <p className="text-foreground-accent mb-8">
-            Begin vandaag met een plan dat past bij jouw {nicheSingular}sbedrijf. Geen verplichtingen, geen druk.
+            Lees in onze artikelen welke posts werken voor een {nicheSingular}sbedrijf, met voorbeelden uit de praktijk.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a href="/blog" className="inline-flex items-center justify-center gap-2 border-2 border-current px-8 py-3 rounded-full font-semibold hover:opacity-80 transition-opacity">Lees onze artikelen</a>

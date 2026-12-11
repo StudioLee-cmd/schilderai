@@ -314,8 +314,8 @@ export default function VoiceAIContent() {
         <div className="max-w-2xl mx-auto text-center">
           <h2 className="text-2xl md:text-3xl font-bold mb-4">Nooit meer een oproep missen?</h2>
           <p className="text-foreground-accent mb-8">
-            Plan een gratis strategiegesprek van 15 minuten. We laten zien hoe een Voice AI telefonist
-            jouw {nicheSingular}sbedrijf 24/7 bereikbaar maakt — zonder extra personeel.
+            Lees in onze artikelen hoe een Voice AI telefonist werkt in
+            jouw {nicheSingular}sbedrijf, met voorbeelden uit de praktijk.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a href="/blog" className="inline-flex items-center justify-center gap-2 border-2 border-current px-8 py-3 rounded-full font-semibold hover:opacity-80 transition-opacity">Lees onze artikelen</a>
