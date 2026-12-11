@@ -1,7 +1,7 @@
 "use client";
 import React from "react";
 import { motion } from "framer-motion";
-import { BsCheck2Circle, BsArrowRight, BsWhatsapp, BsCalendar3, BsBarChart, BsCamera, BsMegaphone, BsPalette, BsGraphUp, BsPeople } from "react-icons/bs";
+import { BsCheck2Circle, BsCalendar3, BsBarChart, BsCamera, BsMegaphone, BsPalette, BsGraphUp, BsPeople } from "react-icons/bs";
 import { siteDetails } from "@/data/siteDetails";
 
 const niche = siteDetails.niche?.toLowerCase() || "bedrijven";
@@ -35,11 +35,9 @@ const features = [
 ];
 
 const faqs = [
-  { q: "Is het alleen automatisch posten?", a: `Nee. Social media bij ${brand} is veel meer dan automatisch posten. We beginnen met een complete strategie: welke platformen passen bij ${niche}, welke content werkt, hoe vaak posten, en voor welke doelgroep. Daarna voeren we het uit én automatiseren we het. Strategie en consulting zijn inbegrepen in het maandtarief.` },
+  { q: "Is het alleen automatisch posten?", a: `Nee. Social media bij ${brand} is veel meer dan automatisch posten. We beginnen met een complete strategie: welke platformen passen bij ${niche}, welke content werkt, hoe vaak posten, en voor welke doelgroep. Daarna voeren we het uit én automatiseren we het.` },
   { q: "Welke platformen worden ondersteund?", a: "Facebook, Instagram en LinkedIn zijn standaard. TikTok en andere platformen op aanvraag. We adviseren welke platformen het meest opleveren voor jouw situatie — niet elk platform is voor elke branche relevant." },
   { q: "Moet ik zelf content aanleveren?", a: `Het liefst wel projectfoto's — die zijn het meest authentiek en presteren het best. Maar ook zonder eigen foto's kunnen we starten. Onze AI genereert professionele afbeeldingen en video's. Ideaal: jij stuurt af en toe een foto van een klus, wij maken er professionele content van.` },
-  { q: "Wat kost social media management bij een bureau?", a: `Een traditioneel social media bureau rekent €600 tot €1.500 per maand voor strategie + uitvoering. Bij ${brand} zit social media management — inclusief strategie, content creatie en automatisch posten — inbegrepen in het platform vanaf €79/maand.` },
-  { q: "Zit consulting echt in de prijs?", a: "Ja. Strategie, content planning, platform advies en maandelijkse evaluatie zitten inbegrepen. Geen verborgen uurtarieven, geen extra kosten voor advies. Je krijgt agency-kwaliteit voor een fractie van de prijs." },
 ];
 
 export default function SocialMediaContent() {
@@ -202,69 +200,9 @@ export default function SocialMediaContent() {
             <p>
               Daarom nemen wij het over. Niet als een tool die willekeurig post, maar als een partner die
               meedenkt. We kennen de {nicheSingular}sbranche, weten welke content werkt en op welke platformen
-              je moet zijn. De strategie en het advies zijn inbegrepen — geen extra kosten. Dat is het verschil
-              met een traditioneel bureau dat €600 tot €1.500 per maand rekent voor alleen social media management.
-              Bij ons zit het in het pakket.
+              je moet zijn. De strategie en het advies zijn inbegrepen — geen extra kosten.
             </p>
           </div>
-        </div>
-      </section>
-
-      {/* Bureau Comparison */}
-      <section className="py-16 px-4">
-        <div className="max-w-4xl mx-auto">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="bg-gradient-to-r from-[#1a1a2e] to-[#16213e] rounded-2xl p-8 text-white"
-          >
-            <h2 className="text-2xl font-bold text-center mb-8">Social media bureau vs. {brand}</h2>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-              <div className="space-y-4">
-                <h3 className="font-bold text-gray-400 text-sm uppercase tracking-wider">Traditioneel bureau</h3>
-                <div className="space-y-3">
-                  <div className="flex justify-between border-b border-gray-700 pb-2">
-                    <span className="text-gray-300">Social media strategie</span>
-                    <span className="font-semibold">€600–1.500/mnd</span>
-                  </div>
-                  <div className="flex justify-between border-b border-gray-700 pb-2">
-                    <span className="text-gray-300">Content creatie</span>
-                    <span className="font-semibold">€400–800/mnd</span>
-                  </div>
-                  <div className="flex justify-between border-b border-gray-700 pb-2">
-                    <span className="text-gray-300">Consulting & advies</span>
-                    <span className="font-semibold">€150/uur extra</span>
-                  </div>
-                  <div className="flex justify-between pt-2">
-                    <span className="text-white font-bold">Totaal</span>
-                    <span className="text-red-400 font-bold">€1.000–2.500/mnd</span>
-                  </div>
-                </div>
-              </div>
-              <div className="space-y-4">
-                <h3 className="font-bold text-primary text-sm uppercase tracking-wider">{brand}</h3>
-                <div className="space-y-3">
-                  <div className="flex justify-between border-b border-gray-700 pb-2">
-                    <span className="text-gray-300">Social media strategie</span>
-                    <span className="text-green-400 font-semibold">Inbegrepen</span>
-                  </div>
-                  <div className="flex justify-between border-b border-gray-700 pb-2">
-                    <span className="text-gray-300">AI content creatie</span>
-                    <span className="text-green-400 font-semibold">Inbegrepen</span>
-                  </div>
-                  <div className="flex justify-between border-b border-gray-700 pb-2">
-                    <span className="text-gray-300">Consulting & advies</span>
-                    <span className="text-green-400 font-semibold">Inbegrepen</span>
-                  </div>
-                  <div className="flex justify-between pt-2">
-                    <span className="text-white font-bold">Totaal</span>
-                    <span className="text-primary font-bold">Vanaf €79/mnd</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </motion.div>
         </div>
       </section>
 
@@ -291,7 +229,7 @@ export default function SocialMediaContent() {
         <div className="max-w-2xl mx-auto text-center">
           <h2 className="text-2xl md:text-3xl font-bold mb-4">Klaar voor een social media strategie die werkt?</h2>
           <p className="text-foreground-accent mb-8">
-            Begin vandaag met een plan dat past bij jouw {nicheSingular}sbedrijf. Geen verplichtingen, geen druk.
+            Lees in onze artikelen welke posts werken voor een {nicheSingular}sbedrijf, met voorbeelden uit de praktijk.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a href="/blog" className="inline-flex items-center justify-center gap-2 border-2 border-current px-8 py-3 rounded-full font-semibold hover:opacity-80 transition-opacity">Lees onze artikelen</a>
