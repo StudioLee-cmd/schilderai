@@ -3,7 +3,6 @@ import { Disclosure, DisclosureButton, DisclosurePanel } from "@headlessui/react
 import { BiMinus, BiPlus } from "react-icons/bi";
 
 import SectionTitle from "./SectionTitle";
-import { footerDetails } from '@/data/footer';
 import { faqs } from "@/data/faq";
 
 const FAQ: React.FC = () => {
@@ -15,29 +14,14 @@ const FAQ: React.FC = () => {
                     <SectionTitle>
                         <h2 className="my-3 !leading-snug lg:max-w-sm text-center lg:text-left">Veelgestelde Vragen</h2>
                     </SectionTitle>
-                    {/* Contact Card */}
-                    <div className="mt-8 bg-[var(--card-background)] rounded-2xl p-6 shadow-xl border border-[var(--card-border)] text-center lg:text-left">
-                        <p className="text-[var(--foreground-accent)] font-medium mb-2">
-                            Staat je vraag er niet bij?
-                        </p>
-                        <a href={`mailto:${footerDetails.email}`} className="text-xl lg:text-2xl text-primary font-bold hover:text-primary-accent transition-colors">
-                            {footerDetails.email}
-                        </a>
-                    </div>
-
-                    {/* Integrated CTA Card */}
+                    {/* Blog route (partner site: nothing sells here, own_sites.py partner-sales) */}
                     <div className="mt-8 lg:mt-10 bg-gradient-to-br from-[#1a1a1a] to-[#2d2d2d] rounded-2xl p-8 text-center text-white shadow-2xl relative overflow-hidden border border-yellow-500/30">
-                        {/* Decorative shine */}
-                        <div className="absolute top-0 right-0 -mt-4 -mr-4 w-24 h-24 bg-yellow-500/20 blur-xl rounded-full"></div>
-
-                        <h3 className="text-xl font-bold mb-3 relative z-10">Klaar om je bedrijf te transformeren?</h3>
+                        <h3 className="text-xl font-bold mb-3 relative z-10">Meer lezen?</h3>
                         <p className="text-gray-300 mb-6 text-sm leading-relaxed relative z-10">
-                            Gemiddeld besparen onze klanten 10+ uur per week aan administratie en telefoontjes. Daarnaast heb je geen gaten meer in je agenda door no-shows of gemiste oproepen. Eén extra gevulde stoel per week dekt vaak de kosten al.
+                            In onze artikelen lees je hoe vakmensen hun telefoon, offertes, reviews en planning regelen, met voorbeelden uit de praktijk.
                         </p>
-                        <a href="/#pricing" className="relative z-10 inline-block w-full">
-                            <button className="w-full px-6 py-3 rounded-xl bg-gradient-to-r from-yellow-400 to-yellow-600 text-black font-bold hover:from-yellow-300 hover:to-yellow-500 transition-all shadow-lg transform hover:scale-[1.02]">
-                                Start nu
-                            </button>
+                        <a href="/blog" className="relative z-10 inline-block w-full px-6 py-3 rounded-xl bg-gradient-to-r from-yellow-400 to-yellow-600 text-black font-bold hover:from-yellow-300 hover:to-yellow-500 transition-all shadow-lg">
+                            Lees onze artikelen
                         </a>
                     </div>
                 </div>

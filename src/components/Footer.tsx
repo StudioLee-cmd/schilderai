@@ -1,5 +1,4 @@
 
-import { publicContacts } from "@/data/publicContacts";
 import Link from 'next/link';
 import Image from 'next/image';
 import React from 'react';
@@ -40,7 +39,7 @@ const Footer: React.FC = () => {
                 <div>
                     <h4 className="text-lg font-semibold mb-4">Contact & Info</h4>
                     <ul className="text-foreground-accent space-y-2">
-                        {footerDetails.email && <li><a href={`mailto:${footerDetails.email}`} className="hover:text-foreground">Email: {footerDetails.email}</a></li>}
+                        <li><Link href="/legal" className="hover:text-foreground">Bedrijfsgegevens</Link></li>
                     </ul>
 
                     {footerDetails.socials && (
@@ -68,7 +67,6 @@ const Footer: React.FC = () => {
                     <Link href="/algemene-voorwaarden" className="hover:text-foreground">Algemene Voorwaarden</Link>
                     <Link href="/privacy" className="hover:text-foreground">Privacy Policy</Link>
                     <Link href="/legal" className="hover:text-foreground">Bedrijfsgegevens</Link>
-                    <Link href={("mailto:" + publicContacts.primary.email + "?subject=Feature%20Request")} className="hover:text-foreground">✨ Features Aanvragen</Link>
                 </div>
             </div>
         </footer >

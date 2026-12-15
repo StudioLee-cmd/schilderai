@@ -9,14 +9,10 @@ import {
   BsStar,
   BsStarFill,
   BsGoogle,
-  BsCheckCircleFill,
-  BsArrowRight,
-  BsCalendarCheck,
   BsChatDots,
   BsQrCode,
   BsBellFill,
   BsGraphUpArrow,
-  BsShieldCheck,
   BsQuestionCircle,
 } from "react-icons/bs";
 import { siteDetails } from "@/data/siteDetails";
@@ -112,10 +108,6 @@ const faqs = [
   {
     question: "Wat doe ik met een negatieve review?",
     answer: `Negatieve reviews zijn niet het einde van de wereld - het gaat erom hoe je reageert. We sturen je direct een alert bij een negatieve review en bieden kant-en-klare response templates. Een professionele reactie laat zien dat je klantgericht bent. Vaak veranderen klanten hun review zelfs na een goed gesprek.`,
-  },
-  {
-    question: `Kan ik review management ook los afnemen?`,
-    answer: `Review management zit standaard inbegrepen in onze pakketten. Bekijk de tarieven-pagina voor alle mogelijkheden. NFC & QR kaarten kun je los bestellen via onze review-pakket pagina. Wil je advies over de beste aanpak? Plan een gratis adviesgesprek.`,
   },
 ];
 
@@ -361,88 +353,6 @@ export default function ReviewsContent() {
         </div>
       </section>
 
-      {/* Bureau Comparison */}
-      <section className="py-20 bg-white dark:bg-neutral-900">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-          <motion.div {...fadeUp} className="text-center mb-16">
-            <span className="text-primary font-bold tracking-wider uppercase text-sm">
-              Vergelijk en bespaar
-            </span>
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mt-2">
-              Reputatie Bureau vs. {siteDetails.siteName}
-            </h2>
-          </motion.div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            {/* Traditional Bureau */}
-            <motion.div
-              initial={{ opacity: 0, x: -20 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              className="bg-gray-50 dark:bg-neutral-800 border border-gray-200 dark:border-neutral-700 rounded-2xl p-8"
-            >
-              <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">
-                Traditioneel Reputatie Bureau
-              </h3>
-              <p className="text-4xl font-black text-gray-400 line-through decoration-red-500 decoration-4 mb-6">
-                {"\u20AC"}500+/mo
-              </p>
-              <ul className="space-y-3 text-gray-600 dark:text-gray-400">
-                {[
-                  "Handmatige review follow-ups",
-                  "NFC-kaarten apart bestellen en instellen",
-                  "Basis Google Business beheer",
-                  "Reacties schrijven kost extra",
-                  "Geen automatisering",
-                  "Aparte tool voor rapportages",
-                ].map((item, i) => (
-                  <li key={i} className="flex items-start gap-3">
-                    <span className="text-red-500 mt-1 flex-shrink-0">&#10007;</span>
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
-            </motion.div>
-
-            {/* Our Solution */}
-            <motion.div
-              initial={{ opacity: 0, x: 20 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              className="bg-foreground dark:bg-neutral-800 text-white rounded-2xl p-8 relative overflow-hidden shadow-2xl border-2 border-primary"
-            >
-              <div className="absolute top-0 right-0 -mt-10 -mr-10 w-40 h-40 bg-primary opacity-20 rounded-full blur-3xl" />
-              <h3 className="text-2xl font-bold mb-2 relative z-10">
-                {siteDetails.siteName}
-              </h3>
-              <p className="text-4xl font-black text-primary mb-6 relative z-10">
-                {"\u20AC"}79/mo
-              </p>
-              <ul className="space-y-3 relative z-10">
-                {[
-                  "Volledig automatische review requests",
-                  "NFC & QR kaarten in jouw huisstijl",
-                  "Google Business volledig geoptimaliseerd",
-                  "Review response templates inbegrepen",
-                  "Alles automatisch, geen extra werk",
-                  "Maandelijkse rapportage inbegrepen",
-                ].map((item, i) => (
-                  <li key={i} className="flex items-start gap-3">
-                    <BsCheckCircleFill className="text-green-400 mt-1 flex-shrink-0" />
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
-              <div className="mt-6 relative z-10">
-                <p className="text-green-400 font-bold bg-green-400/10 inline-block px-4 py-2 rounded-full text-sm">
-                  Review management inbegrepen in elk pakket
-                </p>
-              </div>
-            </motion.div>
-          </div>
-        </div>
-      </section>
-
       {/* FAQ */}
       <section className="py-20 bg-gray-50 dark:bg-neutral-800/50">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -501,8 +411,7 @@ export default function ReviewsContent() {
                 Klaar om meer 5-sterren reviews te verzamelen?
               </h2>
               <p className="text-lg text-yellow-100 mb-8 max-w-2xl mx-auto">
-                Plan een gratis adviesgesprek van 15 minuten. We bekijken je huidige
-                Google-score en laten zien hoeveel reviews je kunt verwachten.
+                Lees in onze artikelen hoe je meer reviews krijgt en hoe je op elke review reageert, met voorbeelden uit de praktijk.
               </p>
 
               <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
