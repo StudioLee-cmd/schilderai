@@ -1,31 +1,14 @@
 import React from 'react';
+import { statSync } from 'node:fs';
+import { join } from 'node:path';
 import Image from 'next/image';
 import Link from 'next/link';
 import type { IPost } from '@/utils/posts';
 import { relatedSubjects, type RelatedSubjects } from '@/data/relatedSubjects';
 
-// Northstar own-site template (clusters/seo/own-sites/template): related articles under every article, and one
-// "Lees ook" link inside the text after its first section (clusters/seo/own_sites.py related-articles).
-// On subject first: a card shows only an article that shares one of this article's subjects or that one of them offers (the site's own map,
-// src/data/relatedSubjects.ts, written from clusters/seo/own-sites/related-subjects/<site>.json; a site without a map,
-// or a cluster the map does not name, keeps its cluster as its subject; two articles the map keeps apart never meet).
-// Among those, the same cluster comes first, then an article that shares a subject over one a subject only offers, then
-// the article sharing more of its subjects, then the tags and the title and excerpt words the two articles share that few other articles carry (a word both
-// titles carry counts twice; a tag or word on more than a quarter of the site's articles, such as the trade's own
-// name, says nothing of the subject), and how close the two whole texts are; the date only breaks a tie.
-// One rule for the count (ux review 11-12): the best article on subject is the "Lees ook" in the text, the next five on
-// subject are the cards, and the cards show five wherever five articles on subject exist. Only when the subject has no
-// other article left for a card does the "Lees ook" article come back, as the last card; below three on subject the
-// closest of the rest fill up to three. Never the article itself, never an article the map keeps off every card (no_card), and a near
-// twin of a card already shown (titles that open with the same uncommon word, as "Kleuradvies geven" and
-// "Kleuradvies als dienst", or share half their uncommon words) only after every other article on subject.
-// The block: "Meer over <the subject the cards share>" (the map's Dutch label; without one, or with a card off subject,
-// "Meer artikelen om verder te lezen"), then the cards, all alike, as the site's /blog cards: the article's own picture
-// whole in its 16:9 shape (the site's photos carry their "Gemaakt met AI" label bottom-left, its illustrations their
-// subject on the right: a crop would cut one or the other), a touch dimmer in dark mode, its title, its excerpt from
-// 640 px and "Lees artikel"; on a phone a row with a small picture.
-export const CARDS = 5;
-export const LEAST = 3;
+// The article route moves an authored recommendation to the ending when it names another article on this site.
+// The site's subject map ranks the fallback and the cards. The cards use distinct destinations and existing covers.
+export const CARDS = 3;
 
 const STOP = new Set(['voor', 'naar', 'over', 'door', 'deze', 'maar', 'niet', 'zijn', 'jouw', 'welke', 'wanneer', 'waarom',
     'zonder', 'tussen', 'hebben', 'kunnen', 'moet', 'moeten', 'wordt', 'worden', 'meer', 'minder', 'zelf', 'eerst', 'alle',
@@ -158,96 +141,104 @@ function twins(a: IPost, b: IPost, lib: Library): boolean {
     return ta[0] === tb[0] || shared / Math.min(new Set(ta).size, new Set(tb).size) >= 0.5;
 }
 
-/** The cards: up to count articles on subject, a near twin of one already shown (skip: shown elsewhere on the page,
- *  as the "Lees ook") only after every other article on subject; when the subject has no other article left for the
- *  count, the article skipped for the "Lees ook" comes back as the last card; below least, the closest of the rest fill. */
-export function relatedPosts(current: IPost, posts: IPost[], count = CARDS, skip: string[] = [], least = LEAST): IPost[] {
+/** Prefer mapped peers, allowing near twins there before filling spare slots with the closest other articles. */
+export function relatedPosts(current: IPost, posts: IPost[], count = CARDS, skip: string[] = [],
+    available = (image: string) => Boolean(image?.trim())): IPost[] {
     const lib = library(posts.some((p) => p.slug === current.slug) ? posts : [current, ...posts]);
     const shown = posts.filter((p) => skip.includes(p.slug));
-    const ranked = rankedRelated(current, posts);
-    const fresh = (list: IPost[]) => list.filter((p) => !skip.includes(p.slug));
-    const all = ranked.filter((p) => onSubject(current, p, posts));
-    const on = fresh(all);
-    const rest = fresh(ranked.filter((p) => !onSubject(current, p, posts)));
+    const ranked = rankedRelated(current, posts).filter((p) => !skip.includes(p.slug) && available(p.image));
+    const peers = ranked.filter((p) => onSubject(current, p, posts));
     const out: IPost[] = [];
-    const take = (list: IPost[], limit: number, twinsToo: boolean) => {
+    const take = (list: IPost[], allowTwins: boolean) => {
         for (const p of list) {
-            if (out.length >= limit) break;
-            if (out.includes(p) || (!twinsToo && [...shown, ...out].some((q) => twins(p, q, lib)))) continue;
+            if (out.length >= count) break;
+            if (out.some((q) => q.slug === p.slug)) continue;
+            if (!allowTwins && [...shown, ...out].some((q) => twins(p, q, lib))) continue;
             out.push(p);
         }
     };
-    take(on, count, false); take(on, count, true); take(all, count, true); take(rest, least, false); take(rest, least, true);
+    take(peers, false);
+    take(peers, true);
+    take(ranked, false);
+    take(ranked, true);
     return out;
 }
 
-/** What the cards are about, in the map's own words: the label of this article's subject that most cards share (one
- *  label: two glued together read as "reviews en reputatie en de klus zelf"); null when a card is off subject or no shared
- *  subject has a label (a site without a map, a cluster the map does not name). */
-export function subjectLine(current: IPost, cards: IPost[], posts: IPost[], map: RelatedSubjects = relatedSubjects): string | null {
-    if (!cards.length || !cards.every((c) => onSubject(current, c, posts))) return null;
-    const lib = library(posts.some((p) => p.slug === current.slug) ? posts : [current, ...posts]);
-    const mine = lib.of.get(current.slug)!.subjects;
-    const count = new Map<string, number>();
-    cards.forEach((c) => (lib.of.get(c.slug)?.reach || new Set<string>()).forEach((s) => {
-        if (mine.has(s)) count.set(s, (count.get(s) || 0) + 1);
-    }));
-    const labels = Array.from(count).sort((a, b) => b[1] - a[1]).map(([s]) => map.subjects[s]?.label?.trim())
-        .filter((l): l is string => !!l);
-    return labels[0] || null;
+interface Recommendation { slug: string; title: string; paragraph?: string }
+
+function articleSlug(href: string, siteUrl: string): string | undefined {
+    try {
+        const url = new URL(href.replace(/&amp;/g, '&'), siteUrl);
+        const host = (value: URL) => value.host.replace(/^www\./, '');
+        if (!['https:', 'http:'].includes(url.protocol) || host(url) !== host(new URL(siteUrl))) return;
+        const match = url.pathname.match(/^\/blog\/([^/]+)\/?$/);
+        return match ? decodeURIComponent(match[1]) : undefined;
+    } catch {
+        return undefined;
+    }
 }
 
-/** The closest article on subject that the text does not link to yet: the "Lees ook" link inside the text. */
-export function readAlso(current: IPost, posts: IPost[], html: string): IPost | null {
-    const linked = (slug: string) => new RegExp(`href="(?:https?://[^"/]+)?/blog/${slug.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}/?["#?]`).test(html);
-    return rankedRelated(current, posts).find((p) => onSubject(current, p, posts) && !linked(p.slug)) || null;
+/** Move the first standalone recommendation from the rendered Markdown, keeping its link text and any explanation. */
+export function prepareArticleEnding(current: IPost, posts: IPost[], html: string, siteUrl: string): {
+    contentHtml: string; recommendation: Recommendation | null;
+} {
+    let recommendation: Recommendation | null = null;
+    const contentHtml = html.replace(/<p(?:\s[^>]*)?>([\s\S]*?)<\/p>/gi, (paragraph, body: string) => {
+        if (recommendation || !/^\s*(?:<(?:strong|em)>)*Lees\s+ook\b/i.test(body)) return paragraph;
+        const links = [...body.matchAll(/<a\b[^>]*\bhref=(["'])(.*?)\1[^>]*>/gi)];
+        if (links.length !== 1) return paragraph;
+        const slug = articleSlug(links[0][2], siteUrl);
+        const target = posts.find((p) => p.slug === slug && p.slug !== current.slug);
+        if (!target) return paragraph;
+        const line = body.replace(/^(\s*(?:<(?:strong|em)>)*Lees\s+ook)(?!(?:<\/(?:strong|em)>)*\s*:)/i, '$1:');
+        recommendation = { slug: target.slug, title: target.title, paragraph: line };
+        return '';
+    });
+    const next = recommendation ?? rankedRelated(current, posts)[0] ?? null;
+    return { contentHtml, recommendation: next };
 }
 
-const escape = (text: string) => text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-
-/** The article's HTML with the "Lees ook" link after its first section (before its second H2; with one H2, before
- *  that one; with none, at the end). The article's own sentences are left as they are. */
-export function withReadAlso(html: string, post: IPost | null): string {
-    if (!post) return html;
-    const box = `<aside data-read-also class="my-10 rounded-r-xl border-l-4 border-[var(--secondary)] bg-[var(--card-background)] px-5 py-4">`
-        + `<p style="margin:0"><strong>Lees ook:</strong> <a href="/blog/${encodeURIComponent(post.slug)}">${escape(post.title)}</a></p></aside>`;
-    const heads = Array.from(html.matchAll(/<h2[\s>]/g)).map((m) => m.index ?? 0);
-    const at = heads.length >= 2 ? heads[1] : heads.length === 1 && heads[0] > 0 ? heads[0] : html.length;
-    return html.slice(0, at) + box + html.slice(at);
-}
-
-export default function ArticleRelated({ current, posts, skip = [] }: { current: IPost; posts: IPost[]; skip?: string[] }) {
-    const related = relatedPosts(current, posts, CARDS, skip);
-    if (related.length === 0) return null;
-    const line = subjectLine(current, related, posts);
+export default function ArticleRelated({ current, posts, recommendation }: {
+    current: IPost; posts: IPost[]; recommendation: Recommendation | null;
+}) {
+    const related = relatedPosts(current, posts, CARDS, recommendation ? [recommendation.slug] : [], (image) =>
+        /^\/(?!\/)[^?#]+$/.test(image || '') && !image.split('/').includes('..')
+        && Boolean(statSync(join(process.cwd(), 'public', image), { throwIfNoEntry: false })?.isFile()));
     return (
-        <section data-related-articles aria-labelledby="related-articles-title" className="mt-16 pt-10 border-t border-[var(--card-border)]">
-            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[var(--secondary)] mb-2">Verder lezen</p>
-            <h2 id="related-articles-title" className="text-2xl md:text-3xl font-bold mb-8 text-[var(--foreground)] [overflow-wrap:anywhere]">
-                {line ? `Meer over ${line}` : 'Meer artikelen om verder te lezen'}
-            </h2>
-            <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-                {related.map((p) => (
-                    <li key={p.slug}>
-                        <Link
-                            href={`/blog/${p.slug}`}
-                            className="group flex h-full items-center sm:flex-col sm:items-stretch rounded-2xl border border-[var(--card-border)] bg-[var(--card-background)] overflow-hidden transition-all duration-300 hover:border-[var(--secondary)] hover:shadow-lg hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--secondary)]"
-                        >
-                            {p.image && (
-                                <span className="relative block w-28 sm:w-full aspect-[16/9] shrink-0 overflow-hidden rounded-lg sm:rounded-none ml-3 sm:ml-0">
-                                    <Image src={p.image} alt="" fill sizes="(min-width: 1024px) 250px, (min-width: 640px) 50vw, 112px"
-                                        className="object-cover object-left-bottom origin-bottom-left transition-transform duration-500 group-hover:scale-105 dark:brightness-[0.85]" />
-                                </span>
-                            )}
-                            <span className="flex min-w-0 flex-1 flex-col gap-2 p-4 pl-3 sm:pl-4">
-                                <span className="block font-semibold leading-snug text-[var(--foreground)] group-hover:text-[var(--secondary)] transition-colors line-clamp-3 [overflow-wrap:anywhere]">{p.title}</span>
-                                <span className="hidden sm:line-clamp-2 text-sm text-[var(--foreground-accent)]">{p.excerpt}</span>
-                                <span className="mt-auto pt-1 text-sm font-semibold text-[var(--secondary)]" aria-hidden="true">Lees artikel →</span>
-                            </span>
-                        </Link>
-                    </li>
-                ))}
-            </ul>
-        </section>
+        <div className="mt-12">
+            {recommendation && (
+                <aside data-read-also className="rounded-r-xl border-l-4 border-[var(--secondary)] bg-[var(--card-background)] px-5 py-4 text-[var(--foreground)] [overflow-wrap:anywhere] [&_a]:font-semibold [&_a]:underline [&_a]:underline-offset-4">
+                    {recommendation.paragraph
+                        ? <p dangerouslySetInnerHTML={{ __html: recommendation.paragraph }} />
+                        : <p><strong>Lees ook:</strong>{' '}<Link href={`/blog/${encodeURIComponent(recommendation.slug)}`}>{recommendation.title}</Link></p>}
+                </aside>
+            )}
+            {related.length > 0 && (
+                <section data-related-articles aria-labelledby="related-articles-title" className="mt-8">
+                    <h2 id="related-articles-title" className="mb-5 text-2xl font-bold text-[var(--foreground)]">
+                        Gerelateerde artikelen
+                    </h2>
+                    <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        {related.map((p) => (
+                            <li key={p.slug}>
+                                <Link
+                                    href={`/blog/${encodeURIComponent(p.slug)}`}
+                                    className="group flex h-full items-center sm:flex-col sm:items-stretch rounded-2xl border border-[var(--card-border)] bg-[var(--card-background)] overflow-hidden transition-all duration-300 hover:border-[var(--secondary)] hover:shadow-lg hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--secondary)]"
+                                >
+                                    <span className="relative block w-2/5 sm:w-full aspect-[16/9] shrink-0 overflow-hidden rounded-lg sm:rounded-none ml-3 sm:ml-0">
+                                        <Image src={p.image} alt="" fill sizes="(min-width: 1024px) 250px, (min-width: 640px) 50vw, 40vw"
+                                            className="object-contain object-left-bottom" />
+                                    </span>
+                                    <span className="flex min-w-0 flex-1 flex-col gap-2 p-4 pl-3 sm:pl-4">
+                                        <span className="block font-semibold leading-snug text-[var(--foreground)] group-hover:text-[var(--secondary)] transition-colors [overflow-wrap:anywhere]">{p.title}</span>
+                                        <span className="mt-auto pt-1 text-sm font-semibold text-[var(--secondary)]" aria-hidden="true">Lees meer →</span>
+                                    </span>
+                                </Link>
+                            </li>
+                        ))}
+                    </ul>
+                </section>
+            )}
+        </div>
     );
 }
