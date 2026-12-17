@@ -18,8 +18,9 @@ export const relatedSubjects: RelatedSubjects = {
             ],
             "articles": [
                 "meerwerk-schilder-vastleggen-factureren",
-                "kleuradvies-schilder-klant-helpen",
-                "klantcommunicatie-schilder-vertrouwen"
+                "klantcommunicatie-schilder-vertrouwen",
+                "bewonersbrief-schilderwerk-voorbeeld",
+                "proefvlak-schilderwerk-vastleggen"
             ]
         },
         "kleuradvies": {
@@ -27,6 +28,12 @@ export const relatedSubjects: RelatedSubjects = {
             "label": "kleuradvies",
             "clusters": [
                 "kleuradvies"
+            ],
+            "articles": [
+                "kleur-afwerkstaat-schilderwerk-voorbeeld"
+            ],
+            "offered": [
+                "kleuradvies-schilder-premium-dienst"
             ]
         },
         "administratie": {
@@ -52,8 +59,7 @@ export const relatedSubjects: RelatedSubjects = {
             ],
             "offered": [
                 "administratie-schilder-facturen-boekhouding",
-                "uurtarief-berekenen-schilder",
-                "zzp-schilder-inhuren-schijnzelfstandigheid"
+                "uurtarief-berekenen-schilder"
             ]
         },
         "prijzen": {
@@ -63,8 +69,7 @@ export const relatedSubjects: RelatedSubjects = {
                 "prijzen-communiceren"
             ],
             "articles": [
-                "btw-schilderwerk-offerte-9-of-21",
-                "algemene-voorwaarden-schilder"
+                "btw-schilderwerk-offerte-9-of-21"
             ]
         },
         "personeel": {
@@ -231,7 +236,12 @@ export const relatedSubjects: RelatedSubjects = {
     ],
     "apart": {
         "kleuradvies-schilder-klant-helpen": [
-            "meerwerk-schilder-vastleggen-factureren"
+            "kleur-afwerkstaat-schilderwerk-voorbeeld",
+            "meerwerk-schilder-vastleggen-factureren",
+            "werkvoorbereiding-schildersbedrijf-checklist"
+        ],
+        "kleuradvies-schilder-premium-dienst": [
+            "kleur-afwerkstaat-schilderwerk-voorbeeld"
         ],
         "schilders-werven-social-media": [
             "uurtarief-berekenen-schilder"
@@ -245,7 +255,18 @@ export const relatedSubjects: RelatedSubjects = {
         "algemene-voorwaarden-schilder": [
             "administratie-schilder-facturen-boekhouding",
             "uurtarief-berekenen-schilder",
+            "schilderprijzen-website-transparantie",
+            "btw-schilderwerk-offerte-9-of-21",
+            "tarief-verhogen-schilder"
+        ],
+        "reviews-website-tonen-schilder-social-proof": [
+            "website-vs-social-media-schilder",
             "schilderprijzen-website-transparantie"
+        ],
+        "werkvoorbereiding-schildersbedrijf-checklist": [
+            "oplevering-schilderwerk-checklist",
+            "meerwerk-schilder-vastleggen-factureren",
+            "klantcommunicatie-schilder-vertrouwen"
         ],
         "btw-schilderwerk-offerte-9-of-21": [
             "klant-betaalt-factuur-niet-schilder",
