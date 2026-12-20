@@ -200,3 +200,12 @@ a[href*="checkout"] {
 #hero a[href]:not([href^="#"]):not([href^="mailto:"]) {
   display: none !important;
 }
+
+/* Northstar own-site template: the AI label sits in a picture's bottom-left corner (clusters/seo/own-sites/image-format.json
+   label); a cover crop keeps that corner in view and a picture that grows on hover grows from it. Any class that
+   sets its own position or origin still wins. */
+:where(img.object-cover:not(.rounded-full)) {
+  --northstar-ai-label-anchor: 1;
+  object-position: left bottom;
+  transform-origin: left bottom;
+}
