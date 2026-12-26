@@ -10,6 +10,8 @@ import Container from '@/components/Container';
 import BlogContent from '@/components/BlogContent';
 import ArticleRelated, { prepareArticleEnding } from '@/components/ArticleRelated';
 import { FiArrowLeft, FiClock } from 'react-icons/fi';
+import AiLabel, { aiLabelId } from '@/components/AiLabel';
+import { isRealisticAi, labelPictures } from '@/utils/aiPicture';
 
 const SITE_URL = 'https://www.schilderai.nl';
 
@@ -68,6 +70,7 @@ const BlogPostPage = async ({ params }: { params: Promise<{ slug: string }> }) =
     const articleHtml = await getPostHtml(slug);
     const allPosts = getAllPosts();
     const { contentHtml, recommendation } = prepareArticleEnding(post, allPosts, articleHtml, SITE_URL);
+    const heroIsAi = isRealisticAi(post.image);
     const author = getAuthorBySlug(post.authorSlug);
 
     const postUrl = `${SITE_URL}/blog/${slug}`;
@@ -117,12 +120,14 @@ const BlogPostPage = async ({ params }: { params: Promise<{ slug: string }> }) =
 
                 <div className="relative h-[200px] md:h-[400px] w-full rounded-2xl overflow-hidden mb-8 shadow-sm">
                     <Image
-                        src={post.image}
-                        alt={`${post.title} (AI-beeld)`}
-                        fill
-                        className="object-cover object-left-bottom"
-                        priority
-                    />
+                            src={post.image}
+                            alt={post.title}
+                            fill
+                            className="object-cover"
+                            priority
+                            aria-describedby={heroIsAi ? aiLabelId(post.image) : undefined}
+                        />
+                        {heroIsAi && <AiLabel id={aiLabelId(post.image)} />}
                 </div>
 
                 <div className="max-w-3xl mx-auto">
@@ -161,7 +166,7 @@ const BlogPostPage = async ({ params }: { params: Promise<{ slug: string }> }) =
                         </div>
                     </div>
 
-                    <BlogContent content={contentHtml} />
+                    <BlogContent content={labelPictures(contentHtml)} />
 
                     <ArticleRelated current={post} posts={allPosts} recommendation={recommendation} />
                 </div>
