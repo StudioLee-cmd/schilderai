@@ -1,5 +1,6 @@
 import { MetadataRoute } from 'next'
 import { getAllPosts } from '@/utils/posts'
+import { postLastmod } from '@/utils/lastmod'
 import { authors } from '@/data/authors'
 
 // Hardcoded lastmod for static landing pages. Bump manually when you meaningfully edit one of these pages.
@@ -50,7 +51,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Individual blog posts — true per-article lastmod
     const blogRoutes = posts.map((post) => ({
         url: `${baseUrl}/blog/${post.slug}`,
-        lastModified: new Date(post.updated ?? post.date),
+        lastModified: postLastmod(post),
         changeFrequency: 'yearly' as const,
         priority: 0.6,
     }))

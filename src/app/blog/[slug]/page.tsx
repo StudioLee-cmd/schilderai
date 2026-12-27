@@ -5,11 +5,14 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { getAllPosts, getPostBySlug, getPostHtml } from '@/utils/posts';
+import { postLastmod } from '@/utils/lastmod';
 import { getAuthorBySlug } from '@/data/authors';
 import Container from '@/components/Container';
 import BlogContent from '@/components/BlogContent';
 import ArticleRelated, { prepareArticleEnding } from '@/components/ArticleRelated';
 import { FiArrowLeft, FiClock } from 'react-icons/fi';
+import AiLabel, { aiLabelId } from '@/components/AiLabel';
+import { isRealisticAi, labelPictures } from '@/utils/aiPicture';
 
 const SITE_URL = 'https://www.schilderai.nl';
 
@@ -43,7 +46,7 @@ export async function generateMetadata(
             url,
             type: 'article',
             publishedTime: post.date,
-            modifiedTime: post.updated ?? post.date,
+            modifiedTime: postLastmod(post).toISOString(),
             locale: 'nl_NL',
             siteName: SITE_URL.replace('https://www.', ''),
             images: [{ url: image }],
@@ -68,6 +71,7 @@ const BlogPostPage = async ({ params }: { params: Promise<{ slug: string }> }) =
     const articleHtml = await getPostHtml(slug);
     const allPosts = getAllPosts();
     const { contentHtml, recommendation } = prepareArticleEnding(post, allPosts, articleHtml, SITE_URL);
+    const heroIsAi = isRealisticAi(post.image);
     const author = getAuthorBySlug(post.authorSlug);
 
     const postUrl = `${SITE_URL}/blog/${slug}`;
@@ -78,7 +82,7 @@ const BlogPostPage = async ({ params }: { params: Promise<{ slug: string }> }) =
         description: post.excerpt,
         url: postUrl,
         datePublished: post.date,
-        dateModified: post.updated ?? post.date,
+        dateModified: postLastmod(post).toISOString(),
         image: post.image?.startsWith('http') ? post.image : `${SITE_URL}${post.image}`,
         author: {
             '@type': 'Person',
@@ -117,12 +121,14 @@ const BlogPostPage = async ({ params }: { params: Promise<{ slug: string }> }) =
 
                 <div className="relative h-[200px] md:h-[400px] w-full rounded-2xl overflow-hidden mb-8 shadow-sm">
                     <Image
-                        src={post.image}
-                        alt={`${post.title} (AI-beeld)`}
-                        fill
-                        className="object-cover object-left-bottom"
-                        priority
-                    />
+                            src={post.image}
+                            alt={post.title}
+                            fill
+                            className="object-cover"
+                            priority
+                            aria-describedby={heroIsAi ? aiLabelId(post.image) : undefined}
+                        />
+                        {heroIsAi && <AiLabel id={aiLabelId(post.image)} />}
                 </div>
 
                 <div className="max-w-3xl mx-auto">
@@ -161,7 +167,7 @@ const BlogPostPage = async ({ params }: { params: Promise<{ slug: string }> }) =
                         </div>
                     </div>
 
-                    <BlogContent content={contentHtml} />
+                    <BlogContent content={labelPictures(contentHtml)} />
 
                     <ArticleRelated current={post} posts={allPosts} recommendation={recommendation} />
                 </div>

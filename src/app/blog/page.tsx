@@ -4,6 +4,7 @@ import { getAuthorBySlug } from '@/data/authors';
 import Container from '@/components/Container';
 import BlogGrid from '@/components/BlogGrid';
 import BlogSearch from '@/components/BlogSearch';
+import { isRealisticAi, supportPicture } from '@/utils/aiPicture';
 
 const CLUSTER_LABELS: Record<string, string> = {
     "voice-ai": "Voice AI",
@@ -55,6 +56,7 @@ const BlogPage = async () => {
             excerpt: post.excerpt,
             date: post.date,
             image: post.image,
+            aiImage: isRealisticAi(post.image) || isRealisticAi(supportPicture(post.image)),
             tags: post.tags,
             cluster: post.cluster,
             author: author ? { name: author.name, image: author.image } : null,
