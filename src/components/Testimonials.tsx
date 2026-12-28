@@ -45,13 +45,13 @@ const Testimonials: React.FC = () => {
                         </p>
 
                         <div className="flex items-center gap-4">
-                            <div className="relative w-12 h-12 flex-shrink-0">
+                            <div className="relative w-[88px] h-[88px] flex-shrink-0">
                                 <Image
                                     src={testimonial.avatar}
                                     alt={testimonial.name}
                                     fill
-                                    className="rounded-full object-cover border border-[var(--card-border)]"
-                                    sizes="48px"
+                                    className="object-contain"
+                                    sizes="88px"
                                 />
                             </div>
                             <div>
