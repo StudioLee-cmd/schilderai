@@ -131,6 +131,10 @@
   "lastmod": "2026-11-29T22:04:53+01:00",
   "sha256": "aec8dc52ceca64f611be15f6fc7219cf3f7aad64618e78a335300956bf9a865c"
  },
+ "meerjarenonderhoudsplan-schilderwerk-vve": {
+  "lastmod": "2026-12-30T08:36:29+00:00",
+  "sha256": "33a33a202141ddd259bf44ebd4b7fa4067e84223a363cc36d30e150d03b32620"
+ },
  "meerwerk-schilder-vastleggen-factureren": {
   "lastmod": "2026-11-29T20:36:19+01:00",
   "sha256": "0851093335063cd9f5842643e47cca033867bbd2be7b1e9aad7bcdb2d6401223"
@@ -208,7 +212,7 @@
   "sha256": "05a59866ca33eba6f87f1548378edf2b8c387ffedbe647ae3c05bd0c444435a5"
  },
  "reistijd-scheiden-nacalculatie-schilder": {
-  "lastmod": "2026-12-27T13:43:34+00:00",
+  "lastmod": "2026-12-27T14:43:44+01:00",
   "sha256": "fdc58f910c389ef8b2c36408fa14f6a416785d246bef85dd60dd1d4923963eb8"
  },
  "reserveklus-ploegrooster-schilder-vrije-dag": {
