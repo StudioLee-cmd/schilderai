@@ -1,3 +1,4 @@
+import ArticleDates from '@/components/ArticleDates';
 import React from 'react';
 import { siteDetails } from '@/data/siteDetails';
 import Image from 'next/image';
@@ -19,12 +20,6 @@ import { isRealisticAi, labelPictures } from '@/utils/aiPicture';
 
 const SITE_URL = 'https://www.schilderai.nl';
 
-const articleDate = new Intl.DateTimeFormat('nl-NL', {
-    timeZone: 'Europe/Amsterdam',
-    year: 'numeric',
-    month: 'long',
-    day: 'numeric',
-});
 
 export async function generateStaticParams() {
     const posts = getAllPosts();
@@ -157,13 +152,8 @@ const BlogPostPage = async ({ params }: { params: Promise<{ slug: string }> }) =
                         )}
                         <div className="flex items-center gap-2 whitespace-nowrap">
                             <FiClock size={18} aria-hidden="true" />
-                            <time dateTime={post.date}>{articleDate.format(new Date(post.date))}</time>
+                            <ArticleDates written={post.date} updated={post.updated} />
                         </div>
-                        {post.updated && (
-                            <div className="whitespace-nowrap">
-                                Bijgewerkt <time dateTime={post.updated}>{articleDate.format(new Date(post.updated))}</time>
-                            </div>
-                        )}
                         <div className="flex flex-wrap gap-2">
                             {post.tags.map(tag => (
                                 <span key={tag} className="text-xs font-semibold text-[var(--secondary)] bg-[var(--secondary)]/10 px-2 py-1 rounded-full">

@@ -6,5 +6,13 @@
     "related": "after",
     "summary": "first",
     "table": "wide"
+  },
+  "voorbereidingsuren-binnenschilderwerk-ramen": {
+    "cover": "last",
+    "position": "wide",
+    "quote": "wide",
+    "related": "after",
+    "summary": "intro",
+    "table": "inline"
   }
 }

@@ -132,7 +132,7 @@
   "sha256": "aec8dc52ceca64f611be15f6fc7219cf3f7aad64618e78a335300956bf9a865c"
  },
  "meerjarenonderhoudsplan-schilderwerk-vve": {
-  "lastmod": "2026-12-30T08:36:29+00:00",
+  "lastmod": "2026-12-30T09:36:39+01:00",
   "sha256": "33a33a202141ddd259bf44ebd4b7fa4067e84223a363cc36d30e150d03b32620"
  },
  "meerwerk-schilder-vastleggen-factureren": {
@@ -334,6 +334,10 @@
  "voicemail-tekst-schilder-voorbeelden": {
   "lastmod": "2026-11-29T20:36:19+01:00",
   "sha256": "6d370e12d47154791242914d5d21cc93055e020fceaffb8c494d1218256ce81f"
+ },
+ "voorbereidingsuren-binnenschilderwerk-ramen": {
+  "lastmod": "2026-12-31T20:33:36+00:00",
+  "sha256": "86f15dd9ef7f5b356a2649600152dc51d3fe1f864a7d4c9d991af54bd9155793"
  },
  "voortgangsstaat-vve-schilderwerk-per-blok": {
   "lastmod": "2026-12-26T05:20:47+01:00",

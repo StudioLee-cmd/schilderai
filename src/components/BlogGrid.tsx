@@ -3,7 +3,6 @@
 import React, { useState, useMemo } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { articleLayout } from '@/utils/articleLayout';
 import '@/utils/articleLayout.css';
 import AiLabel, { aiLabelId } from '@/components/AiLabel';
 
@@ -35,10 +34,81 @@ interface BlogGridProps {
     clusters: ClusterInfo[];
 }
 
+const cardHovers: Record<string, string> = {
+    "/images/blog/aansprakelijkheidsverzekering-schilder.jpg": "/images/blog/aansprakelijkheidsverzekering-schilder-2.jpg",
+    "/images/blog/administratie-schilder-facturen-boekhouding.jpg": "/images/blog/administratie-schilder-facturen-boekhouding-2.jpg",
+    "/images/blog/afspraak-herinneringen-schilder.jpg": "/images/blog/afspraak-herinneringen-schilder-2.jpg",
+    "/images/blog/algemene-voorwaarden-schilder.jpg": "/images/blog/algemene-voorwaarden-schilder-2.jpg",
+    "/images/blog/bbl-leerling-schilder-aannemen.jpg": "/images/blog/bbl-leerling-schilder-aannemen-2.jpg",
+    "/images/blog/bewonersbrief-schilderwerk-voorbeeld.jpg": "/images/blog/bewonersbrief-schilderwerk-voorbeeld-2.jpg",
+    "/images/blog/btw-schilderwerk-offerte-9-of-21.jpg": "/images/blog/btw-schilderwerk-offerte-9-of-21-2.jpg",
+    "/images/blog/buitenschilderwerk-uitstellen-weer-dagbeslissing.jpg": "/images/blog/buitenschilderwerk-uitstellen-weer-dagbeslissing-2.jpg",
+    "/images/blog/concurrentieanalyse-schilder-gaten-in-regio.jpg": "/images/blog/concurrentieanalyse-schilder-gaten-in-regio-2.jpg",
+    "/images/blog/eerste-indruk-schilderklant-opdracht.jpg": "/images/blog/eerste-indruk-schilderklant-opdracht-2.jpg",
+    "/images/blog/eerste-review-vragen-schilder-timing.jpg": "/images/blog/eerste-review-vragen-schilder-timing-2.jpg",
+    "/images/blog/gevonden-worden-chatgpt-schilder.jpg": "/images/blog/gevonden-worden-chatgpt-schilder-2.jpg",
+    "/images/blog/google-bedrijfsprofiel-schilder-optimaliseren.jpg": "/images/blog/google-bedrijfsprofiel-schilder-optimaliseren-2.jpg",
+    "/images/blog/google-reviews-schilder-meer-klussen.jpg": "/images/blog/google-reviews-schilder-meer-klussen-2.jpg",
+    "/images/blog/herstelpunten-schilderwerk-toewijzen.jpg": "/images/blog/herstelpunten-schilderwerk-toewijzen-2.jpg",
+    "/images/blog/jaarschema-schilderonderhoud-gebouwen-voorbeeld.jpg": "/images/blog/jaarschema-schilderonderhoud-gebouwen-voorbeeld-2.jpg",
+    "/images/blog/keurmerk-schildersbedrijf-aansluiten.jpg": "/images/blog/keurmerk-schildersbedrijf-aansluiten-2.jpg",
+    "/images/blog/klant-betaalt-factuur-niet-schilder.jpg": "/images/blog/klant-betaalt-factuur-niet-schilder-2.jpg",
+    "/images/blog/kleur-afwerkstaat-schilderwerk-voorbeeld.jpg": "/images/blog/kleur-afwerkstaat-schilderwerk-voorbeeld-2.jpg",
+    "/images/blog/kleuradvies-schilder-klant-helpen.jpg": "/images/blog/kleuradvies-schilder-klant-helpen-2.jpg",
+    "/images/blog/landingspagina-per-plaats-schilder.jpg": "/images/blog/landingspagina-per-plaats-schilder-2.jpg",
+    "/images/blog/leads-opvolgen-schilder-snelheid.jpg": "/images/blog/leads-opvolgen-schilder-snelheid-2.jpg",
+    "/images/blog/meerjarenonderhoudsplan-schilderwerk-vve.jpg": "/images/blog/meerjarenonderhoudsplan-schilderwerk-vve-2.jpg",
+    "/images/blog/meerwerk-schilder-vastleggen-factureren.jpg": "/images/blog/meerwerk-schilder-vastleggen-factureren-2.jpg",
+    "/images/blog/nacalculatie-schilderwerk-per-bouwdeel.jpg": "/images/blog/nacalculatie-schilderwerk-per-bouwdeel-2.jpg",
+    "/images/blog/negatieve-review-reageren-schilder.jpg": "/images/blog/negatieve-review-reageren-schilder-2.jpg",
+    "/images/blog/no-show-kosten-schilder-omzetverlies-berekenen.jpg": "/images/blog/no-show-kosten-schilder-omzetverlies-berekenen-2.jpg",
+    "/images/blog/no-shows-schildersbedrijf-verminderen.jpg": "/images/blog/no-shows-schildersbedrijf-verminderen-2.jpg",
+    "/images/blog/no-shows-voorkomen-schilder.jpg": "/images/blog/no-shows-voorkomen-schilder-2.jpg",
+    "/images/blog/offerte-opvolgen-schilder-opdracht.jpg": "/images/blog/offerte-opvolgen-schilder-opdracht-2.jpg",
+    "/images/blog/offerte-proces-schilder-verbeteren.jpg": "/images/blog/offerte-proces-schilder-verbeteren-2.jpg",
+    "/images/blog/offerteaanvraag-formulier-schilder-vragen.jpg": "/images/blog/offerteaanvraag-formulier-schilder-vragen-2.jpg",
+    "/images/blog/offertes-winnen-schilder-concurrentie.jpg": "/images/blog/offertes-winnen-schilder-concurrentie-2.jpg",
+    "/images/blog/onderhoudsinspectie-buitenschilderwerk-vastleggen.jpg": "/images/blog/onderhoudsinspectie-buitenschilderwerk-vastleggen-2.jpg",
+    "/images/blog/oplevering-schilderwerk-checklist.jpg": "/images/blog/oplevering-schilderwerk-checklist-2.jpg",
+    "/images/blog/ploegoverdracht-schilderwerk-per-bouwdeel.jpg": "/images/blog/ploegoverdracht-schilderwerk-per-bouwdeel-2.jpg",
+    "/images/blog/proefvlak-schilderwerk-vastleggen.jpg": "/images/blog/proefvlak-schilderwerk-vastleggen-2.jpg",
+    "/images/blog/reistijd-scheiden-nacalculatie-schilder.jpg": "/images/blog/reistijd-scheiden-nacalculatie-schilder-2.jpg",
+    "/images/blog/reviews-automatiseren-schilder.jpg": "/images/blog/reviews-automatiseren-schilder-2.jpg",
+    "/images/blog/reviews-website-tonen-schilder-social-proof.jpg": "/images/blog/reviews-website-tonen-schilder-social-proof-2.jpg",
+    "/images/blog/samenwerken-als-schilder-partnerschappen.png": "/images/blog/samenwerken-als-schilder-partnerschappen-2.png",
+    "/images/blog/schilder-annuleringsbeleid-minder-afzeggingen.jpg": "/images/blog/schilder-annuleringsbeleid-minder-afzeggingen-2.jpg",
+    "/images/blog/schilder-google-maps-lokale-seo.jpg": "/images/blog/schilder-google-maps-lokale-seo-2.jpg",
+    "/images/blog/schilder-leads-online-binnenhalen.jpg": "/images/blog/schilder-leads-online-binnenhalen-2.jpg",
+    "/images/blog/schilder-offerte-doorlooptijd-inkorten.jpg": "/images/blog/schilder-offerte-doorlooptijd-inkorten-2.jpg",
+    "/images/blog/schilder-open-offertes-opvolging.jpg": "/images/blog/schilder-open-offertes-opvolging-2.jpg",
+    "/images/blog/schilder-specialisatie-niches-meer-omzet.jpg": "/images/blog/schilder-specialisatie-niches-meer-omzet-2.jpg",
+    "/images/blog/schilderrobot-verft-huis.jpg": "/images/blog/schilderrobot-verft-huis-2.jpg",
+    "/images/blog/schilders-werven-social-media.jpg": "/images/blog/schilders-werven-social-media-2.jpg",
+    "/images/blog/schildersbedrijf-automatiseren.jpg": "/images/blog/schildersbedrijf-automatiseren-2.jpg",
+    "/images/blog/schildersbedrijf-bereikbaar-vakantie-winterstop.jpg": "/images/blog/schildersbedrijf-bereikbaar-vakantie-winterstop-2.jpg",
+    "/images/blog/sleutelbeheer-schilderwerk-bewoonde-woningen.jpg": "/images/blog/sleutelbeheer-schilderwerk-bewoonde-woningen-2.jpg",
+    "/images/blog/steigerhuur-afmelden-ophalen-eindfactuur.jpg": "/images/blog/steigerhuur-afmelden-ophalen-eindfactuur-2.jpg",
+    "/images/blog/stelpost-schilderwerk-offerte-afrekenen.jpg": "/images/blog/stelpost-schilderwerk-offerte-afrekenen-2.jpg",
+    "/images/blog/tarief-verhogen-schilder.jpg": "/images/blog/tarief-verhogen-schilder-2.jpg",
+    "/images/blog/uurtarief-berekenen-schilder.jpg": "/images/blog/uurtarief-berekenen-schilder-2.jpg",
+    "/images/blog/veelgestelde-vragen-klanten-schilder.jpg": "/images/blog/veelgestelde-vragen-klanten-schilder-2.jpg",
+    "/images/blog/verflevering-controleren-voor-vertrek-ploeg.jpg": "/images/blog/verflevering-controleren-voor-vertrek-ploeg-2.jpg",
+    "/images/blog/verfrestanten-registreren-schildersbedrijf.jpg": "/images/blog/verfrestanten-registreren-schildersbedrijf-2.jpg",
+    "/images/blog/vindbaarheid-schilder-meer-klanten-via-google.jpg": "/images/blog/vindbaarheid-schilder-meer-klanten-via-google-2.jpg",
+    "/images/blog/voicemail-tekst-schilder-voorbeelden.jpg": "/images/blog/voicemail-tekst-schilder-voorbeelden-2.jpg",
+    "/images/blog/voorbereidingsuren-binnenschilderwerk-ramen.jpg": "/images/blog/voorbereidingsuren-binnenschilderwerk-ramen-2.jpg",
+    "/images/blog/website-schilder-wat-moet-erop.jpg": "/images/blog/website-schilder-wat-moet-erop-2.jpg",
+    "/images/blog/website-vs-social-media-schilder.jpg": "/images/blog/website-vs-social-media-schilder-2.jpg",
+    "/images/blog/werkbon-schilder-voorbeeld-kozijn.jpg": "/images/blog/werkbon-schilder-voorbeeld-kozijn-2.jpg",
+    "/images/blog/werkspot-alternatief-schilder.jpg": "/images/blog/werkspot-alternatief-schilder-2.jpg",
+    "/images/blog/werkvoorbereiding-schildersbedrijf-checklist.jpg": "/images/blog/werkvoorbereiding-schildersbedrijf-checklist-2.jpg",
+    "/images/blog/whatsapp-business-schilder-klantvragen-fotos.jpg": "/images/blog/whatsapp-business-schilder-klantvragen-fotos-2.jpg",
+    "/images/blog/whatsapp-business-schilder.jpg": "/images/blog/whatsapp-business-schilder-2.jpg",
+    "/images/blog/zzp-schilder-inhuren-schijnzelfstandigheid.jpg": "/images/blog/zzp-schilder-inhuren-schijnzelfstandigheid-2.jpg"
+};
+
 function getSupportImage(heroImage: string): string {
-    const lastDot = heroImage.lastIndexOf(".");
-    if (lastDot === -1) return heroImage + "-2";
-    return heroImage.substring(0, lastDot) + "-2" + heroImage.substring(lastDot);
+    return cardHovers[heroImage] || "";
 }
 
 export default function BlogGrid({ posts, clusters }: BlogGridProps) {
@@ -87,7 +157,7 @@ export default function BlogGrid({ posts, clusters }: BlogGridProps) {
                     >
                         <Link
                             href={`/blog/${post.slug}`}
-                            className="relative h-48 w-full overflow-hidden" data-card-layout={articleLayout(post.slug)?.cover}
+                            className="blog-card-img relative w-full overflow-hidden"
                         >
                             <Image
                                 src={post.image} sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
@@ -96,8 +166,7 @@ export default function BlogGrid({ posts, clusters }: BlogGridProps) {
                                 fill
                                 className="object-cover transition-transform duration-300 group-hover:scale-105"
                             />
-                            {/* Supporting image: only for articles from 2026-04-15 onwards */}
-                            {post.date >= "2026-04-15" && (
+                            {getSupportImage(post.image) && (
                                 <img
                                     src={getSupportImage(post.image)}
                                     alt={post.title}
