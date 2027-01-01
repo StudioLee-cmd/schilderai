@@ -48,5 +48,5 @@ export const comparisonData: IComparisonItem[] = [
 ];
 
 // Comparison values
-export const totalTraditionalCost = 3000;
+export const totalTraditionalCost = comparisonData.reduce((total, item) => total + item.cost, 0);
 export const kapperAICost = 297;

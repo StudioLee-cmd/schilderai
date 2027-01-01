@@ -1,4 +1,12 @@
 {
+  "binnenschilderwerk-plannen-per-ruimte": {
+    "cover": "first",
+    "position": "left",
+    "quote": "wide",
+    "related": "after",
+    "summary": "intro",
+    "table": "inline"
+  },
   "meerjarenonderhoudsplan-schilderwerk-vve": {
     "cover": "left",
     "position": "left",

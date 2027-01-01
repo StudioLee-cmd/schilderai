@@ -31,6 +31,10 @@
   "lastmod": "2026-12-15T23:28:10+01:00",
   "sha256": "897c0012216bba97149c303d0e52c7eb1fd444f709c3b212cdf901f1f6a72b86"
  },
+ "binnenschilderwerk-plannen-per-ruimte": {
+  "lastmod": "2027-01-01T08:14:27+00:00",
+  "sha256": "2e9776bc18d712b676f001970d2e8b79574e41434f7656702110309ce5b3f771"
+ },
  "btw-schilderwerk-offerte-9-of-21": {
   "lastmod": "2026-11-29T20:36:19+01:00",
   "sha256": "37a602b88c872bffc986e38669c755a809f738d0035440cffae68e43c89fc569"
@@ -336,7 +340,7 @@
   "sha256": "6d370e12d47154791242914d5d21cc93055e020fceaffb8c494d1218256ce81f"
  },
  "voorbereidingsuren-binnenschilderwerk-ramen": {
-  "lastmod": "2026-12-31T20:33:36+00:00",
+  "lastmod": "2026-12-31T21:33:44+01:00",
   "sha256": "86f15dd9ef7f5b356a2649600152dc51d3fe1f864a7d4c9d991af54bd9155793"
  },
  "voortgangsstaat-vve-schilderwerk-per-blok": {
