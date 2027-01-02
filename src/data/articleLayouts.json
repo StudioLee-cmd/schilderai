@@ -22,5 +22,13 @@
     "related": "after",
     "summary": "intro",
     "table": "inline"
+  },
+  "vve-schilderwerk-herplannen-goedgekeurde-fasering": {
+    "cover": "left",
+    "position": "wide",
+    "quote": "wide",
+    "related": "after",
+    "summary": "intro",
+    "table": "inline"
   }
 }

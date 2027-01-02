@@ -32,7 +32,7 @@
   "sha256": "897c0012216bba97149c303d0e52c7eb1fd444f709c3b212cdf901f1f6a72b86"
  },
  "binnenschilderwerk-plannen-per-ruimte": {
-  "lastmod": "2027-01-01T08:14:27+00:00",
+  "lastmod": "2027-01-01T09:15:02+01:00",
   "sha256": "2e9776bc18d712b676f001970d2e8b79574e41434f7656702110309ce5b3f771"
  },
  "btw-schilderwerk-offerte-9-of-21": {
@@ -346,6 +346,10 @@
  "voortgangsstaat-vve-schilderwerk-per-blok": {
   "lastmod": "2026-12-26T05:20:47+01:00",
   "sha256": "00eaca86df6ed66bf80aa8d41b0f0b86f604a2ce5eb69e30c5dc36eb6991e59d"
+ },
+ "vve-schilderwerk-herplannen-goedgekeurde-fasering": {
+  "lastmod": "2027-01-02T11:18:45+00:00",
+  "sha256": "7e8a095eab9c06d0b39ea441fabf2b5484435516deefa4f76aa4c5057bfa7722"
  },
  "website-schilder-wat-moet-erop": {
   "lastmod": "2026-11-29T20:36:19+01:00",

@@ -125,6 +125,7 @@ const cardHovers: Record<string, string> = {
     "/images/blog/voicemail-tekst-schilder-voorbeelden.jpg": "/images/blog/voicemail-tekst-schilder-voorbeelden-2.jpg",
     "/images/blog/voorbereidingsuren-binnenschilderwerk-ramen.jpg": "/images/blog/voorbereidingsuren-binnenschilderwerk-ramen-2.jpg",
     "/images/blog/voortgangsstaat-vve-schilderwerk-per-blok.jpg": "/images/blog/voortgangsstaat-vve-schilderwerk-per-blok-2.jpg",
+    "/images/blog/vve-schilderwerk-herplannen-goedgekeurde-fasering.jpg": "/images/blog/vve-schilderwerk-herplannen-goedgekeurde-fasering-2.jpg",
     "/images/blog/website-schilder-wat-moet-erop.jpg": "/images/blog/website-schilder-wat-moet-erop-2.jpg",
     "/images/blog/website-vs-social-media-schilder.jpg": "/images/blog/website-vs-social-media-schilder-2.jpg",
     "/images/blog/werkbon-schilder-voorbeeld-kozijn.jpg": "/images/blog/werkbon-schilder-voorbeeld-kozijn-2.jpg",
